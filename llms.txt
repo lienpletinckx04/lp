@@ -37,6 +37,7 @@ Taal: Nederlands, met een Engelstalige versie voor bedrijven op https://asklien.
 ## Gratis gidsen (Nederlandstalig)
 
 - [Alle gidsen](https://asklien.ai/gidsen/)
+- [AI en je welzijn: wat de studie van Anthropic bij 2.000 Claude-gebruikers zegt, met 4 prompts](https://asklien.ai/ai-en-welzijn-gids/)
 - [Claude Meetings: Claude als deelnemer in je Google Meet, voor wie en hoe](https://asklien.ai/claude-meetings-gids/)
 - [Black Friday met AI: 10 prompts om slim te kopen en je eigen actie op te zetten](https://asklien.ai/black-friday-met-ai-gids/)
 - [Claude Sheets, Whiteboards en Data: wat ze doen en 6 prompts om te starten](https://asklien.ai/claude-sheets-whiteboards-gids/)

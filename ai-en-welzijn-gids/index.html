@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#ff4d24">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI en je welzijn: niet hoeveel, wel hoe je het gebruikt — AskLien.ai</title>
+<meta name="description" content="Anthropic bevroeg ruim 2.000 Claude-gebruikers over hun welzijn. Hoeveel ze AI gebruikten deed er amper toe, hoe bewust ze het deden wel. De cijfers, de kanttekeningen en 4 prompts om het zelf anders aan te pakken.">
+<link rel="canonical" href="https://asklien.ai/ai-en-welzijn-gids/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI en je welzijn: niet hoeveel, wel hoe je het gebruikt">
+<meta property="og:description" content="Wat de studie van Anthropic bij 2.000 Claude-gebruikers zegt, wat ze niet zegt, en 4 prompts om AI bewuster te gebruiken.">
+<meta property="og:url" content="https://asklien.ai/ai-en-welzijn-gids/">
+<meta property="og:site_name" content="AskLien.ai">
+<meta property="og:locale" content="nl_BE">
+<meta property="article:published_time" content="2026-12-03">
+<meta name="author" content="Lien Pletinckx">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800;900&family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css?v=15">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": "AI en je welzijn: niet hoeveel, wel hoe je het gebruikt", "inLanguage": "nl-BE", "url": "https://asklien.ai/ai-en-welzijn-gids/", "author": {"@type": "Person", "name": "Lien Pletinckx", "url": "https://asklien.ai/"}, "publisher": {"@type": "Organization", "name": "AskLien.ai", "url": "https://asklien.ai/"}, "datePublished": "2026-12-03", "dateModified": "2026-12-03", "keywords": "AI en welzijn, bewust AI gebruiken, Claude studie welzijn, afhankelijk van AI, vaardigheden en AI", "isAccessibleForFree": true}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://asklien.ai/"}, {"@type": "ListItem", "position": 2, "name": "Gratis gidsen", "item": "https://asklien.ai/gidsen/"}, {"@type": "ListItem", "position": 3, "name": "AI en je welzijn", "item": "https://asklien.ai/ai-en-welzijn-gids/"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is veel AI gebruiken slecht voor je welzijn?", "acceptedAnswer": {"@type": "Answer", "text": "Deze studie vond daar geen aanwijzing voor. Het aantal minuten, dagen en gesprekken hing bijna niet samen met hoe mensen zich voelden, ook niet bij de 5% zwaarste gebruikers. Hoe bewust iemand AI gebruikte, hing er wel mee samen."}}, {"@type": "Question", "name": "Bewijst de studie dat bewust gebruik je gelukkiger maakt?", "acceptedAnswer": {"@type": "Answer", "text": "Nee. Het is een observatiestudie. Ze toont een verband, geen oorzaak. Het kan ook zijn dat mensen die zich goed voelen AI bewuster gebruiken."}}, {"@type": "Question", "name": "Word je dommer van AI?", "acceptedAnswer": {"@type": "Answer", "text": "In de interviews voelde 13% zich zwakker of afhankelijker. 17% leerde een nieuwe vaardigheid die ze nu als de hunne zien, en 16% leerde een volledig nieuw domein. Het hangt dus af van wat je ermee doet."}}, {"@type": "Question", "name": "Wie deed de studie en wie deed mee?", "acceptedAnswer": {"@type": "Answer", "text": "Anthropic, het bedrijf achter Claude. In maart 2026 deden 2.192 actieve Claude-gebruikers mee, 624 van hen opnieuw in september. Ze werden betaald en schreven zich zelf in. Mensen die geen Claude gebruiken, zaten er niet bij."}}, {"@type": "Question", "name": "Geldt dit ook voor ChatGPT of Gemini?", "acceptedAnswer": {"@type": "Answer", "text": "Dat weten we niet. De studie ging enkel over gebruikers van Claude. De vier vragen over bewust gebruik kan je jezelf wel bij elke AI-tool stellen."}}]}
+</script>
+<style>
+  .kaart { background:#fff; border-radius:20px; padding:34px 32px; box-shadow:0 2px 18px rgba(28,26,31,.05); }
+  .kaart p:last-child { margin-bottom:0; }
+  .kaart-donker { background:#1c1a1f; border-radius:20px; padding:34px 32px; color:#b3ab9e; }
+  .kaart-donker h2 { color:#f6f1e7; } .kaart-donker strong { color:#f6f1e7; } .kaart-donker p { color:#b3ab9e; }
+  .kaart-donker .label { color:#ff7a3d; }
+  .kaart h3, .kaart-donker h3 { font-family:'Archivo'; font-weight:800; font-size:20px; letter-spacing:-.5px; margin:0 0 8px; color:#1c1a1f; }
+  h2 { font-family:'Archivo'; font-weight:900; font-size:clamp(26px,4vw,38px); letter-spacing:-1.6px; line-height:1.1; margin:0 0 18px; color:#1c1a1f; }
+  .label { font-family:'Archivo'; font-weight:800; font-size:12px; letter-spacing:2.5px; text-transform:uppercase; color:#ff4d24; display:block; margin-bottom:14px; }
+  p { margin:0 0 16px; font-size:17px; line-height:1.75; color:#57534a; }
+  .sectie { padding:56px 0 0; }
+  .stap { display:flex; gap:22px; padding:24px 0; border-bottom:1px solid #e6ddcb; }
+  .stap:last-child { border-bottom:none; }
+  .stapnr { font-family:'Archivo'; font-weight:900; font-size:32px; color:#ff4d24; letter-spacing:-1px; min-width:54px; line-height:1; }
+  .stap p { margin:0; font-size:16px; }
+  .accent { border-left:3px solid #ff4d24; background:#fff; border-radius:0 14px 14px 0; padding:22px 24px; margin:22px 0 0; }
+  .accent p { margin:0; font-size:16px; }
+  .faq { background:#fff; border-radius:14px; padding:24px 26px; margin-bottom:12px; }
+  .faq h3 { font-family:'Archivo'; font-weight:800; font-size:18px; letter-spacing:-.4px; margin:0 0 8px; color:#1c1a1f; }
+  .faq p { font-size:16px; } .faq p:last-child { margin-bottom:0; }
+  .ruit { padding-left:26px; position:relative; margin:0 0 12px; font-size:16px; line-height:1.7; color:#57534a; } .ruit:before { content:'\2726'; position:absolute; left:0; color:#ff4d24; }
+  .kaart-donker .ruit { color:#b3ab9e; } .kaart-donker .ruit:before { color:#ff7a3d; }
+  .grid-2 { display:grid; grid-template-columns:1fr 1fr; gap:18px; } @media (max-width:760px){ .grid-2 { grid-template-columns:1fr; } }
+  .prompt { position:relative; background:#f6f1e7; border-left:3px solid #ff4d24; border-radius:10px; padding:24px; margin:18px 0 0; }
+  .kaart .prompt { background:#f6f1e7; }
+  .prompt pre { margin:0; white-space:pre-wrap; word-break:break-word; font-family:'Schibsted Grotesk',sans-serif; font-size:15px; line-height:1.7; color:#1c1a1f; }
+  .kopieer { position:absolute; top:14px; right:14px; background:#1c1a1f; color:#f6f1e7; border:none; border-radius:7px; padding:7px 13px; font-family:inherit; font-weight:600; font-size:12px; cursor:pointer; }
+  .kopieer.ok { background:#ff4d24; }
+  @media (min-width:641px){ .prompt { padding-top:54px; } }
+  .nr { font-family:'Archivo'; font-weight:900; font-size:40px; letter-spacing:-2px; color:#ff4d24; line-height:1; margin-bottom:12px; }
+  a.tekstlink { color:#ff4d24; font-weight:600; }
+  @media (max-width:640px){ .kaart, .kaart-donker { padding:26px 24px; } .stap { gap:14px; } .stapnr { font-size:26px; min-width:40px; } .prompt{ padding:20px 18px; } .kopieer{ position:static; display:inline-block; margin-bottom:12px; } }
+</style>
+</head>
+<body id="top">
+<nav style="position:sticky; top:0; z-index:50; background:rgba(246,241,231,.92); backdrop-filter:blur(10px); border-bottom:1px solid #e6ddcb;">
+  <div style="max-width:1240px; margin:0 auto; padding:18px 32px; display:flex; align-items:center; justify-content:space-between;">
+    <a href="/" class="logo" style="font-family:'Archivo'; font-weight:900; font-size:24px; letter-spacing:-1px;">Ask<span style="color:#ff4d24;">Lien</span><span style="font-weight:400; color:#8a8378;">.ai</span></a>
+    <div class="nav-links" style="display:flex; align-items:center; gap:28px; font-size:15px; font-weight:500;">
+      <a href="/gidsen/">Alle gidsen</a>
+      <a href="/">Terug naar de site</a>
+      <a href="/challenge/" class="btn-primary" style="background:#ff4d24; color:#fff; padding:10px 22px; border-radius:8px; font-weight:600;">De challenge</a>
+    </div>
+  </div>
+</nav>
+
+<section style="max-width:1000px; margin:0 auto; padding:32px 32px 0;">
+  <div style="background:#ff4d24; border-radius:28px; padding:76px 32px 68px; text-align:center; color:#fff;">
+    <span class="label" style="color:#fff; opacity:.85;">Gids · december 2026</span>
+    <h1 style="margin:0 0 20px; font-family:'Archivo'; font-weight:900; font-size:clamp(34px,5.5vw,58px); letter-spacing:-2.5px; line-height:1.03; color:#fff;">Niet hoeveel je AI gebruikt telt.<br>Wel hoe.</h1>
+    <p style="margin:0 auto 30px; color:#ffe4da; font-size:19px; max-width:640px;">Anthropic bevroeg ruim 2.000 Claude-gebruikers over hoe het met hen gaat. Het aantal uren deed er amper toe. Of ze AI bewust gebruikten, hing wel samen met hoe ze zich voelden. Hier lees je de cijfers, wat je er niet uit mag besluiten, en wat je er morgen mee doet.</p>
+    <a href="#doen" style="display:inline-block; background:#1c1a1f; color:#fff; padding:16px 32px; border-radius:12px; font-weight:600; font-size:16px; text-decoration:none;">Naar de 4 prompts →</a>
+  </div>
+  <div style="margin-top:22px; font-size:14px; color:#8a8378;">Geschreven door <strong style="color:#1c1a1f;">Lien Pletinckx</strong> · AskLien.ai<br>Gepubliceerd op 3 december 2026 · elk cijfer nagekeken in de studie van Anthropic zelf</div>
+</section>
+
+<section style="max-width:1000px; margin:0 auto; padding:0 32px;">
+
+  <div class="sectie">
+    <div data-reveal class="kaart">
+      <span class="label">In het kort</span>
+      <p><strong style="color:#1c1a1f;">Op 2 december 2026 publiceerde Anthropic een studie over AI en welzijn.</strong> In maart bevroegen ze 2.192 actieve Claude-gebruikers, met een vragenlijst en een interview dat Claude zelf afnam. In september deden 624 van hen opnieuw mee.</p>
+      <p>Ze keken naar vier dingen: hoe tevreden je bent met je leven, of je je bekwaam voelt, hoe goed je jezelf kent, en hoe je relaties zijn.</p>
+      <p>De kern: hoeveel iemand Claude gebruikte, zei bijna niets. Hoe iemand het gebruikte, zei meer.</p>
+    </div>
+  </div>
+
+  <div class="sectie">
+    <span class="label">Bevinding 1</span>
+    <h2>Meer uren is niet slechter</h2>
+    <p>Minuten, dagen, aantal gesprekken, hoe lang iemand al klant is: het hing bijna niet samen met de scores voor welzijn. Ook bij de 5% zwaarste gebruikers zagen de onderzoekers geen lager welzijn. Ze zeggen er wel bij dat die groep klein was.</p>
+    <div class="accent"><p>Zit je dus de hele dag in Claude voor je werk? Op basis van deze studie is dat op zich geen reden om je zorgen te maken. De vraag is wat je er doet.</p></div>
+  </div>
+
+  <div class="sectie">
+    <span class="label">Bevinding 2</span>
+    <h2>Bewust gebruik hangt samen met je beter voelen</h2>
+    <p>Wie AI bewust gebruikte, scoorde hoger op alle vier. Het sterkst op jezelf kennen (0,36), dan relaties (0,29), je bekwaam voelen (0,21) en tevredenheid met je leven (0,17). Dat zijn correlaties: 0 is geen verband, 1 een perfect verband. Dit zijn dus kleine tot middelgrote verbanden.</p>
+    <p>"Bewust" maten ze met vier uitspraken. Zo antwoordden de deelnemers in maart:</p>
+    <div data-reveal class="grid-2" style="margin-top:22px;">
+      <div class="kaart"><div class="nr">86%</div><p style="font-size:15px;">zegt dat AI gebruiken een bewuste keuze is.</p></div>
+      <div class="kaart"><div class="nr">76%</div><p style="font-size:15px;">voelt controle over hoeveel en hoe vaak.</p></div>
+      <div class="kaart"><div class="nr">69%</div><p style="font-size:15px;">kan makkelijk een volledige dag zonder.</p></div>
+      <div class="kaart"><div class="nr">38%</div><p style="font-size:15px;">grijpt soms uit gewoonte naar AI.</p></div>
+    </div>
+    <p style="margin-top:22px;">Twee dingen die je minder vaak leest. In september lagen de scores voor controle en bewuste keuze lager dan in maart. En bewust gebruik steeg met de leeftijd: van gemiddeld 3,54 op 5 bij 18 tot 24 jaar naar 4,50 bij 65-plussers.</p>
+  </div>
+
+  <div class="sectie">
+    <span class="label">Bevinding 3</span>
+    <h2>Versterkt of erbij neergelegd</h2>
+    <p>Mensen die het gevoel hadden dat AI hen meer laat doen, scoorden hoger. Mensen die zich erbij neergelegd hadden, scoorden lager. Eén deelnemer zei dat hij het programmeren mist, maar dat er geen weg terug is.</p>
+    <p>Dat verschil herken ik bij klanten. De ene zegt: "nu kan ik eindelijk dat ding maken waar ik nooit tijd voor had." De andere zegt: "ik moet wel, iedereen doet het." Zelfde tool, heel ander gevoel.</p>
+  </div>
+
+  <div class="sectie">
+    <span class="label">Bevinding 4</span>
+    <h2>Wat AI met je vaardigheden doet</h2>
+    <p>In de interviews vertelden mensen wat er met hun kunnen gebeurd was. Dit zijn de vier grootste groepen:</p>
+    <div data-reveal class="kaart" style="margin-top:22px;">
+      <div class="ruit"><strong style="color:#1c1a1f;">17%</strong> leerde een nieuwe vaardigheid die ze nu als de hunne zien.</div>
+      <div class="ruit"><strong style="color:#1c1a1f;">16%</strong> werkt sneller, zonder dat hun vaardigheden veranderden.</div>
+      <div class="ruit"><strong style="color:#1c1a1f;">16%</strong> leerde een volledig nieuw domein.</div>
+      <div class="ruit" style="margin:0;"><strong style="color:#1c1a1f;">13%</strong> voelt zich zwakker of afhankelijker.</div>
+    </div>
+    <p style="margin-top:22px;">Over het geheel was 80% positief over wat AI in hun leven doet, 15% neutraal en 6% negatief. Let op: dat is geen eigen score van de deelnemers. Claude las de interviews en deelde ze zo in.</p>
+  </div>
+
+  <div class="sectie">
+    <span class="label">Bevinding 5</span>
+    <h2>Jongvolwassenen voelden zich minder bekwaam</h2>
+    <p>Tussen maart en september daalde de score voor "ik voel me bekwaam" licht: 0,09 punt op een schaal van 5. Bij 18- tot 24-jarigen was dat 0,27. En 25% van hen noemde in het interview een vaardigheid die achteruitging, tegenover 7% bij 45-plussers.</p>
+    <p>De onderzoekers vonden geen aanwijzing dat hun Claude-gebruik die daling verklaart. Ze wijzen er zelf op dat september het moment is waarop veel jonge mensen aan een opleiding of een job beginnen. Dan voel je je sowieso even minder zeker.</p>
+    <div class="accent"><p>Heb je jonge mensen in je team of stagiairs? Dan is dit er eentje om in het oog te houden. Laat hen een taak eerst zelf proberen en pas daarna AI erbij nemen.</p></div>
+  </div>
+
+  <div class="sectie">
+    <span class="label">Bevinding 6</span>
+    <h2>Vrouwen gebruikten het anders</h2>
+    <p>14% van de vrouwen in de studie gebruikte Claude Code, de versie waarmee je zelf dingen bouwt. Bij de rest was dat 36%.</p>
+    <p>En in het voorjaar kreeg 8% van de gesprekken van vrouwen een duidelijk naar de mond gepraat antwoord, tegenover 2,6% bij mannen. Dat verschil kromp van ongeveer 6 naar 2 procentpunten zodra de onderzoekers rekening hielden met het soort gesprek. In september was het gedaald naar 1% en 0,5%.</p>
+    <p>Mijn conclusie: vraag altijd zelf om tegenspraak, en probeer de bouwkant eens. Je hoeft er niet technisch voor te zijn.</p>
+  </div>
+
+  <div class="sectie">
+    <div data-reveal class="kaart-donker">
+      <span class="label">Lees dit met een korrel zout</span>
+      <h2>Wat de studie niet bewijst</h2>
+      <div class="ruit"><strong>Het is een observatiestudie.</strong> Ze toont verbanden, geen oorzaken. Misschien gebruiken mensen die zich goed voelen AI gewoon bewuster.</div>
+      <div class="ruit"><strong>Anthropic schreef de vragen zelf.</strong> Het zijn geen gevalideerde of klinische schalen.</div>
+      <div class="ruit"><strong>De deelnemers waren betaalde, actieve Claude-gebruikers</strong> die zich zelf inschreven. Er is geen vergelijking met mensen die geen Claude gebruiken.</div>
+      <div class="ruit"><strong>Iedereen rapporteerde over zichzelf.</strong> Mensen merken niet altijd wat AI met hen doet.</div>
+      <div class="ruit" style="margin:0;"><strong>Maar 28% deed in september opnieuw mee.</strong> 624 van de 2.192.</div>
+      <p style="margin-top:18px;">En het blijft een bedrijf dat zijn eigen product onderzoekt. Dat ze deze beperkingen er zelf bij zetten, vind ik wel correct. Zie het als een eerste signaal, niet als een eindoordeel.</p>
+    </div>
+  </div>
+
+  <div class="sectie" id="doen">
+    <span class="label">Wat je ermee doet</span>
+    <h2>Vier gewoontes, met de prompt erbij</h2>
+    <p>De studie geeft zelf geen advies. Dit is wat ik eruit haal en wat ik zelf doe.</p>
+
+    <div data-reveal class="kaart" style="margin-top:26px;">
+      <div class="stap"><div class="stapnr">01</div><div><h3>Zeg eerst wat je wil</h3><p>Beslis wat je uit het gesprek wil halen voor je het opent. Eén zin volstaat. Open je Claude zonder doel, dan zit je twintig minuten later nog te tikken.</p></div></div>
+    </div>
+    <div class="prompt"><button class="kopieer">Kopieer</button><pre>Ik wil in dit gesprek één ding bereiken: [WAT JE WIL].
+Klaar is het als: [HOE JE WEET DAT HET AF IS].
+Dwaal ik af naar iets anders, zeg het me dan en vraag of ik dat nu wil doen of later.</pre></div>
+
+    <div data-reveal class="kaart" style="margin-top:26px;">
+      <div class="stap"><div class="stapnr">02</div><div><h3>Kies één vaardigheid die je scherp wil houden</h3><p>Schrijven, offertes rekenen, onderhandelen, wat voor jou telt. Laat AI je daarvoor coachen in plaats van het over te nemen.</p></div></div>
+    </div>
+    <div class="prompt"><button class="kopieer">Kopieer</button><pre>Ik wil zelf beter worden in [VAARDIGHEID]. Neem het dus niet van me over.
+Ik plak hieronder mijn eigen versie. Geef me:
+1. Wat al goed is, in één zin.
+2. De twee dingen die het meeste verschil maken als ik ze verbeter, met uitleg waarom.
+3. Eén vraag die me helpt om het zelf te herschrijven.
+Schrijf geen verbeterde versie, tenzij ik erom vraag.
+
+[PLAK HIER JE EIGEN VERSIE]</pre></div>
+
+    <div data-reveal class="kaart" style="margin-top:26px;">
+      <div class="stap"><div class="stapnr">03</div><div><h3>Vraag om tegenspraak</h3><p>AI geeft je graag gelijk. Vraag dus uitdrukkelijk waar je denkwerk zwak is.</p></div></div>
+    </div>
+    <div class="prompt"><button class="kopieer">Kopieer</button><pre>Hieronder staat mijn plan. Geef me geen complimenten.
+Zeg me waar mijn redenering het zwakst is, wat ik over het hoofd zie, en wat iemand die het er niet mee eens is zou antwoorden.
+Ben je het op een punt gewoon met me eens, zeg dan waarom, zodat ik weet dat je het niet zomaar zegt.
+
+[PLAK HIER JE PLAN]</pre></div>
+
+    <div data-reveal class="kaart" style="margin-top:26px;">
+      <div class="stap"><div class="stapnr">04</div><div><h3>Merk op wanneer het gewoonte is</h3><p>38% grijpt soms uit gewoonte naar AI. Ik ook. Betrap je jezelf erop, stop dan even en kies wat je eigenlijk wil. Eén keer per maand doe ik deze check.</p></div></div>
+    </div>
+    <div class="prompt"><button class="kopieer">Kopieer</button><pre>Stel me deze vier vragen, één per keer, en wacht telkens op mijn antwoord:
+1. Was AI gebruiken deze week meestal een bewuste keuze?
+2. Heb ik controle over hoeveel en hoe vaak ik het gebruik?
+3. Zou ik makkelijk een volledige dag zonder kunnen?
+4. Hoe vaak greep ik ernaar uit gewoonte, zonder duidelijk doel?
+
+Vat daarna in drie zinnen samen wat je hoort, en stel één kleine aanpassing voor die ik volgende week kan proberen. Oordeel niet.</pre></div>
+    <div class="accent"><p>Gebruik je Claude? Onder Instellingen, bij Reflect, staat je maandoverzicht. Sinds 1 december toont dat ook een schatting van je tijd met Claude. Handig om naast je antwoorden te leggen.</p></div>
+  </div>
+
+  <div class="sectie">
+    <div data-reveal class="kaart-donker">
+      <span class="label">Wat ik erover denk</span>
+      <h2>De vraag is niet "te veel?"</h2>
+      <p>Ik krijg vaak de vraag of ik niet te veel met AI bezig ben. Eerlijk: ik zit er uren per dag in. Wat voor mij het verschil maakt, is of ik weet waarom ik het venster open.</p>
+      <p><strong>Laat ik AI iets doen dat ik niet wil leren, dan is dat tijdwinst. Laat ik het iets doen dat ik eigenlijk zelf wil kunnen, dan betaal ik daar later voor.</strong> Dat onderscheid moet je zelf maken. Geen studie doet dat in jouw plaats.</p>
+    </div>
+  </div>
+
+<div class="sectie"><span class="label">Veelgestelde vragen</span><h2>Nog vragen?</h2><div class="faq"><h3>Is veel AI gebruiken slecht voor je welzijn?</h3><p>Deze studie vond daar geen aanwijzing voor. Het aantal minuten, dagen en gesprekken hing bijna niet samen met hoe mensen zich voelden, ook niet bij de 5% zwaarste gebruikers. Hoe bewust iemand AI gebruikte, hing er wel mee samen.</p></div>
+<div class="faq"><h3>Bewijst de studie dat bewust gebruik je gelukkiger maakt?</h3><p>Nee. Het is een observatiestudie. Ze toont een verband, geen oorzaak. Het kan ook zijn dat mensen die zich goed voelen AI bewuster gebruiken.</p></div>
+<div class="faq"><h3>Word je dommer van AI?</h3><p>In de interviews voelde 13% zich zwakker of afhankelijker. 17% leerde een nieuwe vaardigheid die ze nu als de hunne zien, en 16% leerde een volledig nieuw domein. Het hangt dus af van wat je ermee doet.</p></div>
+<div class="faq"><h3>Wie deed de studie en wie deed mee?</h3><p>Anthropic, het bedrijf achter Claude. In maart 2026 deden 2.192 actieve Claude-gebruikers mee, 624 van hen opnieuw in september. Ze werden betaald en schreven zich zelf in. Mensen die geen Claude gebruiken, zaten er niet bij.</p></div>
+<div class="faq"><h3>Geldt dit ook voor ChatGPT of Gemini?</h3><p>Dat weten we niet. De studie ging enkel over gebruikers van Claude. De vier vragen over bewust gebruik kan je jezelf wel bij elke AI-tool stellen.</p></div></div>
+<div class="sectie"><span class="label">Bron</span><p style="font-size:15px;"><a href="https://www.anthropic.com/research/wellbeing-ai-use" target="_blank" rel="noopener" style="color:#1c1a1f; text-decoration:underline;">Anthropic, Wellbeing and AI use: A study of 2,000 Claude users (2 december 2026)</a><br><a href="https://support.claude.com/en/articles/12138966-release-notes" target="_blank" rel="noopener" style="color:#1c1a1f; text-decoration:underline;">Claude release notes</a> (voor het maandoverzicht)<br>De vier gewoontes en de prompts zijn van mij, niet van de onderzoekers.</p></div>
+
+  <div class="sectie" style="padding-bottom:56px;">
+    <div style="background:linear-gradient(135deg,#ff4d24 0%,#ff7a3d 100%); background-color:#ff4d24; border-radius:24px; padding:48px 36px; text-align:center;">
+      <h2 style="color:#fff;">Wil je Claude van A tot Z leren kennen?</h2>
+      <p style="color:#ffe4da; max-width:580px; margin:0 auto 24px;">De eerste challenge van 2027 start dinsdag 12 januari. Vier live sessies, maximaal 25 plekken, en je bouwt je eerste eigen tool.</p>
+      <a href="/challenge/" style="display:inline-block; background:#1c1a1f; color:#fff; padding:16px 32px; border-radius:12px; font-weight:600; text-decoration:none;">Bekijk de challenge</a>
+    </div>
+  </div>
+</section>
+
+<section style="max-width:1000px; margin:0 auto; padding:0 32px 56px;"><p style="margin:0; font-size:15px;">Lees ook: <a href="/veilig-met-ai-gids/" class="tekstlink">Wat je nooit in ChatGPT of Claude plakt</a> · <a href="/gidsen/" style="font-weight:600; color:#ff4d24;">Bekijk alle gidsen →</a></p></section>
+<footer style="border-top:1px solid #e6ddcb;">
+  <div style="max-width:1240px; margin:0 auto; padding:28px 32px; display:flex; justify-content:space-between; align-items:center; font-size:14px; color:#8a8378; flex-wrap:wrap; gap:12px;">
+    <a href="/" class="logo" style="font-family:'Archivo'; font-weight:900; font-size:18px; letter-spacing:-.5px; color:#1c1a1f;">Ask<span style="color:#ff4d24;">Lien</span><span style="font-weight:400; color:#8a8378;">.ai</span></a>
+    <div style="display:flex; gap:24px;"><a href="/gidsen/">Alle gidsen</a><a href="https://www.instagram.com/asklien.ai/" target="_blank" rel="noopener">Instagram</a><a href="/">Terug naar de site</a></div>
+    <div>© 2026 asklien.ai · Lien Pletinckx · <a href="/privacy/">Privacy en cookies</a> · <a href="#cookievoorkeuren">Cookievoorkeuren</a></div>
+  </div>
+</footer>
+
+<script src="/js/site.js?v=4"></script>
+<script>
+document.querySelectorAll('.kopieer').forEach(function(b){
+  b.addEventListener('click', function(){
+    var t = b.parentElement.querySelector('pre').innerText;
+    navigator.clipboard.writeText(t).then(function(){
+      b.textContent = 'Gekopieerd ✓'; b.classList.add('ok');
+      setTimeout(function(){ b.textContent='Kopieer'; b.classList.remove('ok'); }, 1800);
+    });
+  });
+});
+</script>
+<script src="/js/analytics.js?v=7" defer></script>
+<script src="/js/menu.js?v=4" defer></script>
+</body>
+</html>
