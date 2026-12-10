@@ -37,6 +37,7 @@ Taal: Nederlands, met een Engelstalige versie voor bedrijven op https://asklien.
 ## Gratis gidsen (Nederlandstalig)
 
 - [Alle gidsen](https://asklien.ai/gidsen/)
+- [Projecten in Claude zijn veranderd: klassieke projecten naast de nieuwe projecten met draden, waar je ze vindt en 3 prompts om te starten](https://asklien.ai/claude-projecten-gids/)
 - [Van vision board naar jaarbord: met Claude een jaarplan bouwen met doelen, weekritmes en je agenda, in 4 prompts](https://asklien.ai/jaarbord-gids/)
 - [ChatGPT dots: voor wie, hoe je er een instelt, 6 voorbeeldtaken en waar je mee oppast](https://asklien.ai/chatgpt-dots-gids/)
 - [AI en je welzijn: wat de studie van Anthropic bij 2.000 Claude-gebruikers zegt, met 4 prompts](https://asklien.ai/ai-en-welzijn-gids/)
