@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#ff4d24">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vibecoden met Claude Code of Codex, live in België — AskLien.ai</title>
+<meta name="description" content="In januari ben ik in België. Ik denk aan een bouwdag waar je met Claude Code je eigen tool bouwt. Help me kiezen waar, hoe en tegen welke prijs.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800;900&family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css?v=15">
+<style>
+  .veld { display:flex; flex-direction:column; gap:6px; }
+  .veld label.hoofdlabel { font-size:14.5px; font-weight:600; }
+  .veld input[type=text], .veld input[type=email], .veld select, .veld textarea { padding:12px 14px; border:1px solid #e6ddcb; border-radius:8px; font-size:15px; font-family:inherit; background:#fff; resize:vertical; }
+  .checkrow { display:flex; align-items:flex-start; gap:10px; font-size:14.5px; line-height:1.5; color:#57534a; cursor:pointer; }
+  .checkrow input { margin-top:3px; accent-color:#ff4d24; width:16px; height:16px; flex-shrink:0; }
+  .scorerow { display:flex; gap:8px; flex-wrap:wrap; }
+  .scorerow label { display:flex; align-items:center; justify-content:center; width:42px; height:42px; border:1px solid #e6ddcb; border-radius:8px; font-weight:600; cursor:pointer; background:#fff; }
+  .scorerow input { display:none; }
+  .scorerow label:has(input:checked) { background:#ff4d24; border-color:#ff4d24; color:#fff; }
+  .sectiekop { display:flex; align-items:center; gap:12px; margin:14px 0 2px; }
+  .sectiekop .nr { font-family:'Archivo'; font-weight:900; font-size:22px; color:#ff4d24; }
+  .sectiekop h2 { margin:0; font-family:'Archivo'; font-weight:800; font-size:20px; letter-spacing:-.5px; }
+</style>
+</head>
+<body id="top">
+
+<nav style="position:sticky; top:0; z-index:50; background:rgba(246,241,231,.92); backdrop-filter:blur(10px); border-bottom:1px solid #e6ddcb;">
+  <div style="max-width:1240px; margin:0 auto; padding:18px 32px; display:flex; align-items:center; justify-content:space-between;">
+    <a href="/" class="logo" style="font-family:'Archivo'; font-weight:900; font-size:24px; letter-spacing:-1px;">Ask<span style="color:#ff4d24;">Lien</span><span style="font-weight:400; color:#8a8378;">.ai</span></a>
+    <div style="display:flex; align-items:center; gap:10px; font-size:14px; font-weight:500; color:#8a8378;">
+      <span style="width:8px; height:8px; border-radius:50%; background:#2fa36b;"></span>±4 minuten
+    </div>
+  </div>
+</nav>
+
+<header style="max-width:760px; margin:0 auto; padding:64px 32px 16px; text-align:center;">
+  <div style="font-family:'Archivo'; font-weight:800; font-size:13px; letter-spacing:2px; color:#ff4d24; margin-bottom:14px; animation:riseIn .7s cubic-bezier(.2,.8,.2,1) both;">BOUWDAG · JANUARI 2027 · LIVE IN BELGIË</div>
+  <h1 style="margin:0 0 16px; font-family:'Archivo'; font-weight:900; font-size:clamp(34px,5.5vw,52px); letter-spacing:-2px; line-height:1.02; animation:riseIn .7s cubic-bezier(.2,.8,.2,1) .1s both;">Vibecoden met Claude Code of Codex: van nul tot live<span style="color:#ff4d24;">.</span></h1>
+  <p style="margin:0; font-size:17px; line-height:1.6; color:#57534a; animation:riseIn .7s cubic-bezier(.2,.8,.2,1) .2s both;">In januari ben ik twee weken in België. Ik denk eraan om dan een bouwdag te organiseren. Voor ik iets vastleg, wil ik zeker zijn dat het klopt: de plaats, de formule en de prijs. Jouw antwoorden helpen me kiezen.</p>
+</header>
+
+<section style="max-width:680px; margin:0 auto; padding:24px 32px 0;">
+  <div data-reveal style="background:#1c1a1f; color:#f6f1e7; border-radius:20px; padding:36px 40px;">
+    <div style="font-family:'Archivo'; font-weight:800; font-size:13px; letter-spacing:2px; color:#ff7a3d; margin-bottom:12px;">WAT IS EEN BOUWDAG?</div>
+    <p style="margin:0 0 18px; font-size:16px; line-height:1.65; color:#b3ab9e;">Samen in één zaal, met je laptop. Je gaat naar huis met een tool die werkt. Je hoeft vooraf nog niet te weten wat je wil bouwen, en technische kennis heb je niet nodig.</p>
+    <div style="display:flex; flex-direction:column; gap:12px; font-size:15.5px; line-height:1.55; color:#f6f1e7;">
+      <div><span style="font-family:'Archivo'; font-weight:900; color:#ff4d24;">01</span>&nbsp; <strong>Eerst samen kiezen.</strong> We bekijken wat jou vandaag het meeste tijd kost, bepalen wat eerst komt, en kiezen de tool die daarbij past</div>
+      <div><span style="font-family:'Archivo'; font-weight:900; color:#ff4d24;">02</span>&nbsp; <strong>Opstarten en je eerste app.</strong> Je laptop klaarzetten, Claude Code of Codex leren kennen, en je eerste app online zetten op een eigen link</div>
+      <div><span style="font-family:'Archivo'; font-weight:900; color:#ff4d24;">03</span>&nbsp; <strong>Schermen, gegevens en login.</strong> Je bouwt wat je gebruiker ziet, koppelt een plek waar je gegevens bewaard blijven, en voegt een login toe</div>
+      <div><span style="font-family:'Archivo'; font-weight:900; color:#ff4d24;">04</span>&nbsp; <strong>Koppelingen en betalen.</strong> Je tool praat met de tools die je al gebruikt, en kan online betalingen ontvangen als je dat nodig hebt</div>
+      <div><span style="font-family:'Archivo'; font-weight:900; color:#ff4d24;">05</span>&nbsp; <strong>Live zetten en tonen.</strong> Afwerken, online zetten, en aan de groep tonen wat je zelf gebouwd hebt</div>
+    </div>
+    <p style="margin:18px 0 0; font-size:15px; line-height:1.6; color:#b3ab9e;">Je leert het aanpakken zoals het hoort: eerst in gewone taal uitschrijven wat je tool moet doen, je AI vaste instructies meegeven, en gericht sturen in plaats van te gokken. Echte bouwstenen, geen speelgoed.</p>
+    <p style="margin:14px 0 0; font-size:15px; line-height:1.6; color:#b3ab9e;"><strong style="color:#f6f1e7;">Veilig, van bij de start.</strong> We bouwen het meteen zoals het hoort: de gegevens van jou en je klanten zijn afgeschermd, wachtwoorden en sleutels staan nergens open, en je weet wat je wel en niet online zet. Daar hamer ik op, de hele dag.</p>
+    <p style="margin:14px 0 0; font-size:15px; line-height:1.6; color:#b3ab9e;"><strong style="color:#f6f1e7;">Je kiest zelf waarmee je bouwt:</strong> Claude Code of Codex. En al je andere AI-vragen zijn welkom, ook als ze niets met bouwen te maken hebben.</p>
+    <p style="margin:20px 0 0; font-size:15px; line-height:1.6; color:#b3ab9e;">Breng je laptop mee. Een idee dat je al maanden voor je uit schuift mag, maar het hoeft niet.</p>
+  </div>
+</section>
+
+<section style="max-width:680px; margin:0 auto; padding:24px 32px 120px;">
+  <form data-reveal action="https://formsubmit.co/hello@asklien.ai" method="POST" style="display:flex; flex-direction:column; gap:22px; background:#fff; border-radius:20px; padding:40px;">
+    <input type="hidden" name="_subject" value="Bevraging bouwdag ingevuld">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_next" value="https://asklien.ai/bedankt-bouwdag/">
+    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+    <p style="margin:0; font-size:14.5px; line-height:1.55; color:#8a8378;">Dit is een bevraging, geen inschrijving. Je zit nergens aan vast.</p>
+
+    <div class="sectiekop"><span class="nr">01</span><h2>Over jou</h2></div>
+
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+      <div class="veld">
+        <label class="hoofdlabel">Voornaam</label>
+        <input type="text" name="Naam" required>
+      </div>
+      <div class="veld">
+        <label class="hoofdlabel">E-mail</label>
+        <input type="email" name="Email" required>
+      </div>
+    </div>
+
+    <div class="veld">
+      <label class="hoofdlabel">Wat doe je?</label>
+      <select name="Wat doe je" required>
+        <option value="">Kies</option>
+        <option>Zelfstandige, ik werk alleen</option>
+        <option>Zaakvoerder met een team</option>
+        <option>Werknemer</option>
+        <option>Iets anders</option>
+      </select>
+    </div>
+
+    <div class="veld">
+      <label class="hoofdlabel">In welke sector werk je?</label>
+      <input type="text" name="Sector" placeholder="Bv. boekhouding, horeca, coaching, bouw, zorg...">
+    </div>
+
+    <div class="sectiekop"><span class="nr">02</span><h2>Is dit iets voor jou?</h2></div>
+
+    <div class="veld">
+      <label class="hoofdlabel">Spreekt zo'n bouwdag je aan?</label>
+      <select name="Interesse" required>
+        <option value="">Kies</option>
+        <option>Ja, dit spreekt me aan</option>
+        <option>Misschien, het hangt af van de plaats, de datum en de prijs</option>
+        <option>Liever online dan live</option>
+        <option>Nee, dit is niets voor mij</option>
+      </select>
+    </div>
+
+    <div class="veld">
+      <label class="hoofdlabel">Heb je al een idee wat je wil bouwen? Hoeft niet, we bekijken het samen</label>
+      <textarea name="Wat bouwen" rows="3" placeholder="Bv. een boekingssysteem voor mijn praktijk, een offertetool, een dashboard met mijn cijfers, een klantenportaal..."></textarea>
+    </div>
+
+    <div class="veld">
+      <label class="hoofdlabel">Wat kost je vandaag het meeste tijd?</label>
+      <textarea name="Tijdrover" rows="2"></textarea>
+    </div>
+
+    <div class="sectiekop"><span class="nr">03</span><h2>Waar en wanneer</h2></div>
+
+    <div class="veld">
+      <label class="hoofdlabel">Welke regio past voor jou? (meerdere mogelijk)</label>
+      <div style="display:flex; flex-direction:column; gap:10px; margin-top:4px;">
+        <label class="checkrow"><input type="checkbox" name="Regio" value="Gent"> Gent</label>
+        <label class="checkrow"><input type="checkbox" name="Regio" value="Antwerpen"> Antwerpen</label>
+        <label class="checkrow"><input type="checkbox" name="Regio" value="Brussel"> Brussel</label>
+        <label class="checkrow"><input type="checkbox" name="Regio" value="Leuven"> Leuven</label>
+        <label class="checkrow"><input type="checkbox" name="Regio" value="Hasselt"> Hasselt</label>
+        <label class="checkrow"><input type="checkbox" name="Regio" value="Brugge of Kortrijk"> Brugge of Kortrijk</label>
+        <label class="checkrow"><input type="checkbox" name="Regio" value="Maakt niet uit"> Maakt niet uit, ik kom wel</label>
+      </div>
+    </div>
+
+    <div class="veld">
+      <label class="hoofdlabel">Hoe ver zou je maximaal willen rijden?</label>
+      <select name="Reistijd">
+        <option value="">Kies</option>
+        <option>Maximaal 30 minuten</option>
+        <option>Maximaal 1 uur</option>
+        <option>Meer dan 1 uur is geen probleem</option>
+      </select>
+    </div>
+
+    <div class="veld">
+      <label class="hoofdlabel">Wat lijkt je het best: één dag of twee dagen?</label>
+      <select name="Formule" required>
+        <option value="">Kies</option>
+        <option>Eén volle dag</option>
+        <option>Twee dagen na elkaar</option>
+        <option>Twee losse dagen, met een week ertussen</option>
+        <option>Maakt niet uit</option>
+      </select>
+    </div>
+
+    <div class="veld">
+      <label class="hoofdlabel">Welke dagen zouden voor jou passen? (meerdere mogelijk)</label>
+      <div style="display:flex; flex-direction:column; gap:10px; margin-top:4px;">
+        <label class="checkrow"><input type="checkbox" name="Dagen" value="Weekdag"> Een weekdag</label>
+        <label class="checkrow"><input type="checkbox" name="Dagen" value="Zaterdag"> Zaterdag</label>
+        <label class="checkrow"><input type="checkbox" name="Dagen" value="Zondag"> Zondag</label>
+      </div>
+    </div>
+
+    <div class="veld">
+      <label class="hoofdlabel">Welke periode in januari zou passen? (meerdere mogelijk)</label>
+      <div style="display:flex; flex-direction:column; gap:10px; margin-top:4px;">
+        <label class="checkrow"><input type="checkbox" name="Periode" value="Weekend 9-10 januari"> Het weekend van 9 en 10 januari</label>
+        <label class="checkrow"><input type="checkbox" name="Periode" value="Week van 11 januari"> De week van 11 januari</label>
+        <label class="checkrow"><input type="checkbox" name="Periode" value="Weekend 16-17 januari"> Het weekend van 16 en 17 januari</label>
+        <label class="checkrow"><input type="checkbox" name="Periode" value="Week van 18 januari"> De week van 18 januari</label>
+      </div>
+    </div>
+
+    <div class="sectiekop"><span class="nr">04</span><h2>Waar sta je vandaag?</h2></div>
+
+    <div class="veld">
+      <label class="hoofdlabel">Hoe ver sta je met Claude Code of Codex?</label>
+      <select name="Niveau" required>
+        <option value="">Kies</option>
+        <option>Ik heb er nog nooit mee gewerkt</option>
+        <option>Ik heb het al eens geprobeerd</option>
+        <option>Ik bouw er al dingen mee</option>
+      </select>
+    </div>
+
+    <div class="veld">
+      <label class="hoofdlabel">Waarmee zou je willen bouwen?</label>
+      <select name="Bouwen met">
+        <option value="">Kies</option>
+        <option>Claude Code</option>
+        <option>Codex (van OpenAI)</option>
+        <option>Ik weet het niet, help me kiezen</option>
+      </select>
+    </div>
+
+    <div class="veld">
+      <label class="hoofdlabel">Welke andere AI-vragen wil je zeker stellen?</label>
+      <textarea name="Andere AI-vragen" rows="2" placeholder="Mag over alles gaan, niet enkel over bouwen"></textarea>
+    </div>
+
+    <div class="veld">
+      <label class="hoofdlabel">Deed je al mee aan de challenge Claude in 10 dagen?</label>
+      <select name="Challenge gedaan">
+        <option value="">Kies</option>
+        <option>Ja</option>
+        <option>Nee</option>
+      </select>
+    </div>
+
+    <div class="veld">
+      <label class="hoofdlabel">Welk Claude-abonnement heb je?</label>
+      <select name="Abonnement">
+        <option value="">Kies</option>
+        <option>Gratis</option>
+        <option>Pro</option>
+        <option>Max</option>
+        <option>Team of Enterprise</option>
+        <option>Ik weet het niet</option>
+      </select>
+    </div>
+
+    <div class="veld">
+      <label class="hoofdlabel">Op welke laptop werk je?</label>
+      <select name="Laptop">
+        <option value="">Kies</option>
+        <option>Mac</option>
+        <option>Windows</option>
+        <option>Ik heb geen laptop</option>
+      </select>
+    </div>
+
+    <div class="sectiekop"><span class="nr">05</span><h2>Wat verwacht je?</h2></div>
+
+    <div class="veld">
+      <label class="hoofdlabel">Wanneer is zo'n dag voor jou geslaagd? (meerdere mogelijk)</label>
+      <div style="display:flex; flex-direction:column; gap:10px; margin-top:4px;">
+        <label class="checkrow"><input type="checkbox" name="Geslaagd als" value="Werkende tool"> Ik ga naar huis met een tool die werkt en online staat</label>
+        <label class="checkrow"><input type="checkbox" name="Geslaagd als" value="Veilig gebouwd"> Ik weet dat mijn tool veilig in elkaar zit</label>
+        <label class="checkrow"><input type="checkbox" name="Geslaagd als" value="Zelf verder kunnen"> Ik weet hoe ik er thuis zelf aan verder bouw</label>
+        <label class="checkrow"><input type="checkbox" name="Geslaagd als" value="Weten welke tool"> Ik weet welke tool ik waarvoor gebruik</label>
+        <label class="checkrow"><input type="checkbox" name="Geslaagd als" value="Prioriteiten"> Ik weet wat ik eerst moet aanpakken in mijn zaak</label>
+        <label class="checkrow"><input type="checkbox" name="Geslaagd als" value="Mensen ontmoeten"> Ik heb andere ondernemers ontmoet die hiermee bezig zijn</label>
+        <label class="checkrow"><input type="checkbox" name="Geslaagd als" value="Persoonlijke hulp"> Lien heeft persoonlijk met mij meegekeken</label>
+      </div>
+    </div>
+
+    <div class="veld">
+      <label class="hoofdlabel">Wat zou er voor jou zeker in moeten zitten? (meerdere mogelijk)</label>
+      <div style="display:flex; flex-direction:column; gap:10px; margin-top:4px;">
+        <label class="checkrow"><input type="checkbox" name="Moet erin zitten" value="Kleine groep"> Een kleine groep, zodat er tijd is voor mijn vragen</label>
+        <label class="checkrow"><input type="checkbox" name="Moet erin zitten" value="Voorbereiding"> Een korte voorbereiding vooraf, zodat mijn laptop klaarstaat</label>
+        <label class="checkrow"><input type="checkbox" name="Moet erin zitten" value="Stappenplan"> Een stappenplan om thuis verder te bouwen</label>
+        <label class="checkrow"><input type="checkbox" name="Moet erin zitten" value="Opvolgsessie"> Een online opvolgsessie een paar weken later</label>
+        <label class="checkrow"><input type="checkbox" name="Moet erin zitten" value="Opname of notities"> Een opname of uitgeschreven notities</label>
+        <label class="checkrow"><input type="checkbox" name="Moet erin zitten" value="Lunch"> Lunch en koffie</label>
+      </div>
+    </div>
+
+    <div class="veld">
+      <label class="hoofdlabel">Wat zou je tegenhouden? (meerdere mogelijk)</label>
+      <div style="display:flex; flex-direction:column; gap:10px; margin-top:4px;">
+        <label class="checkrow"><input type="checkbox" name="Houdt tegen" value="Prijs"> De prijs</label>
+        <label class="checkrow"><input type="checkbox" name="Houdt tegen" value="Afstand"> De afstand</label>
+        <label class="checkrow"><input type="checkbox" name="Houdt tegen" value="Datum"> De datum</label>
+        <label class="checkrow"><input type="checkbox" name="Houdt tegen" value="Te technisch"> Schrik dat het te technisch is</label>
+        <label class="checkrow"><input type="checkbox" name="Houdt tegen" value="Veiligheid"> Twijfel of wat ik bouw wel veilig is</label>
+        <label class="checkrow"><input type="checkbox" name="Houdt tegen" value="Geen tijd"> Een hele dag vrijmaken</label>
+        <label class="checkrow"><input type="checkbox" name="Houdt tegen" value="Liever online"> Ik volg liever online</label>
+        <label class="checkrow"><input type="checkbox" name="Houdt tegen" value="Niets"> Niets, ik zou komen</label>
+      </div>
+    </div>
+
+    <div class="sectiekop"><span class="nr">06</span><h2>De prijs</h2></div>
+
+    <p style="margin:0; font-size:14.5px; line-height:1.55; color:#8a8378;">Eerlijk antwoorden helpt mij het meest. Alle bedragen zijn per persoon en exclusief btw.</p>
+
+    <div class="veld">
+      <label class="hoofdlabel">Wat zou je betalen voor één volle dag?</label>
+      <select name="Prijs 1 dag" required>
+        <option value="">Kies</option>
+        <option>Minder dan 150 euro</option>
+        <option>150 tot 250 euro</option>
+        <option>250 tot 400 euro</option>
+        <option>400 tot 600 euro</option>
+        <option>Meer dan 600 euro</option>
+      </select>
+    </div>
+
+    <div class="veld">
+      <label class="hoofdlabel">En voor twee dagen?</label>
+      <select name="Prijs 2 dagen">
+        <option value="">Kies</option>
+        <option>Minder dan 300 euro</option>
+        <option>300 tot 500 euro</option>
+        <option>500 tot 800 euro</option>
+        <option>800 tot 1.200 euro</option>
+        <option>Meer dan 1.200 euro</option>
+        <option>Twee dagen is niets voor mij</option>
+      </select>
+    </div>
+
+    <div class="veld">
+      <label class="hoofdlabel">Vanaf welk bedrag haak je af?</label>
+      <input type="text" name="Te duur vanaf" placeholder="Bv. 500 euro">
+    </div>
+
+    <div class="veld">
+      <label class="hoofdlabel">Zou je bijbetalen voor opvolging achteraf?</label>
+      <select name="Opvolging betalend">
+        <option value="">Kies</option>
+        <option>Ja, voor een extra online sessie een paar weken later</option>
+        <option>Ja, voor een maand hulp bij mijn vragen</option>
+        <option>Nee, de dag zelf is genoeg</option>
+        <option>Hangt af van de prijs</option>
+      </select>
+    </div>
+
+    <div class="veld">
+      <label class="hoofdlabel">Betaal je dit zelf of via je zaak?</label>
+      <select name="Wie betaalt">
+        <option value="">Kies</option>
+        <option>Via mijn zaak</option>
+        <option>Zelf, als particulier</option>
+        <option>Mijn werkgever</option>
+        <option>Ik weet het nog niet</option>
+      </select>
+    </div>
+
+    <div class="veld">
+      <label class="hoofdlabel">Zou je alleen komen of met collega's?</label>
+      <select name="Met wie">
+        <option value="">Kies</option>
+        <option>Alleen</option>
+        <option>Met één collega</option>
+        <option>Met mijn team (drie of meer)</option>
+        <option>Liever een bouwdag enkel voor ons bedrijf</option>
+      </select>
+    </div>
+
+    <div class="veld">
+      <label class="hoofdlabel">Mag ik je persoonlijk contacteren als het doorgaat?</label>
+      <select name="Contact">
+        <option value="">Kies</option>
+        <option>Ja, mail me</option>
+        <option>Ja, bel me gerust (zet je nummer hieronder)</option>
+        <option>Nee, ik volg het wel via de nieuwsbrief</option>
+      </select>
+    </div>
+
+    <div class="veld">
+      <label class="hoofdlabel">Nog iets dat ik moet weten?</label>
+      <textarea name="Extra" rows="2"></textarea>
+    </div>
+
+    <button type="submit" class="btn-primary" style="background:#ff4d24; color:#fff; font-weight:600; font-size:16px; padding:16px; border-radius:10px; border:none; cursor:pointer; margin-top:4px;">Verstuur mijn antwoorden →</button>
+    <p style="margin:0; font-size:13px; color:#8a8378; text-align:center;">Je gegevens gebruik ik enkel voor deze bevraging en om je te laten weten of de bouwdag doorgaat.</p>
+  </form>
+</section>
+
+<footer style="border-top:1px solid #e6ddcb;">
+  <div style="max-width:1240px; margin:0 auto; padding:28px 32px; display:flex; justify-content:space-between; align-items:center; font-size:14px; color:#8a8378; flex-wrap:wrap; gap:12px;">
+    <a href="/" class="logo" style="font-family:'Archivo'; font-weight:900; font-size:18px; letter-spacing:-.5px; color:#1c1a1f;">Ask<span style="color:#ff4d24;">Lien</span><span style="font-weight:400; color:#8a8378;">.ai</span></a>
+    <div style="display:flex; gap:24px;"><a href="/ai-audit/">AI Audit</a><a href="/">Terug naar de site</a></div>
+    <div>© 2026 asklien.ai · Lien Pletinckx · <a href="/privacy/">Privacy en cookies</a> · <a href="#cookievoorkeuren">Cookievoorkeuren</a></div>
+  </div>
+</footer>
+
+<script src="/js/site.js?v=4"></script>
+<script src="/js/analytics.js?v=7" defer></script>
+<script src="/js/menu.js?v=4" defer></script>
+</body>
+</html>
