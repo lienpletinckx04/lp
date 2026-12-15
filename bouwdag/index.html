@@ -65,10 +65,7 @@
 </section>
 
 <section style="max-width:680px; margin:0 auto; padding:24px 32px 120px;">
-  <form data-reveal action="https://formsubmit.co/hello@asklien.ai" method="POST" style="display:flex; flex-direction:column; gap:22px; background:#fff; border-radius:20px; padding:40px;">
-    <input type="hidden" name="_subject" value="Bevraging bouwdag ingevuld">
-    <input type="hidden" name="_template" value="table">
-    <input type="hidden" name="_next" value="https://asklien.ai/bedankt-bouwdag/">
+  <form id="bouwdag" data-reveal action="/bedankt-bouwdag/" method="GET" style="display:flex; flex-direction:column; gap:22px; background:#fff; border-radius:20px; padding:40px;">
     <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
 
     <p style="margin:0; font-size:14.5px; line-height:1.55; color:#8a8378;">Dit is een bevraging, geen inschrijving. Je zit nergens aan vast.</p>
@@ -373,6 +370,47 @@
     <div>© 2026 asklien.ai · Lien Pletinckx · <a href="/privacy/">Privacy en cookies</a> · <a href="#cookievoorkeuren">Cookievoorkeuren</a></div>
   </div>
 </footer>
+
+<script>
+(function () {
+  var f = document.getElementById('bouwdag');
+  var knop = f.querySelector('button[type=submit]');
+  var knoptekst = knop.textContent;
+  var fout = document.createElement('p');
+  fout.style.cssText = 'margin:0; color:#b3261e; font-size:14.5px; display:none;';
+  knop.parentNode.insertBefore(fout, knop.nextSibling);
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (f.querySelector('[name=_honey]').value) return;
+    var fd = new FormData(f), ant = {}, naam = '', email = '';
+    fd.forEach(function (v, k) {
+      if (k === '_honey') return;
+      if (k === 'Naam') { naam = v; return; }
+      if (k === 'Email') { email = v; return; }
+      if (!v) return;
+      if (ant[k] === undefined) ant[k] = v;
+      else ant[k] = [].concat(ant[k], v);
+    });
+    knop.disabled = true; knop.textContent = 'Bezig...'; fout.style.display = 'none';
+    fetch('https://vgrlwcocnveysurkahuz.supabase.co/rest/v1/bouwdag_antwoorden', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'apikey': 'sb_publishable_KhneoLkf0_X66zrIvwkDcA_FVKE-XZS',
+        'Prefer': 'return=minimal'
+      },
+      body: JSON.stringify({ naam: naam, email: email, antwoorden: ant })
+    }).then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      location.href = '/bedankt-bouwdag/';
+    }).catch(function () {
+      knop.disabled = false; knop.textContent = knoptekst;
+      fout.textContent = 'Versturen is niet gelukt. Probeer het zo meteen nog eens, of stuur me je antwoorden via hello@asklien.ai.';
+      fout.style.display = 'block';
+    });
+  });
+})();
+</script>
 
 <script src="/js/site.js?v=4"></script>
 <script src="/js/analytics.js?v=7" defer></script>
