@@ -135,7 +135,8 @@
     statsUitleg: 'seeing which pages are read, so I know what to write more about.',
     ads: 'Advertising',
     adsUitleg: 'measuring whether my ads on Facebook and Instagram work, and showing you there later what you looked at.',
-    nee: 'No, thanks', ja: 'Yes, all of it', bewaar: 'Save my choice'
+    nee: 'No, thanks', ja: 'Yes, all of it', bewaar: 'Save my choice',
+    kort: 'May I use cookies?', zelf: 'Choose myself'
   } : {
     titel: 'Cookievoorkeuren',
     vraag: 'Mag ik cookies gebruiken? Je kiest zelf waarvoor, en je kan het altijd wijzigen.',
@@ -144,48 +145,68 @@
     statsUitleg: 'zien welke pagina\'s gelezen worden, zodat ik weet waar ik meer over moet schrijven.',
     ads: 'Advertenties',
     adsUitleg: 'meten of mijn advertenties op Facebook en Instagram werken, en je daar later nog eens tonen wat je bekeek.',
-    nee: 'Nee, bedankt', ja: 'Ja, alles mag', bewaar: 'Bewaar mijn keuze'
+    nee: 'Nee, bedankt', ja: 'Ja, alles mag', bewaar: 'Bewaar mijn keuze',
+    kort: 'Mag ik cookies gebruiken?', zelf: 'Zelf kiezen'
   };
 
   var banner = null;
   function sluit() { if (banner) { banner.remove(); banner = null; } }
 
-  function toonBanner() {
+  // Op gsm tonen we bij een eerste bezoek een smalle balk: de vraag, Nee en Ja,
+  // en 'Zelf kiezen' om de twee vinkjes open te klappen. Via de link
+  // #cookievoorkeuren (volledig === true) staat alles meteen open.
+  function toonBanner(volledig) {
     if (banner) return;
+    var smal = volledig !== true && window.innerWidth < 640;
     banner = document.createElement('div');
     banner.setAttribute('role', 'dialog');
     banner.setAttribute('aria-label', T.titel);
     banner.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;' +
       'max-width:560px;margin:0 auto;background:#1c1a1f;color:#f6f1e7;border-radius:16px;' +
-      'padding:22px 24px;box-shadow:0 10px 40px rgba(0,0,0,.28);' +
+      'padding:' + (smal ? '14px 16px' : '22px 24px') + ';box-shadow:0 10px 40px rgba(0,0,0,.28);' +
       'max-height:calc(100vh - 32px);overflow-y:auto;' +
       "font-family:'Schibsted Grotesk',system-ui,sans-serif;";
 
-    var knop = 'flex:1;min-width:140px;background:#ff4d24;color:#fff;border:none;' +
-      'border-radius:9px;padding:13px 20px;font:inherit;font-weight:600;font-size:15px;cursor:pointer;';
+    if (smal) { banner.style.left = '10px'; banner.style.right = '10px'; banner.style.bottom = '10px'; }
+
+    var knop = 'flex:1;min-width:' + (smal ? '110px' : '140px') + ';background:#ff4d24;color:#fff;border:none;' +
+      'border-radius:9px;padding:' + (smal ? '11px 14px' : '13px 20px') + ';font:inherit;font-weight:600;font-size:15px;cursor:pointer;';
     var rij = 'display:flex;gap:12px;align-items:flex-start;margin:0 0 12px;font-size:14px;' +
       'line-height:1.5;color:#b3ab9e;cursor:pointer;';
     var vink = 'width:20px;height:20px;margin:1px 0 0;flex:none;accent-color:#ff4d24;cursor:pointer;';
 
     banner.innerHTML =
-      '<p style="margin:0 0 14px;font-size:15px;line-height:1.6;color:#b3ab9e;">' +
-      T.vraag + ' ' +
+      '<p style="margin:0 0 ' + (smal ? '10px;font-size:14px;line-height:1.45' : '14px;font-size:15px;line-height:1.6') + ';color:#b3ab9e;">' +
+      (smal ? T.kort : T.vraag) + ' ' +
       '<a href="' + T.privacy + '" style="color:#ff7a3d;text-decoration:underline;display:inline-block;padding:6px 0;">' + T.meer + '</a></p>' +
+      '<div data-details' + (smal ? ' style="display:none;"' : '') + '>' +
       '<label style="' + rij + '"><input type="checkbox" data-stats style="' + vink + '">' +
       '<span><strong style="color:#f6f1e7;">' + T.stats + '</strong> (Google Analytics): ' +
       T.statsUitleg + '</span></label>' +
       '<label style="' + rij + 'margin-bottom:18px;"><input type="checkbox" data-ads style="' + vink + '">' +
       '<span><strong style="color:#f6f1e7;">' + T.ads + '</strong> (Meta Pixel): ' +
       T.adsUitleg + '</span></label>' +
+      '</div>' +
       '<div style="display:flex;gap:10px;flex-wrap:wrap;">' +
       '<button data-nee style="' + knop + '">' + T.nee + '</button>' +
       '<button data-ja style="' + knop + '">' + T.ja + '</button>' +
       '</div>' +
-      '<button data-bewaar style="display:block;margin:12px auto 0;background:none;border:none;' +
+      '<button data-bewaar style="display:' + (smal ? 'none' : 'block') + ';margin:12px auto 0;background:none;border:none;' +
       'color:#f6f1e7;font:inherit;font-size:14px;text-decoration:underline;cursor:pointer;padding:6px 8px;">' +
-      T.bewaar + '</button>';
+      T.bewaar + '</button>' +
+      (smal ? '<button data-zelf style="display:block;margin:6px auto 0;background:none;border:none;' +
+      'color:#f6f1e7;font:inherit;font-size:13px;text-decoration:underline;cursor:pointer;padding:6px 8px;">' +
+      T.zelf + '</button>' : '');
 
     document.body.appendChild(banner);
+
+    var zelf = banner.querySelector('[data-zelf]');
+    if (zelf) zelf.addEventListener('click', function () {
+      banner.querySelector('[data-details]').style.display = '';
+      banner.querySelector('[data-details]').style.marginTop = '6px';
+      banner.querySelector('[data-bewaar]').style.display = 'block';
+      zelf.remove();
+    });
 
     function kies(keuze) { bewaar(keuze); sluit(); pasToe(keuze); }
     banner.querySelector('[data-ja]').addEventListener('click', function () {
@@ -207,7 +228,7 @@
     if (!a) return;
     e.preventDefault();
     var huidig = leesKeuze();
-    sluit(); toonBanner();
+    sluit(); toonBanner(true);
     if (huidig) {
       banner.querySelector('[data-stats]').checked = huidig.stats;
       banner.querySelector('[data-ads]').checked = huidig.ads;
