@@ -47,10 +47,7 @@
 </header>
 
 <section style="max-width:680px; margin:0 auto; padding:24px 32px 120px;">
-  <form data-reveal action="https://formsubmit.co/hello@asklien.ai" method="POST" style="display:flex; flex-direction:column; gap:22px; background:#fff; border-radius:20px; padding:40px;">
-    <input type="hidden" name="_subject" value="Bevraging challenge-deelnemer ingevuld">
-    <input type="hidden" name="_template" value="table">
-    <input type="hidden" name="_next" value="https://asklien.ai/bedankt-bevraging/">
+  <form data-reveal data-formulier="bevraging-challenge" data-onderwerp="Bevraging challenge-deelnemer ingevuld" data-bedankt="/bedankt-bevraging/" action="/bedankt-bevraging/" method="GET" style="display:flex; flex-direction:column; gap:22px; background:#fff; border-radius:20px; padding:40px;">
     <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
 
     <!-- OVER JOU -->
@@ -476,5 +473,6 @@
 <script src="/js/site.js?v=4"></script>
 <script src="/js/analytics.js?v=7" defer></script>
 <script src="/js/menu.js?v=4" defer></script>
+<script src="/js/formulier.js?v=1" defer></script>
 </body>
 </html>

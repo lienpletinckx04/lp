@@ -47,10 +47,7 @@
 </header>
 
 <section style="max-width:640px; margin:0 auto; padding:24px 32px 120px;">
-  <form data-reveal action="https://formsubmit.co/hello@asklien.ai" method="POST" style="display:flex; flex-direction:column; gap:16px; background:#fff; border-radius:20px; padding:40px;">
-    <input type="hidden" name="_subject" value="Nieuw bericht via asklien.ai">
-    <input type="hidden" name="_template" value="table">
-    <input type="hidden" name="_next" value="https://asklien.ai/bedankt-contact/">
+  <form data-reveal data-formulier="contact" data-onderwerp="Nieuw bericht via asklien.ai" data-bedankt="/bedankt-contact/" action="/bedankt-contact/" method="GET" style="display:flex; flex-direction:column; gap:16px; background:#fff; border-radius:20px; padding:40px;">
     <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
     <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
       <div style="display:flex; flex-direction:column; gap:6px;">
@@ -93,5 +90,6 @@
 <script src="/js/site.js?v=4"></script>
 <script src="/js/analytics.js?v=7" defer></script>
 <script src="/js/menu.js?v=4" defer></script>
+<script src="/js/formulier.js?v=1" defer></script>
 </body>
 </html>
