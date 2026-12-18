@@ -69,6 +69,16 @@
 .muse-bubble strong{display:block;font-family:'Archivo';font-weight:900;color:#ff4d24;font-size:15px;margin-bottom:4px}
 .muse-credit{position:absolute;left:28px;bottom:18px;font-size:12px;letter-spacing:1px;color:rgba(255,255,255,.85);font-weight:600}
 @media (max-width:760px){.muse-hero{height:290px}.muse-hero img{height:185px;right:-6px}.muse-bubble{left:16px;top:16px;right:16px;max-width:none;font-size:15px;padding:12px 14px;z-index:2}.muse-credit{left:16px}}
+.muse-cmp{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.mc{border-radius:16px;padding:22px 22px 18px}
+.mc b{display:block;font-family:'Archivo';font-weight:900;font-size:20px;letter-spacing:-.5px}
+.mc small{display:block;font-family:'Archivo';font-weight:800;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;margin:4px 0 12px}
+.mc ul{margin:0;padding:0;list-style:none}
+.mc li{position:relative;padding-left:22px;margin:0 0 10px;font-size:15px;line-height:1.5}
+.mc li::before{content:'✓';position:absolute;left:0;font-weight:900}
+.mc.be{background:#ff4d24;color:#fff}.mc.be small{color:#ffe4da}.mc.be li::before{color:#1c1a1f}
+.mc.us{background:#f6f1e7;color:#1c1a1f}.mc.us small{color:#8a8378}.mc.us li::before{color:#ff4d24}
+@media (max-width:760px){.muse-cmp{grid-template-columns:1fr}}
 @media (max-width:760px) { .tabel { font-size:13px; } .tabel td:first-child { white-space:normal; } }
 </style>
 </head>
@@ -108,9 +118,13 @@
 <section style="max-width:900px; margin:0 auto; padding:16px 32px 0;">
   <div data-reveal style="background:#fff; border-radius:20px; padding:36px 40px;">
     <div style="font-family:'Archivo'; font-weight:800; font-size:12px; letter-spacing:2px; color:#ff4d24; margin-bottom:12px;">EERST DIT</div>
-    <h2 style="margin:0 0 6px; font-family:'Archivo'; font-weight:900; font-size:28px; letter-spacing:-1.5px; line-height:1.15;">Wat werkt al in België<span style="color:#ff4d24;">?</span></h2>
-    <div class="risico"><div class="lvl">Ja</div><div><h3>De Muse-app, muse.ai en WhatsApp</h3><p>Sinds 7 december 2026. Koppel je Instagram, mail of agenda in de app bij Instellingen. Loskoppelen kan daar ook.</p></div></div>
-    <div class="risico"><div class="lvl">Nog niet</div><div><h3>Muse in je Instagram-berichten en mappen voor je bewaarde posts</h3><p>Die functies zitten voorlopig enkel in Instagram in onder meer de VS en Canada. Zie je ze niet in je Instagram? Dan is dat normaal. Wat je hieronder leest, werkt via de Muse-app.</p></div></div>
+    <h2 style="margin:0 0 6px; font-family:'Archivo'; font-weight:900; font-size:28px; letter-spacing:-1.5px; line-height:1.15;">Wat kan in België, en wat al in de VS<span style="color:#ff4d24;">?</span></h2>
+    <p style="margin:0 0 20px; font-size:15px; line-height:1.7; color:#57534a;">Muse kwam eerst naar de VS. Daar zit het intussen ook in Instagram zelf. Bij ons werkt het via de app.</p>
+    <div class="muse-cmp">
+      <div class="mc be"><b>In België</b><small>sinds 7 december 2026</small><ul><li>De Muse-app op iPhone en Android, muse.ai en WhatsApp</li><li>Instagram, mail en agenda koppelen</li><li>Van een bewaarde receptvideo een boodschappenlijst maken</li><li>Je inbox op een rij zetten en een gezinsagenda bijhouden</li><li>Een reis plannen, en boeken als jij ja zegt</li></ul></div>
+      <div class="mc us"><b>In de VS</b><small>alles van België, plus</small><ul><li>Muse als gesprek in je Instagram-berichten (ook in Canada, Mexico, Japan en Singapore)</li><li>Uitleg vragen over een post of bijpraten over wat je miste</li><li>Je bewaarde posts in mappen of een reisplan laten steken (VS en Canada)</li><li>Bij elke nieuwe bewaarde post een voorstel van Muse (VS en Canada)</li></ul></div>
+    </div>
+    <p style="margin:18px 0 0; font-size:14px; line-height:1.7; color:#8a8378;">Zie je die extra's niet in je Instagram? Dan is dat normaal. Meta zei nog niet wanneer ze naar België komen. Bronnen: <a href="https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/" style="color:#ff4d24;">Meta</a>, <a href="https://www.macrumors.com/2026/11/24/meta-muse-instagram-dms/" style="color:#ff4d24;">MacRumors</a>.</p>
   </div>
 </section>
 
