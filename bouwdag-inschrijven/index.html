@@ -8,7 +8,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bouwdag: bouw je eigen app in één dag, live in België | AskLien.ai</title>
-<meta name="description" content="Eén dag, één zaal, je eigen laptop. Je bouwt met Claude Code of Codex een app die echt werkt en online staat. Geen technische kennis nodig. Early bird €297 excl. btw.">
+<meta name="description" content="Eén dag, één zaal, je eigen laptop. Je bouwt met Claude Code of Codex een app die echt werkt en online staat. Geen technische kennis nodig. Early bird €347 excl. btw.">
 <!-- TODO: noindex weghalen zodra datum, plaats en Stripe-links ingevuld zijn -->
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://asklien.ai/bouwdag-inschrijven/">
@@ -100,6 +100,18 @@
   .a-grafiek{display:flex; align-items:flex-end; gap:8px; height:150px;}
   .a-grafiek div{flex:1; display:flex; flex-direction:column; align-items:center; justify-content:flex-end; height:100%; gap:6px; font-size:12px; color:#6f695f;}
   .a-grafiek i{display:block; width:100%; background:#ff4d24; border-radius:6px 6px 0 0; transition:height .4s;}
+  .a-kop{display:flex; align-items:center; gap:10px; margin:-4px 0 16px; padding-bottom:12px; border-bottom:1px solid #eee6d8;}
+  .a-kop b{display:block; font:800 16px 'Archivo',sans-serif; letter-spacing:-.3px;}
+  .a-kop small{display:block; font-size:12px; color:#6f695f;}
+  .a-logo{flex:none; width:34px; height:34px; border-radius:9px; color:#fff; font:900 16px 'Archivo',sans-serif; display:flex; align-items:center; justify-content:center;}
+  .a-av{flex:none; width:30px; height:30px; border-radius:50%; color:#fff; font:700 13px sans-serif; font-style:normal; display:flex; align-items:center; justify-content:center;}
+  .a-lbl{margin:14px 0 8px; font-weight:600; font-size:14px;}
+  .a-mini{flex:none; width:36px; height:36px; border-radius:9px; border:1.5px solid #e4ddd0; background:#fff; font:600 18px sans-serif; cursor:pointer; color:#1c1a1f;}
+  .a-week{display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:6px;}
+  .a-week .a-chip{font-size:12px; padding:8px; line-height:1.35;}
+  .gal-meer{display:flex; flex-wrap:wrap; gap:8px; margin-top:16px;}
+  .gal-meer span{background:#2e2a33; color:#f6f1e7; border-radius:999px; padding:8px 14px; font-size:14px;}
+  @media (max-width:640px){ .a-week{grid-template-columns:repeat(2,minmax(0,1fr));} }
   .a-gw{display:grid; grid-template-columns:minmax(0,1fr) repeat(7,40px); gap:6px; align-items:center; font-size:13px;}
   .a-tabel{width:100%; border-collapse:collapse; font-size:14px;}
   .a-tabel td{padding:10px 6px; border-bottom:1px solid #eee6d8;}
@@ -128,15 +140,15 @@
   <div class="bd-held">
     <div>
       <div style="display:inline-flex; align-items:center; gap:10px; font-size:14px; font-weight:600; color:#ff4d24; border:1px solid #f0c9bc; background:#fff; padding:8px 18px; border-radius:999px; margin-bottom:24px; animation:riseIn .7s cubic-bezier(.2,.8,.2,1) both;">
-        <span style="width:8px; height:8px; border-radius:50%; background:#ff4d24;"></span>BOUWDAG · LIVE IN BELGIË · <em class="invullen">[datum]</em> · <em class="invullen">[stad]</em>
+        <span style="width:8px; height:8px; border-radius:50%; background:#ff4d24;"></span>BOUWDAG · VRIJDAG 22 JANUARI · SINT-MARTENS-LATEM
       </div>
       <h1 style="margin:0; font-family:'Archivo'; font-weight:900; font-size:clamp(44px,5.6vw,78px); line-height:.97; letter-spacing:-.045em; animation:riseIn .7s cubic-bezier(.2,.8,.2,1) .1s both;">Bouw je eigen app.<br><span style="color:#ff4d24;">In één dag.</span></h1>
       <p style="margin:28px 0 0; font-size:19px; line-height:1.55; color:#57534a; max-width:560px; animation:riseIn .7s cubic-bezier(.2,.8,.2,1) .3s both;">Samen in één zaal, met je laptop. Je bouwt met Claude Code of Codex, en je gaat 's avonds naar huis met een app die echt werkt, op je eigen link. Voor je zaak, of gewoon voor jezelf. Technische kennis heb je niet nodig.</p>
       <div class="cta-row" style="margin-top:32px; display:flex; gap:14px; flex-wrap:wrap; animation:riseIn .7s cubic-bezier(.2,.8,.2,1) .45s both;">
-        <a href="#prijs" class="btn-primary" style="background:#d9380f; color:#fff; font-weight:600; font-size:16px; padding:16px 28px; border-radius:10px;">Ik kom bouwen · <span data-prijs-kort>€297</span> excl. btw</a>
+        <a href="#prijs" class="btn-primary" style="background:#d9380f; color:#fff; font-weight:600; font-size:16px; padding:16px 28px; border-radius:10px;">Ik kom bouwen · <span data-prijs-kort>€347</span> excl. btw</a>
         <a href="#programma" class="btn-outline" style="border:2px solid #1c1a1f; font-weight:600; font-size:16px; padding:14px 28px; border-radius:10px;">Hoe ziet de dag eruit?</a>
       </div>
-      <p data-eb-melding style="margin:16px 0 0; font-size:14px; color:#57534a;"><strong style="color:#ff4d24;">Early bird:</strong> €297 in plaats van €397, enkel tot <span data-eb-datum class="invullen">[einddatum early bird]</span>.</p>
+      <p data-eb-melding style="margin:16px 0 0; font-size:14px; color:#57534a;"><strong style="color:#ff4d24;">Early bird:</strong> €347 in plaats van €397, enkel tot <span data-eb-datum class="invullen">[einddatum early bird]</span>.</p>
     </div>
     <div style="animation:riseIn .7s cubic-bezier(.2,.8,.2,1) .3s both;">
       <div class="bd-browser">
@@ -187,7 +199,10 @@
       <button type="button" class="gal-tab" data-tab="zelf" aria-selected="false">Gewoon voor jezelf</button>
     </div>
     <div class="gal-grid" id="gal-grid"></div>
-    <p style="margin:28px 0 0; font-size:15px; color:#8a8378;">Voorbeelden met verzonnen namen en cijfers. Jouw app krijgt jouw eigen inhoud.</p>
+    <h3 style="margin:56px 0 4px; font-family:'Archivo'; font-weight:800; font-size:24px; letter-spacing:-.5px;">Nog niet gevonden? Nog 24 ideeën.</h3>
+    <p style="margin:0; font-size:15px; color:#b3ab9e;">Alles wat je nu in een Excel, een schriftje of je hoofd bijhoudt, kan een app worden.</p>
+    <div class="gal-meer" id="gal-meer"></div>
+    <p style="margin:28px 0 0; font-size:14px; color:#8a8378;">Alle voorbeelden gebruiken verzonnen namen en cijfers. Jouw app krijgt jouw eigen inhoud.</p>
   </div>
 </section>
 
@@ -215,7 +230,7 @@
 <section id="programma" style="max-width:1240px; margin:0 auto; padding:96px 32px;">
   <div data-reveal style="display:flex; align-items:baseline; justify-content:space-between; gap:24px; flex-wrap:wrap; margin-bottom:40px;">
     <h2 class="bd-h2" style="margin:0; font-family:'Archivo'; font-weight:900; font-size:56px; letter-spacing:-3px;">Hoe ziet de dag eruit<span style="color:#ff4d24;">?</span></h2>
-    <p style="margin:0; font-size:16px; color:#6f695f;">Van <em class="invullen">[startuur]</em> tot <em class="invullen">[einduur]</em>, in <em class="invullen">[locatie]</em>.</p>
+    <p style="margin:0; font-size:16px; color:#6f695f;">Vrijdag 22 januari, van 9u tot <em class="invullen">[einduur]</em>, in de living van MOAI in Sint-Martens-Latem. Een lichtrijk huis in het groen, net buiten Gent, met grote tafels en gratis parking.</p>
   </div>
   <div data-reveal style="display:flex; flex-direction:column; gap:14px;">
     <div class="bd-stap"><span class="bd-nr">1</span><div><h3 style="margin:0 0 6px; font-family:'Archivo'; font-weight:800; font-size:20px; letter-spacing:-.5px;">Samen kiezen</h3><p style="margin:0; font-size:15px; line-height:1.6; color:#57534a;">We bekijken wat jou vandaag het meeste tijd of ergernis kost, bepalen wat je bouwt, en kiezen de tool die daarbij past: Claude Code of Codex.</p></div></div>
@@ -251,7 +266,7 @@
 <section id="prijs" style="max-width:1240px; margin:0 auto; padding:0 32px 96px;">
   <div data-reveal class="bd-prijs bd-pad" style="background:#1c1a1f; color:#f6f1e7; border-radius:24px; padding:64px;">
     <div>
-      <div style="display:flex; align-items:center; gap:8px; font-family:'Archivo'; font-weight:800; font-size:13px; color:#ff4d24; margin-bottom:16px;"><span style="width:8px; height:8px; border-radius:50%; background:#ff4d24;"></span><em class="invullen">[datum]</em> · <em class="invullen">[stad]</em> · MAX <em class="invullen">[aantal]</em> PLEKKEN</div>
+      <div style="display:flex; align-items:center; gap:8px; font-family:'Archivo'; font-weight:800; font-size:13px; color:#ff4d24; margin-bottom:16px;"><span style="width:8px; height:8px; border-radius:50%; background:#ff4d24;"></span>VRIJDAG 22 JANUARI · SINT-MARTENS-LATEM · MAX 15 PLEKKEN</div>
       <h2 class="bd-h2" style="margin:0 0 20px; font-family:'Archivo'; font-weight:900; font-size:44px; letter-spacing:-2px; line-height:1;">Alles inbegrepen<span style="color:#ff4d24;">.</span></h2>
       <div class="bd-grid2" style="gap:12px 32px; font-size:15px; line-height:1.6; color:#b3ab9e;">
         <div><span style="display:inline-block; width:8px; height:8px; border-radius:50%; background:#ff4d24; vertical-align:middle;"></span>&nbsp; Een volle dag live bouwen, met mij in de zaal</div>
@@ -266,10 +281,11 @@
     <div style="text-align:center; display:flex; flex-direction:column; gap:14px; min-width:280px;">
       <div data-eb-label class="bd-teller" style="justify-content:center; color:#ff4d24;">EARLY BIRD · NOG <span data-eb-dagen>4</span> DAGEN</div>
       <div><span data-eb-oud class="bd-oud">€397</span></div>
-      <div data-prijs style="font-family:'Archivo'; font-weight:900; font-size:80px; letter-spacing:-4px; line-height:1;">€297</div>
-      <div data-prijs-btw style="font-size:13px; line-height:1.5; color:#8a8378;">per persoon, excl. btw<br>€359,37 incl. btw voor particulieren</div>
-      <a href="#STRIPE-EARLY-BIRD" data-koopknop data-link-eb="#STRIPE-EARLY-BIRD" data-link-normaal="#STRIPE-NORMAAL" class="btn-dark-to-white" style="background:#d9380f; color:#fff; font-weight:600; font-size:17px; padding:18px 20px; border-radius:10px; text-align:center; line-height:1.25; margin-top:6px;"><span style="display:block;">Ik kom bouwen</span><span style="display:block; font-size:14px; font-weight:500; opacity:.9; margin-top:3px;"><em class="invullen">[datum]</em></span></a>
+      <div data-prijs style="font-family:'Archivo'; font-weight:900; font-size:80px; letter-spacing:-4px; line-height:1;">€347</div>
+      <div data-prijs-btw style="font-size:13px; line-height:1.5; color:#8a8378;">per persoon, excl. btw<br>€419,87 incl. btw voor particulieren</div>
+      <a href="https://book.stripe.com/bJefZh5wW7GG7nDbe677O0j" data-koopknop data-link-eb="https://book.stripe.com/bJefZh5wW7GG7nDbe677O0j" data-link-normaal="https://book.stripe.com/9B65kD7F46CC6jz81U77O0k" class="btn-dark-to-white" style="background:#d9380f; color:#fff; font-weight:600; font-size:17px; padding:18px 20px; border-radius:10px; text-align:center; line-height:1.25; margin-top:6px;"><span style="display:block;">Ik kom bouwen</span><span style="display:block; font-size:14px; font-weight:500; opacity:.9; margin-top:3px;">vrijdag 22 januari · Sint-Martens-Latem</span></a>
       <div data-eb-uitleg style="font-size:13px; line-height:1.5; color:#8a8378; max-width:280px; margin:0 auto;">Na <span data-eb-datum class="invullen">[einddatum early bird]</span> wordt het €397 excl. btw.</div>
+      <div style="font-size:13px; line-height:1.5; color:#f6f1e7; background:#2e2a33; border-radius:10px; padding:10px 12px; max-width:280px; margin:4px auto 0;">Deed je de Claude Challenge of zit je in Voorsprong? Dan betaal je <b>€297</b> met je ledencode, tot <em class="invullen">[einddatum ledencode]</em>. <a href="https://book.stripe.com/9B65kD7F46CC6jz81U77O0k" data-ledenlink style="color:#ffb59e; text-decoration:underline;">Betaal met ledencode</a></div>
     </div>
   </div>
 </section>
@@ -295,8 +311,32 @@
       <p style="margin:0; font-size:15px; line-height:1.65; color:#57534a;">Ja. Hij staat op jouw eigen accounts, niet op die van mij. Je kan er thuis gewoon verder aan bouwen, en je krijgt een stappenplan mee om dat te doen.</p>
     </div>
     <div style="background:#fff; border-radius:18px; padding:28px 32px;">
+      <h3 style="margin:0 0 8px; font-family:'Archivo'; font-weight:800; font-size:18px; letter-spacing:-.5px;">Waar is het precies?</h3>
+      <p style="margin:0; font-size:15px; line-height:1.65; color:#57534a;">In de living van MOAI, Golflaan 51, 9830 Sint-Martens-Latem. Een lichtrijk huis in het groen, tien minuten van Gent, met gratis parking voor de deur. Let op: zet Sint-Martens-Latem in je gps, niet Gent.</p>
+    </div>
+    <div style="background:#fff; border-radius:18px; padding:28px 32px;">
+      <h3 style="margin:0 0 8px; font-family:'Archivo'; font-weight:800; font-size:18px; letter-spacing:-.5px;">Hoe laat begint het?</h3>
+      <p style="margin:0; font-size:15px; line-height:1.65; color:#57534a;">We starten om 9u stipt. Kom gerust vanaf 8u45 binnen voor een koffie en om je laptop al open te klappen. We stoppen om <em class="invullen">[einduur]</em>.</p>
+    </div>
+    <div style="background:#fff; border-radius:18px; padding:28px 32px;">
+      <h3 style="margin:0 0 8px; font-family:'Archivo'; font-weight:800; font-size:18px; letter-spacing:-.5px;">Met hoeveel zijn we?</h3>
+      <p style="margin:0; font-size:15px; line-height:1.65; color:#57534a;">Maximum 15. Bewust klein, zodat ik bij iedereen kan meekijken en niemand vastzit terwijl de rest verder bouwt. Is het vol, dan is het vol.</p>
+    </div>
+    <div style="background:#fff; border-radius:18px; padding:28px 32px;">
+      <h3 style="margin:0 0 8px; font-family:'Archivo'; font-weight:800; font-size:18px; letter-spacing:-.5px;">Ik deed de Claude Challenge of zit in Voorsprong. Krijg ik korting?</h3>
+      <p style="margin:0; font-size:15px; line-height:1.65; color:#57534a;">Ja. Jij betaalt €297, minder dan de early bird. Je krijgt een persoonlijke code die je invult bij het afrekenen. Die geldt tot <em class="invullen">[einddatum ledencode]</em>, dus wacht niet te lang.</p>
+    </div>
+    <div style="background:#fff; border-radius:18px; padding:28px 32px;">
+      <h3 style="margin:0 0 8px; font-family:'Archivo'; font-weight:800; font-size:18px; letter-spacing:-.5px;">Mijn laptop is niet de nieuwste. Lukt dat?</h3>
+      <p style="margin:0; font-size:15px; line-height:1.65; color:#57534a;">Bijna zeker. Alles draait online, dus een laptop van de laatste vijf jaar is meer dan genoeg. Twijfel je? Stuur me je model, dan kijk ik het na. Een tablet of Chromebook werkt wel niet.</p>
+    </div>
+    <div style="background:#fff; border-radius:18px; padding:28px 32px;">
+      <h3 style="margin:0 0 8px; font-family:'Archivo'; font-weight:800; font-size:18px; letter-spacing:-.5px;">Wat is het verschil met de Claude Challenge?</h3>
+      <p style="margin:0; font-size:15px; line-height:1.65; color:#57534a;">De challenge doe je thuis, op je eigen tempo, en daar leer je de basis. De bouwdag is één dag diep, met mij naast je, en je gaat naar huis met een app die online staat.</p>
+    </div>
+    <div style="background:#fff; border-radius:18px; padding:28px 32px;">
       <h3 style="margin:0 0 8px; font-family:'Archivo'; font-weight:800; font-size:18px; letter-spacing:-.5px;">Hoe lang loopt de early bird?</h3>
-      <p style="margin:0; font-size:15px; line-height:1.65; color:#57534a;">Vier dagen, tot <span data-eb-datum class="invullen">[einddatum early bird]</span>. Tot dan betaal je €297 excl. btw. Daarna is het €397 excl. btw.</p>
+      <p style="margin:0; font-size:15px; line-height:1.65; color:#57534a;">Vier dagen, tot <span data-eb-datum class="invullen">[einddatum early bird]</span>. Tot dan betaal je €347 excl. btw. Daarna is het €397 excl. btw.</p>
     </div>
     <div style="background:#fff; border-radius:18px; padding:28px 32px;">
       <h3 style="margin:0 0 8px; font-family:'Archivo'; font-weight:800; font-size:18px; letter-spacing:-.5px;">Krijg ik een factuur met btw?</h3>
@@ -316,10 +356,10 @@
 <!-- SLOT CTA -->
 <section style="max-width:1240px; margin:0 auto; padding:0 32px 96px;">
   <div data-reveal class="bd-pad" style="background:#d9380f; border-radius:24px; padding:72px 64px; text-align:center; color:#fff;">
-    <div style="font-family:'Archivo'; font-weight:800; font-size:14px; letter-spacing:2px; color:#ffd9cd; margin-bottom:14px;">BOUWDAG · <em class="invullen">[datum]</em> · <em class="invullen">[stad]</em></div>
+    <div style="font-family:'Archivo'; font-weight:800; font-size:14px; letter-spacing:2px; color:#ffd9cd; margin-bottom:14px;">BOUWDAG · VRIJDAG 22 JANUARI · SINT-MARTENS-LATEM</div>
     <h2 class="bd-h2" style="margin:0; font-family:'Archivo'; font-weight:900; font-size:60px; letter-spacing:-3px; line-height:1;">Dat idee van maanden geleden<span style="color:#1c1a1f;">?</span><br>Dit is je dag.</h2>
     <p style="margin:18px auto 32px; font-size:18px; max-width:520px; line-height:1.6; color:#ffe4da;">Ik woon in Miami en ben maar twee weken in België. Dit is de enige keer dat ik zo'n dag live geef, voorlopig. Kleine groep, dus wees er snel bij.</p>
-    <a href="#STRIPE-EARLY-BIRD" data-koopknop data-link-eb="#STRIPE-EARLY-BIRD" data-link-normaal="#STRIPE-NORMAAL" class="btn-dark-to-white" style="display:inline-block; background:#1c1a1f; color:#fff; font-weight:600; font-size:17px; padding:18px 28px; border-radius:10px;">Ik kom bouwen · <span data-prijs-kort>€297</span> excl. btw</a>
+    <a href="https://book.stripe.com/bJefZh5wW7GG7nDbe677O0j" data-koopknop data-link-eb="https://book.stripe.com/bJefZh5wW7GG7nDbe677O0j" data-link-normaal="https://book.stripe.com/9B65kD7F46CC6jz81U77O0k" class="btn-dark-to-white" style="display:inline-block; background:#1c1a1f; color:#fff; font-weight:600; font-size:17px; padding:18px 28px; border-radius:10px;">Ik kom bouwen · <span data-prijs-kort>€347</span> excl. btw</a>
   </div>
 </section>
 
@@ -361,274 +401,349 @@
   var $ = function(s, r){ return (r || document).querySelector(s); };
   var esc = function(t){ return String(t).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); };
   var euro = function(n){ return '€' + n.toLocaleString('nl-BE', {minimumFractionDigits:2, maximumFractionDigits:2}); };
+  var rond = function(n){ return '€' + Math.round(n).toLocaleString('nl-BE'); };
+  /* kop van een app: logo-blokje, naam, ondertitel */
+  var kop = function(logo, kleur, naam, sub){ return '<div class="a-kop"><span class="a-logo" style="background:'+kleur+'">'+logo+'</span><span><b>'+naam+'</b><small>'+sub+'</small></span></div>'; };
+  var miniKop = function(logo, kleur, naam){ return '<div style="display:flex;align-items:center;gap:6px;margin-bottom:8px"><span style="width:18px;height:18px;border-radius:5px;background:'+kleur+';color:#fff;font:900 10px Archivo;display:flex;align-items:center;justify-content:center">'+logo+'</span><b style="font:800 12px Archivo">'+naam+'</b></div>'; };
+  var rij = function(l, r, extra){ return '<div style="display:flex;justify-content:space-between;gap:8px;'+(extra||'')+'"><span>'+l+'</span><span>'+r+'</span></div>'; };
 
   var apps = [
   /* ---------- VOOR JE ZAAK ---------- */
-  { id:'boeken', tab:'zaak', ico:'📅', kleur:'#ff4d24', naam:'Je eigen boekingstool', kort:'Klanten kiezen zelf een moment. Zonder Calendly-abonnement.', url:'boeken.studiomira.be', kicker:'VOOR JE ZAAK · BOEKINGSTOOL',
-    uitleg:'Klanten kiezen een dienst, een dag en een uur. Jij bepaalt de regels: hoeveel tijd ertussen, welke dagen je vrij bent, wie wat mag boeken.',
-    maak:['<b>Kapper of kinesist:</b> per dienst een andere duur en prijs.','<b>Coach:</b> enkel boeken na een betaald intakegesprek.','<b>Fotograaf:</b> shoots op locatie met reistijd ertussen.'],
-    mini:'<b style="font:800 13px Archivo">Studio Mira</b><div style="display:flex;gap:4px;margin:8px 0">'+['ma','di','wo','do'].map(function(d,i){return '<span style="flex:1;text-align:center;padding:6px 0;border-radius:6px;background:'+(i==1?'#1c1a1f;color:#fff':'#f6f1e7')+'">'+d+'</span>';}).join('')+'</div><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:4px">'+['09:00','10:30','13:00','14:30','16:00','17:30'].map(function(u,i){return '<span style="text-align:center;padding:7px 0;border-radius:6px;border:1px solid #e4ddd0;'+(i==3?'background:#ff4d24;color:#fff;border-color:#ff4d24':'')+'">'+u+'</span>';}).join('')+'</div>',
+  { id:'kapsalon', tab:'zaak', kleur:'#ff4d24', naam:'Boekingstool voor een kapsalon', kort:'Klanten kiezen hun kapster, dienst en uur. Zonder Calendly-abonnement.', url:'boeken.salonjuul.be', kicker:'VOOR JE ZAAK · BOEKEN',
+    uitleg:'Klanten kiezen bij wie, wat en wanneer. De agenda weet dat kleuren langer duurt dan knippen, en de klant krijgt de dag ervoor een sms.',
+    maak:['<b>Kinesist:</b> eerste consult 45 minuten, opvolging 30.','<b>Hondentrimster:</b> prijs per ras en grootte.','<b>Fotograaf:</b> shoots op locatie, met reistijd ertussen.'],
+    mini: miniKop('J','#b4532a','Salon Juul')+'<div style="display:flex;gap:6px;margin-bottom:8px">'+[['J','Juul','#b4532a'],['N','Noor','#6b8f71']].map(function(k,i){return '<span style="flex:1;display:flex;gap:5px;align-items:center;padding:5px;border-radius:7px;border:1.5px solid '+(i?'#eee':'#1c1a1f')+'"><i style="width:16px;height:16px;border-radius:50%;background:'+k[2]+';color:#fff;font:700 9px sans-serif;display:flex;align-items:center;justify-content:center;font-style:normal">'+k[0]+'</i>'+k[1]+'</span>';}).join('')+'</div><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:4px">'+['09:00','10:30','11:15','13:00','14:30','16:00'].map(function(u,i){return '<span style="text-align:center;padding:6px 0;border-radius:6px;border:1px solid #e4ddd0;'+(i==4?'background:#b4532a;color:#fff;border-color:#b4532a':i==1?'opacity:.35;text-decoration:line-through':'')+'">'+u+'</span>';}).join('')+'</div>',
     render:function(el){
-      var s = {dienst:null, dag:null, uur:null, klaar:false};
-      var diensten = [['Knippen','30 min · €38'],['Kleuren','90 min · €85'],['Brushing','20 min · €25']];
-      var dagen = ['ma 11','di 12','wo 13','do 14','vr 15'];
-      var bezet = {'ma 11':['09:00','13:00'],'di 12':['10:30'],'wo 13':['09:00','10:30','14:30'],'do 14':[],'vr 15':['16:00']};
-      var uren = ['09:00','10:30','13:00','14:30','16:00'];
+      var kappers = [['Juul','J','#b4532a','Kleur en balayage'],['Noor','N','#6b8f71','Korte coupes']];
+      var diensten = [['Knippen en brushen',45,42],['Kleuren',90,78],['Balayage',150,145],['Kinderknip',20,18]];
+      var dagen = ['di 19','wo 20','do 21','vr 22','za 23'];
+      var bezet = {'di 19':['09:00','14:30'],'wo 20':['10:30'],'do 21':['09:00','11:15','16:00'],'vr 22':['13:00'],'za 23':['09:00','10:30','11:15']};
+      var uren = ['09:00','10:30','11:15','13:00','14:30','16:00'];
+      var s = {k:0, d:null, g:null, u:null, klaar:false, sms:true};
       function teken(){
-        if (s.klaar){ el.innerHTML = '<p class="a-h">Geboekt!</p><div class="a-ok">'+esc(s.dienst)+' op '+esc(s.dag)+' januari om '+esc(s.uur)+'.<br>Je krijgt een bevestiging en een herinnering de dag ervoor.</div><p style="margin-top:16px"><button class="a-knop" data-r>Nog een afspraak</button></p>'; return; }
-        el.innerHTML = '<p class="a-h">Studio Mira</p><p class="a-s">Kies wat je wil, en wanneer.</p>'
-          + '<div class="a-rij" style="margin-bottom:16px">'+diensten.map(function(d){return '<button class="a-chip" data-d="'+d[0]+'" aria-pressed="'+(s.dienst==d[0])+'">'+d[0]+'<br><small style="opacity:.7">'+d[1]+'</small></button>';}).join('')+'</div>'
-          + (s.dienst ? '<div class="a-rij" style="margin-bottom:16px">'+dagen.map(function(d){return '<button class="a-chip" data-g="'+d+'" aria-pressed="'+(s.dag==d)+'">'+d+'</button>';}).join('')+'</div>' : '')
-          + (s.dag ? '<div class="a-rij" style="margin-bottom:16px">'+uren.map(function(u){var b=bezet[s.dag].indexOf(u)>-1;return '<button class="a-chip" data-u="'+u+'" aria-pressed="'+(s.uur==u)+'"'+(b?' disabled':'')+'>'+u+'</button>';}).join('')+'</div>' : '')
-          + (s.uur ? '<button class="a-knop" data-ok>Bevestig '+esc(s.dienst.toLowerCase())+' om '+s.uur+'</button>' : '');
+        var h = kop('J','#b4532a','Salon Juul','Kerkstraat 12, Deinze');
+        if (s.klaar){ var d=diensten[s.d]; el.innerHTML = h+'<div class="a-ok" style="font-size:16px"><b>Tot '+esc(s.g)+' januari!</b><br>'+d[0]+' bij '+kappers[s.k][0]+' om '+s.u+'. Reken op '+d[1]+' minuten, '+euro(d[2])+'.</div><label class="a-item" style="margin-top:12px"><input type="checkbox" data-sms'+(s.sms?' checked':'')+'><span>Stuur me de dag ervoor een sms</span></label><div class="a-rij" style="margin-top:12px"><button class="a-chip">📅 Zet in mijn agenda</button><button class="a-chip" data-r>Nog een afspraak</button></div>'; return; }
+        el.innerHTML = h+'<p class="a-lbl">Bij wie?</p><div class="a-rij">'+kappers.map(function(k,i){return '<button class="a-chip" data-k="'+i+'" aria-pressed="'+(s.k==i)+'" style="display:flex;gap:8px;align-items:center;text-align:left"><i class="a-av" style="background:'+k[2]+'">'+k[1]+'</i><span>'+k[0]+'<br><small style="opacity:.7">'+k[3]+'</small></span></button>';}).join('')+'</div>'
+          + '<p class="a-lbl">Wat mag het zijn?</p><div class="a-rij">'+diensten.map(function(d,i){return '<button class="a-chip" data-d="'+i+'" aria-pressed="'+(s.d===i)+'">'+d[0]+'<br><small style="opacity:.7">'+d[1]+' min · '+euro(d[2])+'</small></button>';}).join('')+'</div>'
+          + (s.d!==null ? '<p class="a-lbl">Wanneer?</p><div class="a-rij">'+dagen.map(function(d){return '<button class="a-chip" data-g="'+d+'" aria-pressed="'+(s.g==d)+'">'+d+'</button>';}).join('')+'</div>' : '')
+          + (s.g ? '<div class="a-rij" style="margin-top:8px">'+uren.map(function(u){var b=bezet[s.g].indexOf(u)>-1;return '<button class="a-chip" data-u="'+u+'" aria-pressed="'+(s.u==u)+'"'+(b?' disabled':'')+'>'+u+'</button>';}).join('')+'</div>' : '')
+          + (s.u ? '<p style="margin-top:16px"><button class="a-knop" data-ok>Boek '+diensten[s.d][0].toLowerCase()+' om '+s.u+'</button></p>' : '');
       }
       el.onclick = function(e){
-        var b = e.target.closest('button'); if (!b) return;
-        if (b.dataset.d){ s.dienst=b.dataset.d; }
-        if (b.dataset.g){ s.dag=b.dataset.g; s.uur=null; }
-        if (b.dataset.u){ s.uur=b.dataset.u; }
+        var t = e.target; if (t.hasAttribute('data-sms')){ s.sms=t.checked; return; }
+        var b = t.closest('button'); if (!b) return;
+        if (b.dataset.k) s.k=+b.dataset.k;
+        if (b.dataset.d) s.d=+b.dataset.d;
+        if (b.dataset.g){ s.g=b.dataset.g; s.u=null; }
+        if (b.dataset.u) s.u=b.dataset.u;
         if (b.hasAttribute('data-ok')) s.klaar=true;
-        if (b.hasAttribute('data-r')) s={dienst:null,dag:null,uur:null,klaar:false};
+        if (b.hasAttribute('data-r')) s={k:0,d:null,g:null,u:null,klaar:false,sms:true};
         teken();
       };
       teken();
     }},
 
-  { id:'offerte', tab:'zaak', ico:'🧾', kleur:'#ffd9cd', naam:'Een offertegenerator', kort:'Vink aan wat de klant wil. De offerte rekent zichzelf uit.', url:'offerte.jouwzaak.be', kicker:'VOOR JE ZAAK · OFFERTES',
-    uitleg:'Je vinkt diensten aan, past aantallen aan en de prijs met btw staat er meteen. Daarna gaat hij als nette pdf naar je klant.',
-    maak:['<b>Schilder of aannemer:</b> prijs per m², verplaatsing erbij.','<b>Cateraar:</b> prijs per gast met menukeuze.','<b>Consultant:</b> pakketten met dagprijs en korting vanaf 5 dagen.'],
-    mini:'<b style="font:800 13px Archivo">Offerte #2027-014</b>'+[['Website','1 250'],['Logo','450'],['Teksten','380']].map(function(r,i){return '<div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid #eee"><span>'+(i<2?'☑':'☐')+' '+r[0]+'</span><span>€'+r[1]+'</span></div>';}).join('')+'<div style="display:flex;justify-content:space-between;padding-top:8px;font-weight:700"><span>Totaal incl. btw</span><span style="color:#ff4d24">€2 057</span></div>',
+  { id:'schilder', tab:'zaak', kleur:'#ffd9cd', naam:'Offertes voor een schilder', kort:'Kamers en vierkante meters erin, offerte eruit. Op de werf, op je gsm.', url:'offerte.verfwerkenpeeters.be', kicker:'VOOR JE ZAAK · OFFERTES',
+    uitleg:'Je staat bij de klant, tikt de kamers in en kiest de afwerking. De offerte rekent zichzelf uit, met btw, en de klant tekent meteen digitaal.',
+    maak:['<b>Tuinaannemer:</b> prijs per m² gazon, haag of terras.','<b>Cateraar:</b> prijs per gast met menukeuze.','<b>Poetsdienst:</b> uren per week met korting bij een jaarcontract.'],
+    mini: miniKop('P','#2f5d8a','Verfwerken Peeters')+[['Living','42 m²','€1 134'],['Slaapkamer','28 m²','€756'],['Plafonds','30 m²','€540']].map(function(r){return '<div style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #eee"><span>'+r[0]+' <small style="color:#999">'+r[1]+'</small></span><span>'+r[2]+'</span></div>';}).join('')+'<div style="display:flex;justify-content:space-between;padding-top:7px;font-weight:700"><span>Totaal incl. 6% btw</span><span style="color:#2f5d8a">€2 576</span></div>',
     render:function(el){
-      var lijnen = [{n:'Website, 5 pagina\'s',p:1250,a:1,aan:true},{n:'Logo en huisstijl',p:450,a:1,aan:true},{n:'Teksten per pagina',p:95,a:5,aan:false},{n:'Onderhoud per maand',p:39,a:12,aan:false}];
+      var kamers = [{n:'Living',m:42,aan:true},{n:'Slaapkamer 1',m:28,aan:true},{n:'Gang en trap',m:35,aan:false},{n:'Badkamer',m:18,aan:false}];
+      var afw = [['Standaard',24],['Premium, afwasbaar',31],['Eco, kalkverf',36]], keuze = 1, plafond = true, getekend = false, btw = .06;
       function teken(){
-        var sub = lijnen.reduce(function(t,l){return t+(l.aan?l.p*l.a:0);},0);
-        el.innerHTML = '<p class="a-h">Offerte voor Bakkerij Lotte</p><p class="a-s">Vink aan en pas het aantal aan.</p><table class="a-tabel">'
-          + lijnen.map(function(l,i){return '<tr><td><label style="display:flex;gap:10px;align-items:center;cursor:pointer"><input type="checkbox" data-i="'+i+'"'+(l.aan?' checked':'')+' style="width:20px;height:20px;accent-color:#ff4d24">'+esc(l.n)+'</label></td><td style="white-space:nowrap"><button class="a-chip" data-m="'+i+'" style="padding:4px 10px;min-height:32px">−</button> '+l.a+' <button class="a-chip" data-p="'+i+'" style="padding:4px 10px;min-height:32px">+</button></td><td style="text-align:right;white-space:nowrap;'+(l.aan?'':'color:#bbb')+'">'+euro(l.p*l.a)+'</td></tr>';}).join('')
-          + '</table><div class="a-kaart" style="margin-top:16px"><div style="display:flex;justify-content:space-between"><span>Subtotaal</span><span>'+euro(sub)+'</span></div><div style="display:flex;justify-content:space-between;color:#6f695f"><span>Btw 21%</span><span>'+euro(sub*.21)+'</span></div><div style="display:flex;justify-content:space-between;font:900 22px Archivo;margin-top:6px"><span>Totaal</span><span style="color:#ff4d24">'+euro(sub*1.21)+'</span></div></div>'
-          + '<p style="margin:14px 0 0"><button class="a-knop" data-pdf>Maak pdf en mail naar klant</button></p><div id="o-msg"></div>';
+        var m2 = kamers.reduce(function(t,k){return t+(k.aan?k.m:0);},0), sub = m2*afw[keuze][1] + (plafond? m2*.45*18 : 0);
+        el.innerHTML = kop('P','#2f5d8a','Verfwerken Peeters','Offerte voor familie De Smet, Lochristi')
+          + '<div class="a-lijst">'+kamers.map(function(k,i){return '<div class="a-item" style="cursor:default"><input type="checkbox" data-i="'+i+'"'+(k.aan?' checked':'')+' aria-label="'+k.n+'"><span style="flex:1">'+k.n+'</span><button class="a-mini" data-m="'+i+'" aria-label="minder">−</button><b style="min-width:52px;text-align:center">'+k.m+' m²</b><button class="a-mini" data-p="'+i+'" aria-label="meer">+</button></div>';}).join('')+'</div>'
+          + '<p class="a-lbl">Afwerking</p><div class="a-rij">'+afw.map(function(a,i){return '<button class="a-chip" data-a="'+i+'" aria-pressed="'+(i==keuze)+'">'+a[0]+'<br><small style="opacity:.7">'+euro(a[1])+'/m²</small></button>';}).join('')+'</div>'
+          + '<label class="a-item" style="margin-top:10px"><input type="checkbox" data-pl'+(plafond?' checked':'')+'><span>Plafonds meeschilderen</span></label>'
+          + '<label class="a-item" style="margin-top:6px"><input type="checkbox" data-btw'+(btw==.06?' checked':'')+'><span>Woning ouder dan 10 jaar (6% btw)</span></label>'
+          + '<div class="a-kaart" style="margin-top:12px">'+rij(m2+' m², excl. btw',euro(sub))+rij('Btw '+Math.round(btw*100)+'%',euro(sub*btw),'color:#6f695f')+rij('<b style="font:900 20px Archivo">Totaal</b>','<b style="font:900 20px Archivo;color:#2f5d8a">'+euro(sub*(1+btw))+'</b>','margin-top:4px')+'</div>'
+          + (getekend ? '<div class="a-ok" style="margin-top:12px">✍️ Getekend door Sarah De Smet. Je krijgt een kopie per mail, en de planning start.</div>' : '<p style="margin-top:12px"><button class="a-knop" data-t>Laat klant digitaal tekenen</button></p>');
       }
       el.onclick = function(e){
         var t = e.target;
-        if (t.dataset.i){ lijnen[t.dataset.i].aan = t.checked; teken(); }
-        else if (t.dataset.p){ lijnen[t.dataset.p].a++; teken(); }
-        else if (t.dataset.m){ var l=lijnen[t.dataset.m]; l.a=Math.max(1,l.a-1); teken(); }
-        else if (t.hasAttribute('data-pdf')){ $('#o-msg',el).innerHTML='<div class="a-ok" style="margin-top:12px">Offerte verstuurd naar Lotte. Je ziet het wanneer ze hem opent.</div>'; }
-      };
-      teken();
-    }},
-
-  { id:'portaal', tab:'zaak', ico:'🔐', kleur:'#ffb59e', naam:'Een klantenportaal', kort:'Klanten loggen in en zien hun documenten en voortgang.', url:'mijn.jouwzaak.be', kicker:'VOOR JE ZAAK · KLANTENPORTAAL',
-    uitleg:'Geen "heb je die mail nog?" meer. Je klant logt in en ziet waar het project staat, welke documenten klaarliggen en wat de volgende stap is.',
-    maak:['<b>Boekhouder:</b> klanten laden zelf hun bonnetjes op.','<b>Architect:</b> plannen, versies en goedkeuring per fase.','<b>Opleider:</b> cursisten zien hun lessen en certificaat.'],
-    mini:'<div style="text-align:center;padding-top:10px"><b style="font:800 14px Archivo">Welkom terug</b><div style="margin:10px auto;width:80%;padding:7px;border:1px solid #e4ddd0;border-radius:6px;text-align:left;color:#999">sofie@bakkerij.be</div><div style="margin:0 auto;width:80%;padding:7px;border:1px solid #e4ddd0;border-radius:6px;text-align:left;color:#999">••••••••</div><div style="margin:10px auto 0;width:80%;padding:8px;border-radius:6px;background:#ff4d24;color:#fff;font-weight:700">Inloggen</div></div>',
-    render:function(el){
-      var ingelogd = false;
-      var fases = [['Intake',1],['Ontwerp',1],['Bouwen',.6],['Live',0]];
-      function teken(){
-        if (!ingelogd){ el.innerHTML = '<div style="max-width:300px;margin:30px auto;text-align:center"><p class="a-h">Welkom terug</p><p class="a-s">Log in om je project te zien.</p><input class="a-in" style="width:100%;margin-bottom:8px" value="sofie@bakkerij.be" aria-label="E-mail"><input class="a-in" type="password" style="width:100%;margin-bottom:12px" value="voorbeeld" aria-label="Wachtwoord"><button class="a-knop" style="width:100%" data-in>Inloggen</button></div>'; return; }
-        var tot = Math.round(fases.reduce(function(t,f){return t+f[1];},0)/fases.length*100);
-        el.innerHTML = '<p class="a-h">Hoi Sofie 👋</p><p class="a-s">Project: nieuwe website Bakkerij Lotte</p>'
-          + '<div class="a-kaart" style="margin-bottom:14px"><div style="display:flex;justify-content:space-between;margin-bottom:8px"><b>Voortgang</b><b style="color:#ff4d24">'+tot+'%</b></div><div class="a-bar"><i style="width:'+tot+'%"></i></div><div class="a-rij" style="margin-top:12px">'+fases.map(function(f){return '<span class="a-tag" style="background:'+(f[1]==1?'#e3f6ea;color:#14532d':f[1]>0?'#ffe4da;color:#d9380f':'#eee;color:#888')+'">'+(f[1]==1?'✓ ':'')+f[0]+'</span>';}).join('')+'</div></div>'
-          + '<b style="display:block;margin-bottom:8px">Documenten</b><div class="a-lijst" style="margin-bottom:14px">'+['Offerte_getekend.pdf','Ontwerp_v2.pdf','Teksten_homepage.docx'].map(function(d){return '<div class="a-item" style="cursor:default">📄 <span>'+d+'</span></div>';}).join('')+'</div>'
-          + '<div class="a-kaart"><b>Volgende stap</b><br>Feedback op ontwerp v2, ten laatste vrijdag. <button class="a-knop" style="margin-top:10px" data-ok>Ontwerp goedkeuren</button></div>';
-      }
-      el.onclick = function(e){
-        var b = e.target.closest('button'); if (!b) return;
-        if (b.hasAttribute('data-in')) ingelogd = true;
-        if (b.hasAttribute('data-ok')){ fases[2][1] = .8; b.outerHTML = '<div class="a-ok" style="margin-top:10px">Goedgekeurd! We bouwen verder.</div>'; var p=Math.round(fases.reduce(function(t,f){return t+f[1];},0)/4*100); $('.a-bar i',el).style.width=p+'%'; return; }
+        if (t.dataset.i){ kamers[t.dataset.i].aan=t.checked; }
+        else if (t.hasAttribute('data-pl')) plafond=t.checked;
+        else if (t.hasAttribute('data-btw')) btw=t.checked?.06:.21;
+        else { var b=t.closest('button'); if (!b) return;
+          if (b.dataset.p) kamers[b.dataset.p].m+=2;
+          if (b.dataset.m) kamers[b.dataset.m].m=Math.max(2,kamers[b.dataset.m].m-2);
+          if (b.dataset.a) keuze=+b.dataset.a;
+          if (b.hasAttribute('data-t')) getekend=true; }
         teken();
       };
       teken();
     }},
 
-  { id:'dashboard', tab:'zaak', ico:'📊', kleur:'#ffe4da', naam:'Een dashboard', kort:'Al je cijfers op één scherm, in plaats van vijf tabbladen.', url:'cijfers.jouwzaak.be', kicker:'VOOR JE ZAAK · DASHBOARD',
-    uitleg:'Je omzet, je klanten en wat openstaat, in één oogopslag. Klik op een periode en alles past zich aan.',
-    maak:['<b>Webshop:</b> bestellingen en retours per week.','<b>Praktijk:</b> bezettingsgraad en no-shows.','<b>Horeca:</b> omzet per dag naast het weer.'],
-    mini:'<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px;margin-bottom:8px">'+[['€18k','omzet'],['42','klanten'],['€3k','open']].map(function(k){return '<div style="background:#f6f1e7;border-radius:6px;padding:5px"><b style="font:900 13px Archivo">'+k[0]+'</b><br><small>'+k[1]+'</small></div>';}).join('')+'</div><div style="display:flex;align-items:flex-end;gap:4px;height:62px">'+[40,55,35,70,60,90].map(function(h){return '<i style="flex:1;height:'+h+'%;background:#ff4d24;border-radius:3px 3px 0 0"></i>';}).join('')+'</div>',
+  { id:'bakker', tab:'zaak', kleur:'#ff4d24', naam:'Zondagsbestellingen voor de bakker', kort:'Klanten bestellen zaterdag hun pistolets. Jij weet zondag om 6u wat je moet bakken.', url:'bestel.bakkerijlotte.be', kicker:'VOOR JE ZAAK · BESTELLEN',
+    uitleg:'Geen briefjes en telefoons meer. Klanten bestellen vooraf, kiezen een afhaaluur, en jij ziet per product hoeveel je moet bakken.',
+    maak:['<b>Slager:</b> barbecuepakketten met keuze per persoon.','<b>Traiteur:</b> kerstmenu\'s met een uiterste besteldatum.','<b>Boerderijwinkel:</b> groentepakket per week, afhalen op vrijdag.'],
+    mini: miniKop('L','#8a5a2b','Bakkerij Lotte')+[['🥐 Croissant','€1,30','4'],['🥖 Pistolet','€0,70','8'],['🍰 Frangipane','€3,20','2']].map(function(r){return '<div style="display:flex;justify-content:space-between;align-items:center;padding:5px 0;border-bottom:1px solid #eee"><span>'+r[0]+'</span><span style="display:flex;gap:6px;align-items:center"><small style="color:#999">'+r[1]+'</small><b style="background:#f6f1e7;border-radius:5px;padding:1px 7px">'+r[2]+'</b></span></div>';}).join('')+'<div style="margin-top:7px;padding:6px;border-radius:6px;background:#8a5a2b;color:#fff;text-align:center;font-weight:700">Afhalen zondag 8u · €17,20</div>',
     render:function(el){
-      var data = {
-        'Deze maand':{k:['€6 240','17','€1 180'],b:[['w1',1200],['w2',1650],['w3',1490],['w4',1900]]},
-        'Kwartaal':{k:['€18 420','42','€3 050'],b:[['okt',5400],['nov',6780],['dec',6240]]},
-        'Jaar':{k:['€71 900','128','€3 050'],b:[['jan',4100],['feb',4800],['mrt',5200],['apr',5900],['mei',6100],['jun',5300],['jul',4200],['aug',3900],['sep',6000],['okt',5400],['nov',6780],['dec',6240]]}
-      };
-      var keuze = 'Kwartaal';
+      var prod = [['🥐','Croissant',1.3,4],['🥖','Pistolet',.7,6],['🍫','Chocoladekoek',1.5,0],['🍞','Volkoren brood',3.4,1],['🥧','Frangipanetaartje',3.2,2],['🍰','Rijsttaart, klein',14.5,0]];
+      var uren = ['7u00','7u30','8u00','8u30','9u00','9u30'], vol = ['7u30','9u00'], uur = '8u00', nr = null, bakker = false;
       function teken(){
-        var d = data[keuze], max = Math.max.apply(null, d.b.map(function(x){return x[1];}));
-        el.innerHTML = '<p class="a-h">Mijn zaak in cijfers</p><div class="a-rij" style="margin:8px 0 16px">'+Object.keys(data).map(function(k){return '<button class="a-chip" data-k="'+k+'" aria-pressed="'+(k==keuze)+'">'+k+'</button>';}).join('')+'</div>'
-          + '<div class="a-kpi"><div><b>'+d.k[0]+'</b><small>omzet</small></div><div><b>'+d.k[1]+'</b><small>klanten</small></div><div><b style="color:#d9380f">'+d.k[2]+'</b><small>nog te innen</small></div></div>'
-          + '<div class="a-grafiek">'+d.b.map(function(x){return '<div><i style="height:0" data-h="'+Math.round(x[1]/max*100)+'"></i>'+x[0]+'</div>';}).join('')+'</div>';
+        var tot = prod.reduce(function(t,p){return t+p[2]*p[3];},0), stuks = prod.reduce(function(t,p){return t+p[3];},0);
+        var h = kop('L','#8a5a2b','Bakkerij Lotte','Bestel voor zondag 24 januari') + '<div class="a-rij" style="margin-bottom:12px"><button class="a-chip" data-v="0" aria-pressed="'+!bakker+'">Klant</button><button class="a-chip" data-v="1" aria-pressed="'+bakker+'">Bakker</button></div>';
+        if (bakker){ el.innerHTML = h+'<p class="a-lbl">Te bakken voor zondag, alle bestellingen samen</p><div class="a-lijst">'+prod.map(function(p,i){var n=[38,124,26,17,22,3][i]+p[3];return '<div><div style="display:flex;justify-content:space-between;font-size:14px;margin-bottom:4px"><span>'+p[0]+' '+p[1]+'</span><b>'+n+'</b></div><div class="a-bar"><i style="width:'+Math.min(100,n/1.3)+'%;background:#8a5a2b"></i></div></div>';}).join('')+'</div><p class="a-s" style="margin-top:12px">47 bestellingen · drukste afhaaluur: 8u30</p>'; return; }
+        if (nr){ el.innerHTML = h+'<div class="a-ok" style="font-size:16px"><b>Bestelling '+nr+' staat klaar om '+uur+'.</b><br>'+stuks+' stuks, '+euro(tot)+'. Je betaalt bij het afhalen.</div><p style="margin-top:12px"><button class="a-chip" data-n>Nieuwe bestelling</button></p>'; return; }
+        el.innerHTML = h+'<div class="a-lijst">'+prod.map(function(p,i){return '<div class="a-item" style="cursor:default"><span style="font-size:22px">'+p[0]+'</span><span style="flex:1">'+p[1]+'<br><small style="color:#6f695f">'+euro(p[2])+'</small></span><button class="a-mini" data-m="'+i+'" aria-label="minder">−</button><b style="min-width:22px;text-align:center">'+p[3]+'</b><button class="a-mini" data-p="'+i+'" aria-label="meer">+</button></div>';}).join('')+'</div>'
+          + '<p class="a-lbl">Afhalen om</p><div class="a-rij">'+uren.map(function(u){var v=vol.indexOf(u)>-1;return '<button class="a-chip" data-u="'+u+'" aria-pressed="'+(u==uur)+'"'+(v?' disabled title="volzet"':'')+'>'+u+'</button>';}).join('')+'</div>'
+          + '<p style="margin-top:14px"><button class="a-knop" data-b'+(stuks?'':' disabled style="opacity:.4"')+'>Bestel '+stuks+' stuks · '+euro(tot)+'</button></p>';
+      }
+      el.onclick = function(e){ var b=e.target.closest('button'); if (!b) return;
+        if (b.dataset.p) prod[b.dataset.p][3]++;
+        if (b.dataset.m) prod[b.dataset.m][3]=Math.max(0,prod[b.dataset.m][3]-1);
+        if (b.dataset.u) uur=b.dataset.u;
+        if (b.dataset.v) bakker=b.dataset.v=='1';
+        if (b.hasAttribute('data-b')) nr='#'+(4100+Math.floor(Math.random()*800));
+        if (b.hasAttribute('data-n')) nr=null;
+        teken(); };
+      teken();
+    }},
+
+  { id:'boekhouder', tab:'zaak', kleur:'#ffb59e', naam:'Klantenportaal voor een boekhouder', kort:'Klanten laden zelf hun bonnetjes op en zien wat er nog ontbreekt.', url:'mijn.fiscaalvandamme.be', kicker:'VOOR JE ZAAK · KLANTENPORTAAL',
+    uitleg:'Geen schoenendozen vol bonnetjes meer. Je klant logt in, ziet de deadline van de btw-aangifte en wat er nog ontbreekt, en laadt het meteen op.',
+    maak:['<b>Architect:</b> plannen per fase, met goedkeuring door de klant.','<b>Webdesigner:</b> voortgang, feedback en facturen op één plek.','<b>Opleider:</b> cursisten zien hun lessen, attesten en facturen.'],
+    mini: miniKop('V','#1f6f5c','Fiscaal Vandamme')+'<div style="background:#fff3e8;border-radius:7px;padding:7px;margin-bottom:7px"><b>Btw-aangifte Q4</b><br><small>nog 12 dagen · 3 stukken ontbreken</small></div>'+[['Factuur Proximus','✓'],['Tankbon 14/12','✓'],['Factuur Coolblue','!']].map(function(r){return '<div style="display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px solid #eee"><span>📄 '+r[0]+'</span><b style="color:'+(r[1]=='✓'?'#1f6f5c':'#d9380f')+'">'+r[1]+'</b></div>';}).join(''),
+    render:function(el){
+      var ingelogd = false, n = 0;
+      var stukken = [['Factuur Proximus december','verwerkt'],['Tankbon Q8, 14 december','verwerkt'],['Factuur Coolblue laptop','vraag'],['Restaurant De Vitrine','verwerkt']];
+      var ontbreekt = ['Uittreksel bankrekening december','Factuur huur bureau','Bonnetje Brico 22 december'];
+      var nieuw = ['Bonnetje Brico 22 december','Factuur huur bureau','Uittreksel bankrekening december'];
+      function teken(){
+        var h = kop('V','#1f6f5c','Fiscaal Vandamme','Klantenportaal');
+        if (!ingelogd){ el.innerHTML = h+'<div style="max-width:300px;margin:20px auto;text-align:center"><p class="a-h">Welkom terug</p><input class="a-in" style="width:100%;margin-bottom:8px" value="tom@studiotom.be" aria-label="E-mail"><input class="a-in" type="password" style="width:100%;margin-bottom:12px" value="voorbeeld" aria-label="Wachtwoord"><button class="a-knop" style="width:100%;background:#1f6f5c" data-in>Inloggen</button></div>'; return; }
+        var pct = Math.round((stukken.length)/(stukken.length+ontbreekt.length)*100);
+        el.innerHTML = h+'<p class="a-h" style="font-size:18px">Hoi Tom 👋</p>'
+          + '<div class="a-kaart" style="background:#fff3e8;margin-bottom:12px"><div style="display:flex;justify-content:space-between"><b>Btw-aangifte Q4</b><b style="color:#d9380f">nog 12 dagen</b></div><div class="a-bar" style="margin:8px 0"><i style="width:'+pct+'%;background:#1f6f5c"></i></div><small>'+(ontbreekt.length?ontbreekt.length+' stukken ontbreken nog':'Alles binnen! Wij doen de rest. 🎉')+'</small></div>'
+          + (ontbreekt.length ? '<p class="a-lbl">Wat ontbreekt er nog?</p><div class="a-lijst" style="margin-bottom:10px">'+ontbreekt.map(function(o){return '<div class="a-item" style="cursor:default;background:#fff;border:1.5px dashed #e4ddd0">⏳ <span>'+o+'</span></div>';}).join('')+'</div><button class="a-knop" style="background:#1f6f5c" data-up>📷 Foto van bonnetje opladen</button>' : '')
+          + '<p class="a-lbl" style="margin-top:14px">Opgeladen</p><div class="a-lijst">'+stukken.slice().reverse().map(function(s){var c=s[1]=='verwerkt'?['#e3f6ea','#14532d','verwerkt']:s[1]=='nieuw'?['#e8f0ff','#1d4ed8','net opgeladen']:['#ffe4da','#d9380f','1 vraag van ons'];return '<div class="a-item" style="cursor:default">📄 <span style="flex:1">'+s[0]+'</span><span class="a-tag" style="background:'+c[0]+';color:'+c[1]+'">'+c[2]+'</span></div>';}).join('')+'</div>';
+      }
+      el.onclick = function(e){ var b=e.target.closest('button'); if (!b) return;
+        if (b.hasAttribute('data-in')) ingelogd=true;
+        if (b.hasAttribute('data-up') && n<nieuw.length){ var x=nieuw[n++]; ontbreekt.splice(ontbreekt.indexOf(x),1); stukken.push([x,'nieuw']); }
+        teken(); };
+      teken();
+    }},
+
+  { id:'huid', tab:'zaak', kleur:'#ffe4da', naam:'Huidtest voor een schoonheidssalon', kort:'Bezoekers ontdekken hun huidtype en boeken meteen de juiste behandeling.', url:'skinbyelif.be/huidtest', kicker:'VOOR JE ZAAK · QUIZ',
+    uitleg:'Een quiz op je website is de vriendelijkste manier om klanten te winnen. De bezoeker krijgt advies op maat, jij krijgt een warme lead en een boeking.',
+    maak:['<b>Diëtist:</b> welk eetplan past bij jouw ritme?','<b>Interieurontwerper:</b> wat is jouw woonstijl?','<b>Fietsenwinkel:</b> welke e-bike past bij jouw rit naar het werk?'],
+    mini: miniKop('E','#b0577a','Skin by Elif')+'<small style="color:#999">Vraag 2 van 4</small><div style="height:5px;background:#eee;border-radius:9px;margin:5px 0 9px"><i style="display:block;width:50%;height:100%;background:#b0577a;border-radius:9px"></i></div><b style="font:800 13px Archivo">Hoe voelt je huid na het wassen?</b>'+['Strak en droog','Normaal','Na een uur al glanzend'].map(function(a,i){return '<div style="margin-top:5px;padding:6px;border-radius:6px;border:1px solid #e4ddd0;'+(i==2?'background:#1c1a1f;color:#fff':'')+'">'+a+'</div>';}).join(''),
+    render:function(el){
+      var vragen = [
+        ['Hoe voelt je huid na het wassen?',[['Strak en droog','d'],['Normaal, rustig','n'],['Na een uur al glanzend','v']]],
+        ['Waar heb je het meeste last van?',[['Roodheid','g'],['Puistjes','v'],['Fijne lijntjes','d'],['Doffe teint','n']]],
+        ['Hoeveel stappen wil je \'s avonds doen?',[['Twee, max','n'],['Drie of vier','d'],['Ik hou van een ritueel','g']]],
+        ['Hoe vaak zit je in de zon?',[['Bijna nooit','n'],['Elk weekend','d'],['Elke dag buiten','g']]]
+      ];
+      var types = {d:['Droge huid','Je huid heeft vooral vocht en vet nodig.',['Milde reinigingsmelk','Serum met hyaluronzuur','Rijke nachtcrème'],'Hydraterende gezichtsbehandeling · 60 min · €75'],n:['Normale huid','Geluksvogel. Hou het simpel en bescherm.',['Zachte gel','Vitamine C-serum','SPF 50, elke dag'],'Glow-behandeling · 45 min · €59'],v:['Vette huid','Minder is meer: niet uitdrogen, wel in balans.',['Reinigingsgel met BHA','Niacinamide-serum','Lichte gelcrème'],'Dieptereiniging · 60 min · €69'],g:['Gevoelige huid','Rust en een sterke huidbarrière gaan voor.',['Micellair water','Kalmerend serum met centella','Minerale SPF'],'Kalmerende behandeling · 50 min · €65']};
+      var stap = 0, score = {};
+      function teken(){
+        var h = kop('E','#b0577a','Skin by Elif','Huidtest · 1 minuut');
+        if (stap >= vragen.length){ var best = Object.keys(score).sort(function(a,b){return score[b]-score[a];})[0], t = types[best];
+          el.innerHTML = h+'<p class="a-s" style="margin:0">Jouw resultaat</p><p class="a-h" style="font-size:26px;color:#b0577a">'+t[0]+'</p><p class="a-s">'+t[1]+'</p><p class="a-lbl">Jouw avondroutine</p><div class="a-lijst">'+t[2].map(function(x,i){return '<div class="a-item" style="cursor:default"><b style="color:#b0577a">'+(i+1)+'</b><span>'+x+'</span></div>';}).join('')+'</div><div class="a-kaart" style="margin-top:12px;background:#f9e8ef"><b>Aanrader:</b> '+t[3]+'<br><button class="a-knop" style="margin-top:10px;background:#b0577a" data-boek>Boek met 10% korting</button></div><p style="margin-top:10px"><button class="a-chip" data-r>Opnieuw</button></p>'; return; }
+        var v = vragen[stap];
+        el.innerHTML = h+'<p class="a-s" style="margin:0 0 6px">Vraag '+(stap+1)+' van '+vragen.length+'</p><div class="a-bar" style="margin-bottom:18px"><i style="width:'+(stap/vragen.length*100)+'%;background:#b0577a"></i></div><p class="a-h" style="margin-bottom:14px">'+v[0]+'</p><div class="a-lijst">'+v[1].map(function(a){return '<button class="a-chip" style="text-align:left" data-a="'+a[1]+'">'+a[0]+'</button>';}).join('')+'</div>';
+      }
+      el.onclick = function(e){ var b=e.target.closest('button'); if (!b) return;
+        if (b.dataset.a){ score[b.dataset.a]=(score[b.dataset.a]||0)+1; stap++; }
+        if (b.hasAttribute('data-r')){ stap=0; score={}; }
+        if (b.hasAttribute('data-boek')){ b.outerHTML='<div class="a-ok" style="margin-top:10px">Code HUID10 staat in je mailbox.</div>'; return; }
+        teken(); };
+      teken();
+    }},
+
+  { id:'koffiebar', tab:'zaak', kleur:'#ffd9cd', naam:'Dashboard voor een koffiebar', kort:'Wat verkoop je, wanneer is het druk, en wat doet het weer met je omzet?', url:'cijfers.barbonen.be', kicker:'VOOR JE ZAAK · DASHBOARD',
+    uitleg:'Je kassa, je weerbericht en je personeelsplanning op één scherm. Zo zie je waarom de dinsdag tegenviel en hoeveel croissants je morgen bestelt.',
+    maak:['<b>Webshop:</b> bestellingen, retours en je beste klanten.','<b>Praktijk:</b> bezetting per therapeut en no-shows.','<b>Sportclub:</b> leden, betalingen en wie afhaakt.'],
+    mini: miniKop('B','#5b3a29','Bar Bonen')+'<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px;margin-bottom:7px">'+[['€1 284','vandaag'],['312','koffies'],['☀️ 14°','morgen']].map(function(k){return '<div style="background:#f6f1e7;border-radius:6px;padding:5px"><b style="font:900 12px Archivo">'+k[0]+'</b><br><small>'+k[1]+'</small></div>';}).join('')+'</div><div style="display:flex;align-items:flex-end;gap:3px;height:52px">'+[20,45,80,60,35,50,90,70,30].map(function(h){return '<i style="flex:1;height:'+h+'%;background:#5b3a29;border-radius:3px 3px 0 0"></i>';}).join('')+'</div>',
+    render:function(el){
+      var dagen = {
+        'Vandaag':{k:['€1 284','312','€4,12'],u:[12,30,64,48,26,22,40,58,34,14],top:[['Cappuccino',96],['Flat white',71],['Croissant',54],['Chai latte',33]],tip:'Morgen zon en 14°: reken op 20% meer volk op het terras. Bestel 15 croissants extra.'},
+        'Deze week':{k:['€7 940','1 906','€4,17'],u:[40,52,61,55,48,70,88,92,60,30],top:[['Cappuccino',540],['Flat white',402],['Croissant',318],['Banana bread',201]],tip:'Zaterdag tussen 10u en 12u is je piek. Plan daar een extra barista.'},
+        'Deze maand':{k:['€31 420','7 550','€4,16'],u:[50,58,66,62,55,64,80,84,62,40],top:[['Cappuccino',2210],['Flat white',1650],['Croissant',1290],['Chai latte',830]],tip:'Regenachtige dagen brengen 30% minder omzet maar 40% meer take-away.'}
+      };
+      var keuze = 'Vandaag', uren = ['8u','9u','10u','11u','12u','13u','14u','15u','16u','17u'];
+      function teken(){
+        var d = dagen[keuze], maxT = d.top[0][1];
+        el.innerHTML = kop('B','#5b3a29','Bar Bonen','Korenmarkt, Gent')+'<div class="a-rij" style="margin-bottom:14px">'+Object.keys(dagen).map(function(k){return '<button class="a-chip" data-k="'+k+'" aria-pressed="'+(k==keuze)+'">'+k+'</button>';}).join('')+'</div>'
+          + '<div class="a-kpi"><div><b>'+d.k[0]+'</b><small>omzet</small></div><div><b>'+d.k[1]+'</b><small>koffies</small></div><div><b>'+d.k[2]+'</b><small>per ticket</small></div></div>'
+          + '<p class="a-lbl">Drukte per uur</p><div class="a-grafiek" style="height:110px">'+d.u.map(function(x,i){return '<div><i style="height:0;background:#5b3a29" data-h="'+x+'"></i>'+uren[i]+'</div>';}).join('')+'</div>'
+          + '<p class="a-lbl" style="margin-top:14px">Toppers</p><div class="a-lijst">'+d.top.map(function(t){return '<div><div style="display:flex;justify-content:space-between;font-size:14px;margin-bottom:3px"><span>'+t[0]+'</span><b>'+t[1].toLocaleString('nl-BE')+'</b></div><div class="a-bar"><i style="width:'+(t[1]/maxT*100)+'%;background:#c08552"></i></div></div>';}).join('')+'</div>'
+          + '<div class="a-kaart" style="margin-top:14px">💡 '+d.tip+'</div>';
         requestAnimationFrame(function(){ el.querySelectorAll('[data-h]').forEach(function(i){ i.style.height = i.dataset.h + '%'; }); });
       }
       el.onclick = function(e){ var b=e.target.closest('[data-k]'); if (b){ keuze=b.dataset.k; teken(); } };
       teken();
     }},
 
-  { id:'quiz', tab:'zaak', ico:'🎯', kleur:'#ff4d24', naam:'Een quiz op je website', kort:'Bezoekers beantwoorden drie vragen en krijgen jouw advies.', url:'jouwzaak.be/quiz', kicker:'VOOR JE ZAAK · QUIZ',
-    uitleg:'Een quiz is de vriendelijkste manier om leads te verzamelen. Bezoekers krijgen een advies op maat, jij krijgt een warm contact.',
-    maak:['<b>Diëtist:</b> welk eetplan past bij jou?','<b>Interieurontwerper:</b> wat is jouw woonstijl?','<b>Financieel adviseur:</b> ben je klaar om te investeren?'],
-    mini:'<small style="color:#999">Vraag 2 van 3</small><div style="height:5px;background:#eee;border-radius:9px;margin:5px 0 10px"><i style="display:block;width:66%;height:100%;background:#ff4d24;border-radius:9px"></i></div><b style="font:800 13px Archivo">Hoeveel tijd heb je per week?</b>'+['Minder dan 1 uur','2 tot 4 uur','Meer dan 5 uur'].map(function(a,i){return '<div style="margin-top:6px;padding:7px;border-radius:6px;border:1px solid #e4ddd0;'+(i==1?'background:#1c1a1f;color:#fff':'')+'">'+a+'</div>';}).join(''),
-    render:function(el){
-      var vragen = [
-        ['Wat wil je het liefst?',['Rust in mijn hoofd','Meer klanten','Tijd terug']],
-        ['Hoeveel tijd heb je per week?',['Minder dan 1 uur','2 tot 4 uur','Meer dan 5 uur']],
-        ['Hoe zit je met technologie?',['Ik haak snel af','Gaat wel','Ik vind het leuk']]
-      ];
-      var adviezen = ['Begin met één automatisatie voor je mails. Klein, maar je voelt het meteen.','Een quiz zoals deze op je eigen site. Ja, echt.','Bouw je eigen klantenportaal. Dat spaart je elke week uren.'];
-      var stap = 0, punten = 0;
-      function teken(){
-        if (stap >= vragen.length){ el.innerHTML = '<p class="a-h">Jouw advies</p><div class="a-ok" style="font-size:17px">'+adviezen[Math.min(2,Math.floor(punten/3))]+'</div><p class="a-s" style="margin-top:14px">Laat je e-mail achter en je krijgt een stappenplan.</p><div class="a-rij"><input class="a-in" placeholder="jij@voorbeeld.be" aria-label="E-mail"><button class="a-knop" data-s>Stuur</button></div><p style="margin-top:14px"><button class="a-chip" data-r>Opnieuw</button></p>'; return; }
-        var v = vragen[stap];
-        el.innerHTML = '<p class="a-s" style="margin:0 0 6px">Vraag '+(stap+1)+' van '+vragen.length+'</p><div class="a-bar" style="margin-bottom:20px"><i style="width:'+(stap/vragen.length*100)+'%"></i></div><p class="a-h" style="margin-bottom:16px">'+v[0]+'</p><div class="a-lijst">'+v[1].map(function(a,i){return '<button class="a-chip" style="text-align:left" data-a="'+i+'">'+a+'</button>';}).join('')+'</div>';
-      }
-      el.onclick = function(e){
-        var b = e.target.closest('button'); if (!b) return;
-        if (b.dataset.a){ punten += +b.dataset.a + 1; stap++; teken(); }
-        else if (b.hasAttribute('data-r')){ stap=0; punten=0; teken(); }
-        else if (b.hasAttribute('data-s')){ b.parentNode.outerHTML = '<div class="a-ok">Top, je stappenplan is onderweg.</div>'; }
-      };
-      teken();
-    }},
-
-  { id:'crm', tab:'zaak', ico:'👥', kleur:'#ffd9cd', naam:'Een eenvoudig klantenbestand', kort:'Al je klanten en je opvolging op één plek. Zonder dure CRM.', url:'klanten.jouwzaak.be', kicker:'VOOR JE ZAAK · KLANTENBESTAND',
-    uitleg:'Zoek een klant, zie meteen wanneer je ze laatst sprak en wat de volgende stap is. Klik op een status om hem te veranderen.',
-    maak:['<b>Makelaar:</b> kopers met hun zoekprofiel en bezoeken.','<b>Freelancer:</b> leads van eerste mail tot getekende offerte.','<b>Vzw:</b> vrijwilligers, sponsors en wie wat doet.'],
-    mini:'<div style="padding:6px;border:1px solid #e4ddd0;border-radius:6px;color:#999;margin-bottom:6px">🔍 Zoek klant</div>'+[['Bakkerij Lotte','klant','#e3f6ea'],['Garage Peeters','offerte','#ffe4da'],['Studio Noor','lead','#eee']].map(function(r){return '<div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid #eee"><span>'+r[0]+'</span><span style="background:'+r[2]+';padding:1px 6px;border-radius:9px">'+r[1]+'</span></div>';}).join(''),
-    render:function(el){
-      var st = [['lead','#eee','#555'],['offerte','#ffe4da','#d9380f'],['klant','#e3f6ea','#14532d']];
-      var klanten = [['Bakkerij Lotte','3 dagen geleden',2],['Garage Peeters','gisteren',1],['Studio Noor','vandaag',0],['Kine Vandamme','2 weken geleden',2],['Fleur & Zo','vorige maand',1],['Brouwerij Hop','5 dagen geleden',0]];
-      var zoek = '';
-      function lijst(){
-        var z = zoek.toLowerCase();
-        $('#c-l',el).innerHTML = klanten.map(function(k,i){ if (z && k[0].toLowerCase().indexOf(z)<0) return ''; var s=st[k[2]]; return '<tr><td><b>'+esc(k[0])+'</b><br><small style="color:#6f695f">laatst contact: '+k[1]+'</small></td><td style="text-align:right"><button class="a-tag" data-i="'+i+'" style="border:0;cursor:pointer;min-height:32px;background:'+s[1]+';color:'+s[2]+'">'+s[0]+' ↻</button></td></tr>'; }).join('') || '<tr><td>Geen klant gevonden.</td></tr>';
-        $('#c-t',el).textContent = klanten.filter(function(k){return k[2]==2;}).length + ' klanten · ' + klanten.filter(function(k){return k[2]==1;}).length + ' offertes open';
-      }
-      el.innerHTML = '<p class="a-h">Mijn klanten</p><p class="a-s" id="c-t"></p><input class="a-in" style="width:100%;margin-bottom:10px" placeholder="Zoek een klant" aria-label="Zoek een klant" id="c-z"><table class="a-tabel" id="c-l"></table>';
-      $('#c-z',el).oninput = function(){ zoek = this.value; lijst(); };
-      el.onclick = function(e){ var b=e.target.closest('[data-i]'); if (b){ var k=klanten[b.dataset.i]; k[2]=(k[2]+1)%3; lijst(); } };
-      lijst();
-    }},
-
   /* ---------- GEWOON VOOR JEZELF ---------- */
-  { id:'cyclus', tab:'zelf', ico:'🌙', kleur:'#ffd9cd', naam:'Je eigen cyclusapp', kort:'Zoals Flo, maar van jou. Je gegevens blijven bij jou.', url:'mijncyclus.app', kicker:'VOOR JEZELF · CYCLUS',
-    uitleg:'Zie in één oogopslag in welke fase je zit, en log hoe je je voelt. Na een paar maanden zie je je eigen patronen.',
-    maak:['<b>Sport erbij:</b> welke training past bij je fase.','<b>Voeding:</b> wat je lijf deze week nodig heeft.','<b>Werk:</b> plan je zware meetings op je sterke dagen.'],
-    mini:'<div style="text-align:center"><div style="width:96px;height:96px;margin:4px auto 8px;border-radius:50%;background:conic-gradient(#ff4d24 0 18%,#ffd9cd 18% 50%,#ffb59e 50% 60%,#f6f1e7 60%);display:flex;align-items:center;justify-content:center"><div style="width:68px;height:68px;border-radius:50%;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center"><b style="font:900 20px Archivo">12</b><small>dag</small></div></div><b>Folliculaire fase</b><br><small>Veel energie vandaag ✨</small></div>',
+  { id:'cyclus', tab:'zelf', kleur:'#ffd9cd', naam:'Je eigen cyclusapp', kort:'Zoals Flo, maar van jou. Je gegevens blijven bij jou.', url:'mijncyclus.app', kicker:'VOOR JEZELF · CYCLUS',
+    uitleg:'Zie in welke fase je zit, wat je lijf vandaag nodig heeft, en log hoe je je voelt. Na een paar maanden zie je je eigen patronen.',
+    maak:['<b>Sport erbij:</b> welke training past bij je fase.','<b>Werk:</b> plan zware meetings op je sterke dagen.','<b>Samen:</b> je partner krijgt een seintje op de moeilijke dagen.'],
+    mini:'<div style="text-align:center"><div style="width:96px;height:96px;margin:2px auto 8px;border-radius:50%;background:conic-gradient(#ff4d24 0 18%,#ffb59e 18% 46%,#d9380f 46% 57%,#c9b8a6 57%);display:flex;align-items:center;justify-content:center"><div style="width:68px;height:68px;border-radius:50%;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center"><b style="font:900 20px Archivo">12</b><small>dag</small></div></div><b>Folliculaire fase</b><br><small>Veel energie vandaag ✨</small></div>',
     render:function(el){
-      var dag = 12, lengte = 28;
-      var fases = [[1,5,'Menstruatie','Rust is oké vandaag. Warmte en ijzer helpen.','#ff4d24'],[6,13,'Folliculaire fase','Je energie stijgt. Goed moment voor iets nieuws.','#ffb59e'],[14,16,'Ovulatie','Je voelt je sociaal en sterk.','#d9380f'],[17,28,'Luteale fase','Trager tempo, meer behoefte aan structuur.','#c9b8a6']];
-      var log = {};
+      var dag = 12, lengte = 28, log = {12:['⚡ Energiek']};
+      var fases = [[1,5,'Menstruatie','Rust is oké vandaag. Warmte en ijzerrijk eten helpen.','#ff4d24','🧘 Yoga of wandelen','🥬 Spinazie, linzen, pure chocolade'],[6,13,'Folliculaire fase','Je energie stijgt. Goed moment om iets nieuws te starten.','#ffb59e','🏃 Intervaltraining','🥗 Licht en vers'],[14,16,'Ovulatie','Je voelt je sociaal en sterk. Plan die presentatie nu.','#d9380f','🏋️ Kracht, je zit op je sterkst','🥑 Gezonde vetten'],[17,28,'Luteale fase','Trager tempo, meer behoefte aan structuur en rust.','#c9b8a6','🚴 Rustig duurwerk','🍠 Complexe koolhydraten']];
       function fase(d){ return fases.filter(function(f){return d>=f[0]&&d<=f[1];})[0]; }
       function teken(){
-        var f = fase(dag), stops = fases.map(function(x){return x[4]+' '+((x[0]-1)/lengte*100)+'% '+(x[1]/lengte*100)+'%';}).join(',');
+        var f = fase(dag), stops = fases.map(function(x){return x[4]+' '+((x[0]-1)/lengte*100)+'% '+(x[1]/lengte*100)+'%';}).join(','), tot = 29-dag;
         el.innerHTML = '<div style="display:flex;gap:22px;align-items:center;flex-wrap:wrap"><div style="position:relative;width:170px;height:170px;border-radius:50%;background:conic-gradient('+stops+');flex:none"><div style="position:absolute;inset:22px;border-radius:50%;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center"><b style="font:900 44px/1 Archivo">'+dag+'</b><small style="color:#6f695f">van '+lengte+' dagen</small></div><i style="position:absolute;left:50%;top:50%;width:14px;height:14px;margin:-7px;border-radius:50%;background:#1c1a1f;border:3px solid #fff;transform:rotate('+((dag-.5)/lengte*360)+'deg) translateY(-74px)"></i></div>'
-          + '<div style="flex:1;min-width:180px"><p class="a-h">'+f[2]+'</p><p class="a-s">'+f[3]+'</p><div class="a-rij"><button class="a-chip" data-d="-1">← gisteren</button><button class="a-chip" data-d="1">morgen →</button></div></div></div>'
-          + '<p style="margin:22px 0 8px;font-weight:600">Hoe voel je je op dag '+dag+'?</p><div class="a-rij">'+['😌 Rustig','⚡ Energiek','😣 Krampen','🥱 Moe','🍫 Trek'].map(function(m){return '<button class="a-chip" data-m="'+m+'" aria-pressed="'+((log[dag]||[]).indexOf(m)>-1)+'">'+m+'</button>';}).join('')+'</div>';
+          + '<div style="flex:1;min-width:180px"><p class="a-h">'+f[2]+'</p><p class="a-s">'+f[3]+'</p><div class="a-rij"><button class="a-chip" data-d="-1">← vorige dag</button><button class="a-chip" data-d="1">volgende →</button></div></div></div>'
+          + '<div class="a-kpi" style="grid-template-columns:repeat(3,minmax(0,1fr));margin:16px 0 0"><div><small>Beweging</small><br>'+f[5]+'</div><div><small>Eten</small><br>'+f[6]+'</div><div><small>Volgende menstruatie</small><br><b style="font-size:20px">over '+tot+' d</b></div></div>'
+          + '<p class="a-lbl">Hoe voel je je op dag '+dag+'?</p><div class="a-rij">'+['😌 Rustig','⚡ Energiek','😣 Krampen','🥱 Moe','🍫 Trek','😤 Prikkelbaar'].map(function(m){return '<button class="a-chip" data-m="'+m+'" aria-pressed="'+((log[dag]||[]).indexOf(m)>-1)+'">'+m+'</button>';}).join('')+'</div>';
       }
-      el.onclick = function(e){
-        var b = e.target.closest('button'); if (!b) return;
+      el.onclick = function(e){ var b=e.target.closest('button'); if (!b) return;
         if (b.dataset.d){ dag = ((dag - 1 + +b.dataset.d + lengte) % lengte) + 1; }
         if (b.dataset.m){ var l = log[dag] = log[dag] || [], i = l.indexOf(b.dataset.m); if (i>-1) l.splice(i,1); else l.push(b.dataset.m); }
-        teken();
-      };
+        teken(); };
       teken();
     }},
 
-  { id:'training', tab:'zelf', ico:'💪', kleur:'#ff4d24', naam:'Je eigen trainingsapp', kort:'Met jouw schema\'s, jouw oefeningen en jouw tempo.', url:'mijntraining.app', kicker:'VOOR JEZELF · TRAINING',
-    uitleg:'Je schema van vandaag, set per set. Vink af wat je gedaan hebt en zie je week vollopen.',
-    maak:['<b>Hardlopen:</b> van 0 naar 5 km, met je eigen tempo.','<b>Na een blessure:</b> de oefeningen van je kine.','<b>Voor klanten:</b> als personal trainer je eigen app.'],
-    mini:'<b style="font:800 13px Archivo">Dinsdag · Benen</b>'+[['Squats','3 × 12',1],['Lunges','3 × 10',1],['Brug','3 × 15',0]].map(function(r){return '<div style="display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-bottom:1px solid #eee"><span>'+(r[2]?'✅':'⬜')+' '+r[0]+'</span><small>'+r[1]+'</small></div>';}).join('')+'<div style="height:6px;background:#eee;border-radius:9px;margin-top:8px"><i style="display:block;width:66%;height:100%;background:#ff4d24;border-radius:9px"></i></div>',
+  { id:'lopen', tab:'zelf', kleur:'#ff4d24', naam:'Van de zetel naar 5 km', kort:'Je eigen loopschema met timer die zegt wanneer je mag wandelen.', url:'start2run.mijn.app', kicker:'VOOR JEZELF · SPORT',
+    uitleg:'Kies je week, druk op start en de app telt af: lopen, wandelen, lopen. Na acht weken loop je 5 km aan een stuk.',
+    maak:['<b>Na een blessure:</b> de oefeningen van je kinesist, met filmpjes.','<b>Zwemmen:</b> baantjes tellen en je tijden bijhouden.','<b>Personal trainer:</b> elke klant zijn eigen schema in jouw app.'],
+    mini: miniKop('5','#ff4d24','Naar 5 km')+'<div style="text-align:center;margin:6px 0"><small style="color:#999">Week 3 · blok 2 van 6</small><div style="font:900 30px Archivo;color:#ff4d24">01:24</div><b>🏃 Lopen</b></div><div style="display:flex;gap:3px">'+[1,1,0,0,0,0].map(function(v,i){return '<i style="flex:1;height:7px;border-radius:9px;background:'+(v?'#ff4d24':i==2?'#ffb59e':'#eee')+'"></i>';}).join('')+'</div>',
     render:function(el){
-      var schemas = {'Benen':[['Squats',3,'12 herhalingen'],['Lunges',3,'10 per been'],['Brug',3,'15 herhalingen'],['Kuitheffen',2,'20 herhalingen']],'Bovenlijf':[['Push-ups',3,'10 herhalingen'],['Roeien met elastiek',3,'12 herhalingen'],['Plank',3,'40 seconden']],'Mobiliteit':[['Kat en koe',2,'10 keer'],['Heupopener',2,'30 sec per kant'],['Schouderrollen',2,'15 keer']]};
-      var keuze = 'Benen', gedaan = {};
+      var weken = {1:[[60,90],6],2:[[90,120],6],3:[[180,90],5],4:[[300,150],4],5:[[480,120],3],6:[[600,90],3],7:[[900,60],2],8:[[1800,0],1]};
+      var w = 3, blok = 0, fase = 'lopen', rest = 0, timer = null, gedaan = {1:1,2:1};
+      function fmt(s){ return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0'); }
+      function stop(){ if (timer){ clearInterval(timer); timer=null; } }
+      function reset(){ stop(); blok=0; fase='lopen'; rest=weken[w][0][0]; }
+      function tik(){ rest -= 15; if (rest <= 0){ if (fase=='lopen' && weken[w][0][1]){ fase='wandelen'; rest=weken[w][0][1]; } else { blok++; if (blok>=weken[w][1]){ stop(); gedaan[w]=1; fase='klaar'; } else { fase='lopen'; rest=weken[w][0][0]; } } } teken(); }
       function teken(){
-        var s = schemas[keuze], tot = 0, klaar = 0;
-        s.forEach(function(o){ tot += o[1]; for (var i=0;i<o[1];i++) if (gedaan[keuze+o[0]+i]) klaar++; });
-        el.innerHTML = '<p class="a-h">Training van vandaag</p><div class="a-rij" style="margin:8px 0 16px">'+Object.keys(schemas).map(function(k){return '<button class="a-chip" data-k="'+k+'" aria-pressed="'+(k==keuze)+'">'+k+'</button>';}).join('')+'</div>'
-          + '<div class="a-lijst">'+s.map(function(o){return '<div class="a-kaart" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><span><b>'+o[0]+'</b><br><small style="color:#6f695f">'+o[2]+'</small></span><span class="a-rij">'+Array.from({length:o[1]},function(_,i){var k=keuze+o[0]+i;return '<button class="a-chip" data-s="'+k+'" aria-pressed="'+!!gedaan[k]+'" aria-label="Set '+(i+1)+'">'+(gedaan[k]?'✓':i+1)+'</button>';}).join('')+'</span></div>';}).join('')+'</div>'
-          + '<div style="margin-top:16px;display:flex;justify-content:space-between;font-weight:600"><span>'+(klaar==tot?'Klaar! Sterk gedaan 🎉':klaar+' van '+tot+' sets')+'</span><span style="color:#ff4d24">'+Math.round(klaar/tot*100)+'%</span></div><div class="a-bar" style="margin-top:8px"><i style="width:'+(klaar/tot*100)+'%"></i></div>';
+        var s = weken[w], kl = fase=='lopen'?'#ff4d24':fase=='wandelen'?'#6b8f71':'#14532d';
+        el.innerHTML = kop('5','#ff4d24','Naar 5 km','Lien, week '+w+' van 8')
+          + '<div class="a-rij" style="margin-bottom:14px">'+Object.keys(weken).map(function(k){return '<button class="a-chip" data-w="'+k+'" aria-pressed="'+(k==w)+'" style="min-width:44px">'+(gedaan[k]?'✓':k)+'</button>';}).join('')+'</div>'
+          + '<p class="a-s" style="margin:0 0 4px">'+s[1]+' × '+fmt(s[0][0])+' lopen'+(s[0][1]?', '+fmt(s[0][1])+' wandelen':'')+'</p>'
+          + '<div class="a-kaart" style="text-align:center;padding:22px"><div style="font:900 64px/1 Archivo;color:'+kl+';letter-spacing:-2px">'+(fase=='klaar'?'🎉':fmt(Math.max(0,rest)))+'</div><b style="font-size:18px">'+(fase=='lopen'?'🏃 Lopen':fase=='wandelen'?'🚶 Wandelen':'Week '+w+' gedaan. Trots op je!')+'</b>'
+          + '<div style="display:flex;gap:4px;margin-top:14px">'+Array.from({length:s[1]},function(_,i){return '<i style="flex:1;height:8px;border-radius:9px;background:'+(i<blok||fase=='klaar'?kl:i==blok?'#ffb59e':'#e4ddd0')+'"></i>';}).join('')+'</div></div>'
+          + '<div class="a-rij" style="margin-top:12px">'+(fase=='klaar'?'<button class="a-knop" data-n>Opnieuw</button>':'<button class="a-knop" data-s>'+(timer?'⏸ Pauze':'▶ Start')+'</button><button class="a-chip" data-n>Herbegin</button>')+'</div><p class="a-s" style="margin-top:8px">In de demo gaat de tijd 15 keer sneller.</p>';
       }
-      el.onclick = function(e){ var b=e.target.closest('button'); if (!b) return; if (b.dataset.k) keuze=b.dataset.k; if (b.dataset.s) gedaan[b.dataset.s]=!gedaan[b.dataset.s]; teken(); };
+      el.onclick = function(e){ var b=e.target.closest('button'); if (!b) return;
+        if (b.dataset.w){ w=+b.dataset.w; reset(); }
+        if (b.hasAttribute('data-n')) reset();
+        if (b.hasAttribute('data-s')){ if (timer) stop(); else timer=setInterval(function(){ if (!document.body.contains(el) || $('#gal-modal').hidden || !el.querySelector('[data-s],[data-n]')) { stop(); return; } tik(); },1000); }
+        teken(); };
+      el.stop = stop;
+      reset(); teken();
+    }},
+
+  { id:'gezin', tab:'zelf', kleur:'#ffe4da', naam:'Weekmenu en boodschappen', kort:'Kies wat je eet, de boodschappenlijst maakt zichzelf. Per winkelrek.', url:'huizeclaes.app', kicker:'VOOR JEZELF · GEZIN',
+    uitleg:'Kies je avondeten voor de week. De lijst vult zichzelf, gesorteerd zoals je door de winkel loopt, en iedereen thuis vinkt mee af.',
+    maak:['<b>Co-ouderschap:</b> wie heeft de kinderen welke week, en wie brengt naar de hockey.','<b>Allergieën:</b> enkel recepten die voor iedereen werken.','<b>Budget:</b> wat kost je weekmenu, en waar is het in promo.'],
+    mini: miniKop('C','#3f7d4e','Huize Claes')+'<div style="display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-bottom:6px">'+['ma 🍝 Pasta','di 🌮 Wraps','wo 🍲 Soep','do 🍛 Curry'].map(function(d){return '<span style="background:#f6f1e7;padding:5px;border-radius:5px">'+d+'</span>';}).join('')+'</div><b>🥬 Groenten</b><div>☑ <s>Tomaten</s> · ⬜ Spinazie</div><b>🧀 Zuivel</b><div>⬜ Parmezaan</div>',
+    render:function(el){
+      var rec = {'🍝 Pasta pesto':[['Pasta','🥫 Voorraad'],['Pesto','🥫 Voorraad'],['Rucola','🥬 Groenten'],['Parmezaan','🧀 Zuivel']],'🌮 Wraps':[['Wraps','🍞 Brood'],['Kip','🥩 Vlees'],['Paprika','🥬 Groenten'],['Zure room','🧀 Zuivel']],'🍲 Tomatensoep':[['Tomaten','🥬 Groenten'],['Ui','🥬 Groenten'],['Balletjes','🥩 Vlees']],'🍛 Curry':[['Kokosmelk','🥫 Voorraad'],['Rijst','🥫 Voorraad'],['Spinazie','🥬 Groenten']],'🥞 Pannenkoeken':[['Bloem','🥫 Voorraad'],['Eieren','🧀 Zuivel'],['Melk','🧀 Zuivel']],'🐟 Vispapillot':[['Kabeljauw','🥩 Vlees'],['Prei','🥬 Groenten'],['Citroen','🥬 Groenten']]};
+      var dagen = ['ma','di','wo','do','vr'], koks = ['Pieter','Sofie','Lou'], menu = ['🍝 Pasta pesto','🌮 Wraps',null,'🍛 Curry','🥞 Pannenkoeken'], kok = [0,1,0,2,1], extra = [['Koffie','🥫 Voorraad']], af = {}, dagKeuze = 2;
+      function teken(){
+        var items = {}; menu.forEach(function(m){ if (m) rec[m].forEach(function(x){ items[x[0]]=x[1]; }); }); extra.forEach(function(x){ items[x[0]]=x[1]; });
+        var groepen = {}; Object.keys(items).forEach(function(i){ (groepen[items[i]]=groepen[items[i]]||[]).push(i); });
+        var open = Object.keys(items).filter(function(i){return !af[i];}).length;
+        el.innerHTML = kop('C','#3f7d4e','Huize Claes','Week van 18 januari')
+          + '<div class="a-week">'+dagen.map(function(d,i){return '<button class="a-chip" data-g="'+i+'" aria-pressed="'+(i==dagKeuze)+'" style="text-align:left"><b>'+d+'</b><br>'+(menu[i]||'<span style="opacity:.5">kies…</span>')+'<br><small style="opacity:.7">👩‍🍳 '+koks[kok[i]]+'</small></button>';}).join('')+'</div>'
+          + '<p class="a-lbl">Wat eten we '+['maandag','dinsdag','woensdag','donderdag','vrijdag'][dagKeuze]+'?</p><div class="a-rij">'+Object.keys(rec).map(function(r){return '<button class="a-chip" data-r="'+r+'" aria-pressed="'+(menu[dagKeuze]==r)+'">'+r+'</button>';}).join('')+'<button class="a-chip" data-kok>👩‍🍳 wissel kok</button></div>'
+          + '<p class="a-lbl">Boodschappen · nog '+open+' te halen</p>'+Object.keys(groepen).sort().map(function(g){return '<p style="margin:10px 0 6px;font-size:13px;font-weight:600;color:#6f695f">'+g+'</p><div class="a-lijst">'+groepen[g].map(function(i){return '<label class="a-item'+(af[i]?' klaar':'')+'"><input type="checkbox" data-i="'+esc(i)+'"'+(af[i]?' checked':'')+'><span>'+esc(i)+'</span></label>';}).join('')+'</div>';}).join('')
+          + '<form class="a-rij" style="margin-top:10px" id="g-f"><input class="a-in" placeholder="Nog iets toevoegen" aria-label="Nog iets toevoegen" maxlength="40"><button class="a-knop" style="background:#3f7d4e">+</button></form>';
+        $('#g-f',el).onsubmit = function(e){ e.preventDefault(); var v=this.querySelector('input').value.trim(); if (v){ extra.push([v,'📝 Extra']); teken(); } };
+      }
+      el.onclick = function(e){ var t=e.target;
+        if (t.type=='checkbox' && t.dataset.i!==undefined){ af[t.dataset.i]=t.checked; teken(); return; }
+        var b=t.closest('button'); if (!b || b.form) return;
+        if (b.dataset.g) dagKeuze=+b.dataset.g;
+        if (b.dataset.r) menu[dagKeuze] = menu[dagKeuze]==b.dataset.r ? null : b.dataset.r;
+        if (b.hasAttribute('data-kok')) kok[dagKeuze]=(kok[dagKeuze]+1)%koks.length;
+        teken(); };
       teken();
     }},
 
-  { id:'gezin', tab:'zelf', ico:'🛒', kleur:'#ffe4da', naam:'Een gezinsapp', kort:'Weekmenu en boodschappenlijst die elkaar kennen.', url:'thuis.app', kicker:'VOOR JEZELF · GEZIN',
-    uitleg:'Kies wat je deze week eet, en de boodschappenlijst vult zichzelf. Iedereen in huis vinkt af in de winkel.',
-    maak:['<b>Co-ouderschap:</b> wie heeft de kinderen welke week.','<b>Huishouden:</b> taken eerlijk verdelen, met punten.','<b>Allergieën:</b> recepten die voor iedereen werken.'],
-    mini:'<b style="font:800 13px Archivo">Deze week</b><div style="display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:6px 0">'+['ma 🍝 Pasta','di 🌮 Wraps','wo 🍲 Soep','do 🍛 Curry'].map(function(d){return '<span style="background:#f6f1e7;padding:5px;border-radius:5px">'+d+'</span>';}).join('')+'</div><b>Boodschappen (9)</b><div>☑ <s>Tomaten</s><br>⬜ Kokosmelk<br>⬜ Wraps</div>',
+  { id:'klusjes', tab:'zelf', kleur:'#ff4d24', naam:'Klusjesbord voor de kinderen', kort:'Tafel dekken, hond uitlaten: punten verdienen, zakgeld sparen.', url:'klusjes.familiepeeters.app', kicker:'VOOR JEZELF · GEZIN',
+    uitleg:'Elk kind ziet zijn eigen klusjes. Afgevinkt is punten verdiend, en punten worden zakgeld of dat ene speelgoed waarvoor ze sparen.',
+    maak:['<b>Tieners:</b> klusjes ruilen onder elkaar, met jouw goedkeuring.','<b>Studentenhuis:</b> wie kuist deze week de keuken?','<b>Oma en opa:</b> een medicatieschema met vinkjes.'],
+    mini: miniKop('★','#ff4d24','Klusjesbord')+'<div style="display:flex;gap:6px;margin-bottom:7px">'+[['Lou','#7c5cff',34],['Mats','#00a3a3',21]].map(function(k){return '<span style="flex:1;padding:6px;border-radius:7px;background:'+k[1]+';color:#fff"><b>'+k[0]+'</b><br>⭐ '+k[2]+'</span>';}).join('')+'</div>'+[['🍽️ Tafel dekken','✓'],['🐕 Bobby uitlaten','✓'],['🧺 Was sorteren','']].map(function(r){return '<div style="padding:4px 0;border-bottom:1px solid #eee">'+(r[1]?'✅':'⬜')+' '+r[0]+'</div>';}).join(''),
     render:function(el){
-      var recepten = {'🍝 Pasta pesto':['Pasta','Pesto','Rucola','Parmezaan'],'🌮 Wraps':['Wraps','Kip','Paprika','Zure room'],'🍲 Tomatensoep':['Tomaten','Ui','Bouillon','Balletjes'],'🍛 Curry':['Kokosmelk','Currypasta','Rijst','Spinazie'],'🥞 Pannenkoeken':['Bloem','Eieren','Melk','Suiker']};
-      var gekozen = ['🍝 Pasta pesto','🍛 Curry'], extra = ['Koffie'], af = {};
+      var kids = [{n:'Lou',k:'#7c5cff',p:34,doel:['🎧 Koptelefoon',60]},{n:'Mats',k:'#00a3a3',p:21,doel:['⚽ Nieuwe voetbal',40]}];
+      var klus = [['🍽️','Tafel dekken',2],['🐕','Bobby uitlaten',3],['🛏️','Bed opmaken',1],['🧺','Was sorteren',3],['🌱','Planten water geven',1],['🗑️','Vuilbakken buiten',2]];
+      var wie = 0, af = {}, mama = false;
       function teken(){
-        var items = []; gekozen.forEach(function(r){ recepten[r].forEach(function(i){ if (items.indexOf(i)<0) items.push(i); }); }); extra.forEach(function(i){ if (items.indexOf(i)<0) items.push(i); });
-        var open = items.filter(function(i){return !af[i];}).length;
-        el.innerHTML = '<p class="a-h">Wat eten we deze week?</p><div class="a-rij" style="margin:8px 0 18px">'+Object.keys(recepten).map(function(r){return '<button class="a-chip" data-r="'+r+'" aria-pressed="'+(gekozen.indexOf(r)>-1)+'">'+r+'</button>';}).join('')+'</div>'
-          + '<p style="font-weight:600;margin:0 0 8px">Boodschappen · nog '+open+' te halen</p><div class="a-lijst">'+items.map(function(i){return '<label class="a-item'+(af[i]?' klaar':'')+'"><input type="checkbox" data-i="'+esc(i)+'"'+(af[i]?' checked':'')+'><span>'+esc(i)+'</span></label>';}).join('')+'</div>'
-          + '<form class="a-rij" style="margin-top:10px" id="g-f"><input class="a-in" placeholder="Iets toevoegen" aria-label="Iets toevoegen" maxlength="40"><button class="a-knop">+</button></form>';
-        $('#g-f',el).onsubmit = function(e){ e.preventDefault(); var v=this.querySelector('input').value.trim(); if (v){ extra.push(v); teken(); $('#g-f input',el).focus(); } };
+        var k = kids[wie], pct = Math.min(100, k.p/k.doel[1]*100);
+        el.innerHTML = kop('★','#ff4d24','Klusjesbord','Familie Peeters')
+          + '<div class="a-rij" style="margin-bottom:12px">'+kids.map(function(x,i){return '<button class="a-chip" data-k="'+i+'" aria-pressed="'+(i==wie)+'" style="'+(i==wie?'background:'+x.k+';border-color:'+x.k:'')+'">'+x.n+' · ⭐ '+x.p+'</button>';}).join('')+'<button class="a-chip" data-ma aria-pressed="'+mama+'">👩 Ouders</button></div>'
+          + (mama ? '<p class="a-lbl">Deze week</p>'+kids.map(function(x){return '<div class="a-kaart" style="margin-bottom:8px;display:flex;justify-content:space-between;align-items:center"><span><b>'+x.n+'</b><br><small>⭐ '+x.p+' punten = '+euro(x.p*.1)+' zakgeld</small></span><button class="a-chip" data-uit="'+kids.indexOf(x)+'">Uitbetalen</button></div>';}).join('')
+          : '<div class="a-kaart" style="margin-bottom:12px;background:'+k.k+';color:#fff"><div style="display:flex;justify-content:space-between"><b>Sparen voor '+k.doel[0]+'</b><b>⭐ '+k.p+' / '+k.doel[1]+'</b></div><div class="a-bar" style="margin-top:8px;background:rgba(255,255,255,.3)"><i style="width:'+pct+'%;background:#fff"></i></div><small>'+(k.p>=k.doel[1]?'Gehaald! 🎉 Vraag het aan mama of papa.':'Nog '+(k.doel[1]-k.p)+' punten te gaan')+'</small></div>'
+            + '<div class="a-lijst">'+klus.map(function(c,i){var key=wie+'-'+i;return '<label class="a-item'+(af[key]?' klaar':'')+'"><input type="checkbox" data-c="'+i+'"'+(af[key]?' checked':'')+'><span style="font-size:20px">'+c[0]+'</span><span style="flex:1">'+c[1]+'</span><b style="color:'+k.k+'">+'+c[2]+' ⭐</b></label>';}).join('')+'</div>');
       }
-      el.onclick = function(e){ var t=e.target; var b=t.closest('[data-r]'); if (b){ var r=b.dataset.r, i=gekozen.indexOf(r); if (i>-1) gekozen.splice(i,1); else gekozen.push(r); teken(); } else if (t.dataset.i!==undefined && t.type=='checkbox'){ af[t.dataset.i]=t.checked; teken(); } };
+      el.onclick = function(e){ var t=e.target;
+        if (t.type=='checkbox' && t.dataset.c){ var key=wie+'-'+t.dataset.c, p=klus[t.dataset.c][2]; af[key]=t.checked; kids[wie].p += t.checked?p:-p; teken(); return; }
+        var b=t.closest('button'); if (!b) return;
+        if (b.dataset.k){ wie=+b.dataset.k; mama=false; }
+        if (b.hasAttribute('data-ma')) mama=!mama;
+        if (b.dataset.uit){ var x=kids[b.dataset.uit]; b.outerHTML='<span class="a-tag" style="background:#e3f6ea;color:#14532d">'+euro(x.p*.1)+' betaald</span>'; x.p=0; return; }
+        teken(); };
       teken();
     }},
 
-  { id:'gewoontes', tab:'zelf', ico:'✅', kleur:'#ff4d24', naam:'Een gewoontetracker', kort:'Water, wandelen, lezen. Vink af en hou je reeks vast.', url:'gewoontes.app', kicker:'VOOR JEZELF · GEWOONTES',
-    uitleg:'Klik op een vakje om een dag af te vinken. Je reeks groeit, en je ziet meteen waar het hapert.',
-    maak:['<b>Slaap:</b> hoe laat in bed, hoe uitgerust wakker.','<b>Mentaal:</b> dankbaarheid of journaling, met een vraag per dag.','<b>Samen:</b> een challenge met vriendinnen, met scorebord.'],
-    mini:'<b style="font:800 13px Archivo">Mijn week</b>'+[['💧 Water',5],['🚶 Wandelen',3],['📖 Lezen',6]].map(function(r){return '<div style="display:flex;align-items:center;gap:6px;margin-top:8px"><span style="width:70px">'+r[0]+'</span>'+Array.from({length:7},function(_,i){return '<i style="flex:1;height:16px;border-radius:4px;background:'+(i<r[1]?'#ff4d24':'#f0e9dc')+'"></i>';}).join('')+'</div>';}).join(''),
+  { id:'japan', tab:'zelf', kleur:'#ffd9cd', naam:'Spaarpot voor die ene reis', kort:'Japan in oktober. Hoeveel moet je per maand opzij zetten?', url:'japan2027.mijn.app', kicker:'VOOR JEZELF · GELD',
+    uitleg:'Je reisbudget per post, wat je al gespaard hebt, en hoeveel je per maand nog opzij moet zetten om er in oktober te geraken.',
+    maak:['<b>Verbouwing:</b> offertes naast elkaar en wat al betaald is.','<b>Samenwonen:</b> wie betaalde wat, en wie moet nog.','<b>Trouwfeest:</b> budget per post, met gastenlijst erbij.'],
+    mini: miniKop('🗾','#c0392b','Japan 2027')+'<div style="font:900 22px Archivo;margin:2px 0">€1 840 <small style="font:400 11px Schibsted Grotesk;color:#999">van €4 200</small></div><div style="height:7px;background:#eee;border-radius:9px"><i style="display:block;width:44%;height:100%;background:#c0392b;border-radius:9px"></i></div>'+[['✈️ Vlucht','€1 450'],['🏯 Hotels','€1 400'],['🍜 Eten','€700']].map(function(r){return '<div style="display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px solid #eee"><span>'+r[0]+'</span><span>'+r[1]+'</span></div>';}).join(''),
     render:function(el){
-      var dagen = ['ma','di','wo','do','vr','za','zo'];
-      var g = [['💧 2 liter water',[1,1,1,0,1,1,0]],['🚶 30 min wandelen',[1,0,1,0,0,1,1]],['📖 10 pagina\'s lezen',[1,1,1,1,1,0,0]],['📵 Geen gsm na 22u',[0,1,0,0,1,0,0]]];
-      function reeks(a){ var n=0; for (var i=a.length-1;i>=0;i--){ if (a[i]) n++; else if (n) break; } return n; }
+      var posten = [['✈️ Vlucht Brussel–Tokio',1450],['🏯 Hotels en ryokan, 14 nachten',1400],['🚄 Japan Rail Pass',450],['🍜 Eten en drinken',700],['🎌 Uitstappen',200]];
+      var gespaard = 1840, maanden = 9, potje = 50, hist = [['december',300],['november',250],['oktober',400]];
       function teken(){
-        var tot = g.reduce(function(t,x){return t+x[1].reduce(function(a,b){return a+b;},0);},0);
-        el.innerHTML = '<p class="a-h">Mijn gewoontes</p><p class="a-s">Deze week: '+tot+' van '+(g.length*7)+' afgevinkt</p>'
-          + '<div class="a-gw"><span class="a-gw-l"></span>'+dagen.map(function(d){return '<span style="text-align:center;color:#6f695f">'+d+'</span>';}).join('')
-          + g.map(function(x,r){return '<span class="a-gw-l"><b style="font-weight:600">'+x[0]+'</b><br><small style="color:#d9380f">'+(reeks(x[1])?'🔥 '+reeks(x[1])+' op rij':'&nbsp;')+'</small></span>'+x[1].map(function(v,c){return '<button data-r="'+r+'" data-c="'+c+'" aria-label="'+x[0]+' '+dagen[c]+'" style="width:100%;aspect-ratio:1;max-width:40px;border-radius:9px;border:0;cursor:pointer;background:'+(v?'#ff4d24':'#f0e9dc')+';color:#fff;font-weight:700">'+(v?'✓':'')+'</button>';}).join('');}).join('')+'</div>';
+        var doel = posten.reduce(function(t,p){return t+p[1];},0), rest = Math.max(0,doel-gespaard), pm = rest/maanden;
+        el.innerHTML = kop('🗾','#c0392b','Japan 2027','Vertrek 3 oktober · nog '+maanden+' maanden')
+          + '<div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:8px"><div><small class="a-s">Gespaard</small><div style="font:900 40px/1 Archivo;letter-spacing:-1.5px">'+rond(gespaard)+'</div></div><div style="text-align:right"><small class="a-s">Nog nodig per maand</small><div style="font:900 26px/1 Archivo;color:#c0392b">'+(rest?rond(pm):'0 🎉')+'</div></div></div>'
+          + '<div class="a-bar" style="margin:12px 0 4px;height:14px"><i style="width:'+Math.min(100,gespaard/doel*100)+'%;background:#c0392b"></i></div><small class="a-s">'+Math.round(Math.min(100,gespaard/doel*100))+'% van '+rond(doel)+'</small>'
+          + '<p class="a-lbl">Leg iets opzij</p><div class="a-rij">'+[25,50,100,250].map(function(v){return '<button class="a-chip" data-v="'+v+'" aria-pressed="'+(v==potje)+'">'+rond(v)+'</button>';}).join('')+'<button class="a-knop" style="background:#c0392b" data-leg>Opzij zetten</button></div>'
+          + '<p class="a-lbl">Budget per post</p><div class="a-lijst">'+posten.map(function(p,i){return '<div class="a-item" style="cursor:default"><span style="flex:1">'+p[0]+'</span><button class="a-mini" data-m="'+i+'" aria-label="minder">−</button><b style="min-width:62px;text-align:center">'+rond(p[1])+'</b><button class="a-mini" data-p="'+i+'" aria-label="meer">+</button></div>';}).join('')+'</div>'
+          + '<p class="a-lbl">Laatste maanden</p>'+hist.slice(0,4).map(function(h){return rij(h[0],'+'+rond(h[1]),'font-size:14px;padding:4px 0;border-bottom:1px solid #eee6d8');}).join('');
       }
-      el.onclick = function(e){ var b=e.target.closest('[data-r]'); if (b){ var a=g[b.dataset.r][1]; a[b.dataset.c]=a[b.dataset.c]?0:1; teken(); } };
+      el.onclick = function(e){ var b=e.target.closest('button'); if (!b) return;
+        if (b.dataset.v) potje=+b.dataset.v;
+        if (b.hasAttribute('data-leg')){ gespaard+=potje; hist.unshift(['vandaag',potje]); }
+        if (b.dataset.p) posten[b.dataset.p][1]+=50;
+        if (b.dataset.m) posten[b.dataset.m][1]=Math.max(0,posten[b.dataset.m][1]-50);
+        teken(); };
       teken();
     }},
 
-  { id:'budget', tab:'zelf', ico:'💶', kleur:'#ffd9cd', naam:'Een budgettracker', kort:'Weet waar je geld naartoe gaat, zonder bank-app vol reclame.', url:'mijnbudget.app', kicker:'VOOR JEZELF · BUDGET',
-    uitleg:'Tik een uitgave in, kies een potje en zie meteen hoeveel er nog over is deze maand.',
-    maak:['<b>Spaardoel:</b> die reis naar Japan, met een teller.','<b>Samenwonen:</b> wie betaalde wat, en wie moet nog.','<b>Zelfstandige:</b> privé en zaak netjes apart.'],
-    mini:'<b style="font:800 13px Archivo">December</b><div style="font:900 22px Archivo;margin:4px 0">€412 <small style="font:400 11px Schibsted Grotesk;color:#999">nog over</small></div>'+[['🛒 Eten',70],['🎉 Uit',90],['👗 Kleren',40]].map(function(r){return '<div style="margin-top:6px">'+r[0]+'<div style="height:6px;background:#eee;border-radius:9px;margin-top:3px"><i style="display:block;width:'+r[1]+'%;height:100%;background:'+(r[1]>85?'#d9380f':'#ff4d24')+';border-radius:9px"></i></div></div>';}).join(''),
+  { id:'paklijst', tab:'zelf', kleur:'#ffe4da', naam:'Paklijst die meedenkt', kort:'Waarheen, hoe lang, met kinderen? Je lijst staat klaar.', url:'pakin.app', kicker:'VOOR JEZELF · REIZEN',
+    uitleg:'Kies je soort reis, het aantal dagen en wie meegaat. De lijst rekent zelf hoeveel onderbroeken je nodig hebt, en vergeet de opladers niet.',
+    maak:['<b>Kampeerders:</b> een vaste lijst met wat in welke box zit.','<b>Verhuis:</b> welke doos staat waar, met wat erin.','<b>Op kamp:</b> de lijst van de jeugdbeweging, per kind.'],
+    mini: miniKop('🧳','#2f5d8a','Pak in')+'<div style="display:flex;gap:4px;margin-bottom:7px">'+['🏙️ Stad','🏖️ Strand','⛷️ Ski'].map(function(e,i){return '<span style="flex:1;text-align:center;padding:5px;border-radius:6px;background:'+(i==2?'#2f5d8a;color:#fff':'#f6f1e7')+'">'+e+'</span>';}).join('')+'</div>'+['☑ <s>Skibril</s>','⬜ Thermo-ondergoed × 4','⬜ Handwarmers','⬜ Lippenbalsem'].map(function(x){return '<div style="padding:3px 0">'+x+'</div>';}).join(''),
     render:function(el){
-      var potjes = [['🛒 Eten',400,284],['🎉 Uit',150,136],['👗 Kleren',100,40],['🚗 Vervoer',120,58]];
-      var kies = 0;
+      var soort = 'Ski', dagen = 6, kids = true, af = {};
+      var basis = function(d){ return [['👕 T-shirts',d],['🩲 Ondergoed',d+1],['🧦 Sokken',d+1],['🪥 Tandenborstel en tandpasta',1],['🔌 Opladers',1],['💊 Reisapotheek',1],['🪪 Identiteitskaart',1]]; };
+      var extra = {'Stad':[['👟 Goede wandelschoenen',1],['🧥 Regenjas',1],['🔋 Powerbank',1],['🗺️ Museumpas',1]],'Strand':[['🩱 Zwemkledij',2],['🧴 Zonnecrème SPF 50',1],['🕶️ Zonnebril',1],['🏖️ Strandlaken',1],['🩴 Slippers',1]],'Ski':[['🥽 Skibril',1],['🧤 Handschoenen',2],['🧣 Thermo-ondergoed',Math.ceil(dagen/2)],['🔥 Handwarmers',dagen],['💄 Lippenbalsem met SPF',1]]};
+      var kind = [['🧸 Knuffel',1],['🎮 Iets voor in de auto',2],['🍪 Koekjes voor onderweg',1],['🩹 Pleisters',1]];
+      function lijst(){ var l = basis(dagen).concat(extra[soort]); if (soort=='Ski') l = l.map(function(x){ return x[0].indexOf('Thermo')>-1?[x[0],Math.ceil(dagen/2)]:x[0].indexOf('Handwarmers')>-1?[x[0],dagen]:x; }); return kids ? l.concat(kind) : l; }
       function teken(){
-        var bud = potjes.reduce(function(t,p){return t+p[1];},0), uit = potjes.reduce(function(t,p){return t+p[2];},0);
-        el.innerHTML = '<p class="a-s" style="margin:0">Nog over deze maand</p><p style="font:900 40px/1.1 Archivo;letter-spacing:-1.5px;margin:0 0 16px;color:'+(bud-uit<0?'#d9380f':'#1c1a1f')+'">'+euro(bud-uit)+'</p>'
-          + '<div class="a-lijst" style="margin-bottom:18px">'+potjes.map(function(p){var pct=Math.min(100,p[2]/p[1]*100);return '<div><div style="display:flex;justify-content:space-between;font-size:14px;margin-bottom:4px"><span>'+p[0]+'</span><span style="color:'+(pct>=90?'#d9380f':'#6f695f')+'">'+euro(p[2])+' van '+euro(p[1])+'</span></div><div class="a-bar"><i style="width:'+pct+'%;'+(pct>=90?'background:#d9380f':'')+'"></i></div></div>';}).join('')+'</div>'
-          + '<p style="font-weight:600;margin:0 0 8px">Nieuwe uitgave</p><div class="a-rij" style="margin-bottom:8px">'+potjes.map(function(p,i){return '<button class="a-chip" data-p="'+i+'" aria-pressed="'+(i==kies)+'">'+p[0]+'</button>';}).join('')+'</div>'
-          + '<form class="a-rij" id="b-f"><input class="a-in" type="number" min="1" step="0.01" inputmode="decimal" placeholder="Bedrag in euro" aria-label="Bedrag in euro"><button class="a-knop">Toevoegen</button></form>';
-        $('#b-f',el).onsubmit = function(e){ e.preventDefault(); var v=parseFloat(this.querySelector('input').value); if (v>0){ potjes[kies][2]+=v; teken(); } };
+        var l = lijst(), klaar = l.filter(function(x){return af[x[0]];}).length;
+        el.innerHTML = kop('🧳','#2f5d8a','Pak in','Klaar voor vertrek')
+          + '<div class="a-rij">'+['Stad','Strand','Ski'].map(function(s){return '<button class="a-chip" data-s="'+s+'" aria-pressed="'+(s==soort)+'">'+{Stad:'🏙️',Strand:'🏖️',Ski:'⛷️'}[s]+' '+s+'</button>';}).join('')+'</div>'
+          + '<div class="a-rij" style="margin-top:8px;align-items:center"><button class="a-mini" data-d="-1" aria-label="minder dagen">−</button><b style="min-width:70px;text-align:center">'+dagen+' dagen</b><button class="a-mini" data-d="1" aria-label="meer dagen">+</button><label class="a-item" style="flex:1;min-width:150px"><input type="checkbox" data-kids'+(kids?' checked':'')+'><span>Met kinderen</span></label></div>'
+          + '<div style="display:flex;justify-content:space-between;margin:14px 0 6px;font-weight:600"><span>'+klaar+' van '+l.length+' ingepakt</span><span style="color:#2f5d8a">'+Math.round(klaar/l.length*100)+'%</span></div><div class="a-bar" style="margin-bottom:12px"><i style="width:'+(klaar/l.length*100)+'%;background:#2f5d8a"></i></div>'
+          + '<div class="a-lijst">'+l.map(function(x){return '<label class="a-item'+(af[x[0]]?' klaar':'')+'"><input type="checkbox" data-i="'+esc(x[0])+'"'+(af[x[0]]?' checked':'')+'><span style="flex:1">'+x[0]+'</span>'+(x[1]>1?'<b>× '+x[1]+'</b>':'')+'</label>';}).join('')+'</div>';
       }
-      el.onclick = function(e){ var b=e.target.closest('[data-p]'); if (b){ kies=+b.dataset.p; teken(); } };
-      teken();
-    }},
-
-  { id:'planner', tab:'zelf', ico:'🧠', kleur:'#ffe4da', naam:'Een planner die werkt zoals jij', kort:'Plan op je energie, niet op het uur.', url:'mijnplanner.app', kicker:'VOOR JEZELF · PLANNER',
-    uitleg:'Hoeveel energie heb je vandaag? De planner zet de juiste taken bovenaan. Moe? Dan eerst de kleine dingen.',
-    maak:['<b>ADHD-proof:</b> één taak tegelijk, met een timer.','<b>Ondernemer:</b> diep werk in de ochtend, mails pas na de middag.','<b>Student:</b> blokplanning die terugrekent vanaf je examen.'],
-    mini:'<b style="font:800 13px Archivo">Mijn energie vandaag</b><div style="display:flex;gap:4px;margin:6px 0 8px">'+['🪫','🔋','⚡'].map(function(e,i){return '<span style="flex:1;text-align:center;padding:5px;border-radius:6px;background:'+(i==2?'#1c1a1f':'#f6f1e7')+'">'+e+'</span>';}).join('')+'</div>'+['Offerte schrijven','Website-teksten','Mails beantwoorden'].map(function(t,i){return '<div style="padding:6px;margin-top:4px;border-radius:6px;background:'+(i==0?'#ffe4da':'#f6f1e7')+'">'+(i==0?'👉 ':'')+t+'</div>';}).join(''),
-    render:function(el){
-      var taken = [['Offerte voor nieuwe klant',3,'45 min'],['Website-teksten herschrijven',3,'1 uur'],['Belastingpapieren sorteren',2,'30 min'],['Mails beantwoorden',1,'20 min'],['Planten water geven',1,'5 min'],['Tandarts bellen',1,'5 min']];
-      var energie = 3, af = {};
-      var label = {1:['🪫','Weinig energie: begin klein, elke vink telt.'],2:['🔋','Gemiddeld: een mix van alles.'],3:['⚡','Veel energie: pak eerst het zware werk.']};
-      function teken(){
-        var lijst = taken.slice().sort(function(a,b){ return energie==1 ? a[1]-b[1] : energie==3 ? b[1]-a[1] : Math.abs(a[1]-2)-Math.abs(b[1]-2); });
-        el.innerHTML = '<p class="a-h">Hoeveel energie heb je vandaag?</p><div class="a-rij" style="margin:8px 0 6px">'+[1,2,3].map(function(n){return '<button class="a-chip" data-e="'+n+'" aria-pressed="'+(n==energie)+'" style="font-size:20px;min-width:64px">'+label[n][0]+'</button>';}).join('')+'</div><p class="a-s">'+label[energie][1]+'</p>'
-          + '<div class="a-lijst">'+lijst.map(function(t,i){return '<label class="a-item'+(af[t[0]]?' klaar':'')+'" style="'+(i==0&&!af[t[0]]?'background:#ffe4da':'')+'"><input type="checkbox" data-t="'+esc(t[0])+'"'+(af[t[0]]?' checked':'')+'><span style="flex:1">'+(i==0&&!af[t[0]]?'👉 ':'')+t[0]+'</span><small style="color:#6f695f">'+t[2]+'</small></label>';}).join('')+'</div>';
-      }
-      el.onclick = function(e){ var t=e.target, b=t.closest('[data-e]'); if (b){ energie=+b.dataset.e; teken(); } else if (t.dataset.t){ af[t.dataset.t]=t.checked; teken(); } };
+      el.onclick = function(e){ var t=e.target;
+        if (t.type=='checkbox'){ if (t.hasAttribute('data-kids')) kids=t.checked; else af[t.dataset.i]=t.checked; teken(); return; }
+        var b=t.closest('button'); if (!b) return;
+        if (b.dataset.s) soort=b.dataset.s;
+        if (b.dataset.d) dagen=Math.min(21,Math.max(1,dagen+ +b.dataset.d));
+        teken(); };
       teken();
     }}
   ];
 
-  var grid = $('#gal-grid'), modal = $('#gal-modal'), vorige = null, tab = 'zaak';
+  var meer = ['📋 Wachtlijst voor je cursus','🚗 Rittenregister voor je bedrijfswagen','🍷 Inventaris van je wijnkelder','👵 Recepten van oma, eindelijk digitaal','🐶 Paspoort van je hond met vaccins','🌱 Zaaikalender voor je moestuin','⚽ Wie rijdt er zaterdag naar de match?','🎁 Verjaardagen met cadeau-ideeën','📚 Je leesclub: wie leest wat','🙋 Rooster voor je vrijwilligers','💃 Lesrooster van je dansschool','🍝 Inschrijvingen voor je spaghettiavond','🏠 Portaal voor je huurders','📦 Voorraad van je webshop','🧾 Garantiebewijzen op één plek','🎓 Studieplanner richting je examens','💍 Tafelschikking voor je trouw','👶 Babylogboek: voeding en slaap','🎟️ Cadeaubonnen verkopen','⭐ Feedback na je workshop','🍽️ Menukaart met QR-code','♻️ Afvalkalender met herinnering','🩺 Medicatieschema voor je ouders','🎨 Portfolio van je kunstwerken'];
+
+  var grid = $('#gal-grid'), modal = $('#gal-modal'), vorige = null, tab = 'zaak', actief = null;
   function toonGrid(){
     grid.innerHTML = apps.filter(function(a){return a.tab==tab;}).map(function(a){
-      return '<button type="button" class="gal-kaart" data-app="'+a.id+'"><div class="gal-shot" style="background:'+a.kleur+'"><div class="gal-mini">'+a.mini+'</div></div><div class="gal-tekst"><b>'+a.ico+' '+a.naam+'</b><span>'+a.kort+'</span><em>Probeer hem →</em></div></button>';
+      return '<button type="button" class="gal-kaart" data-app="'+a.id+'"><div class="gal-shot" style="background:'+a.kleur+'"><div class="gal-mini">'+a.mini+'</div></div><div class="gal-tekst"><b>'+a.naam+'</b><span>'+a.kort+'</span><em>Probeer hem →</em></div></button>';
     }).join('');
   }
   function open(id){
@@ -636,16 +751,18 @@
     vorige = document.activeElement;
     $('#gal-url').textContent = a.url; $('#gal-kicker').textContent = a.kicker; $('#gal-titel').textContent = a.naam;
     $('#gal-uitleg').textContent = a.uitleg; $('#gal-maak').innerHTML = a.maak.map(function(m){return '<li>'+m+'</li>';}).join('');
-    var app = $('#gal-app'); app.onclick = null; app.innerHTML = ''; a.render(app);
+    if (actief && actief.stop) actief.stop();
+    var oud = $('#gal-app'), app = oud.cloneNode(false); oud.parentNode.replaceChild(app, oud); actief = app; a.render(app);
     modal.hidden = false; document.body.style.overflow = 'hidden'; $('#gal-x').focus();
   }
-  function sluit(){ modal.hidden = true; document.body.style.overflow = ''; if (vorige) vorige.focus(); }
+  function sluit(){ if (actief && actief.stop) actief.stop(); modal.hidden = true; document.body.style.overflow = ''; if (vorige) vorige.focus(); }
   document.querySelectorAll('.gal-tab').forEach(function(b){ b.addEventListener('click', function(){ tab = b.dataset.tab; document.querySelectorAll('.gal-tab').forEach(function(x){ x.setAttribute('aria-selected', x===b); }); toonGrid(); }); });
   grid.addEventListener('click', function(e){ var k = e.target.closest('[data-app]'); if (k) open(k.dataset.app); });
   $('#gal-x').addEventListener('click', sluit);
   $('#gal-cta').addEventListener('click', sluit);
   modal.addEventListener('click', function(e){ if (e.target === modal) sluit(); });
   document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !modal.hidden) sluit(); });
+  var m = $('#gal-meer'); if (m) m.innerHTML = meer.map(function(x){ return '<span>'+x+'</span>'; }).join('');
   toonGrid();
 })();
 </script>
