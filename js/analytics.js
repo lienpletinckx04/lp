@@ -58,6 +58,7 @@
     // Kopers via de advertentiepagina /doe-mee/ krijgen een eigen bedankpagina.
     '/bedankt-doe-mee': ['Purchase', { value: 297, currency: 'EUR', content_name: 'Claude in 10 dagen (ads)' }],
     '/bedankt-voorsprong': ['Subscribe', { value: 27, currency: 'EUR', predicted_ltv: 27 * 12, content_name: 'Voorsprong' }],
+    '/bedankt-bouwdag-inschrijving': ['Purchase', { value: 347, currency: 'EUR', content_name: 'Bouwdag 22 januari 2027' }],
     '/bedankt-bevraging': ['Lead', { content_name: 'Bevraging' }],
     '/bedankt-contact': ['Contact', {}],
     '/en/thank-you': ['Contact', {}]
