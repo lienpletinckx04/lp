@@ -227,6 +227,12 @@
   .rd-faq summary:after{content:'+'; flex:none; width:30px; height:30px; border-radius:50%; background:#f6f1e7; display:flex; align-items:center; justify-content:center; font-size:20px; font-weight:600; color:#ff4d24; transition:transform .25s;}
   .rd-faq details[open] summary:after{transform:rotate(45deg); background:#ff4d24; color:#fff;}
   .rd-faq p{margin:0 0 22px; font-size:15.5px; line-height:1.65; color:#57534a;}
+  .rd-gevorderd{background:#1c1a1f; color:#f6f1e7; border-radius:28px; padding:56px; display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center;}
+  .rd-plus{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:12px;}
+  .rd-plus li{background:#2e2a33; border-radius:16px; padding:18px 20px 18px 56px; position:relative; font-size:15px; line-height:1.55; color:#b3ab9e;}
+  .rd-plus li:before{content:'↗'; position:absolute; left:18px; top:17px; width:26px; height:26px; border-radius:50%; background:#ff4d24; color:#fff; font-weight:800; font-size:14px; display:flex; align-items:center; justify-content:center;}
+  .rd-plus b{display:block; color:#fff; font-size:16.5px; margin-bottom:2px;}
+  @media (max-width:960px){ .rd-gevorderd{grid-template-columns:minmax(0,1fr); padding:36px 24px; gap:28px;} }
   /* sticky gsm-knop */
   .rd-sticky{display:none;}
   @media (max-width:960px){
@@ -292,12 +298,12 @@
         <span style="width:8px; height:8px; border-radius:50%; background:#ff4d24;"></span>LIVE BOUWDAG · ENKEL IN JANUARI
       </div>
       <h1 style="margin:0; font-family:'Archivo'; font-weight:900; font-size:clamp(46px,6vw,86px); line-height:.95; letter-spacing:-.05em; animation:riseIn .7s cubic-bezier(.2,.8,.2,1) .1s both;">Je komt binnen met een idee.<br><span style="color:#ff4d24;">Je gaat buiten met een app.</span></h1>
-      <p style="margin:26px 0 0; font-size:19px; line-height:1.55; color:#57534a; max-width:560px; animation:riseIn .7s cubic-bezier(.2,.8,.2,1) .25s both;">Eén dag, één zaal, je eigen laptop. Je bouwt met Claude Code of Codex, en 's avonds staat je app echt online, op je eigen link. Voor je zaak of gewoon voor jezelf. Nooit eerder gebouwd? Dan ben je hier net goed.</p>
+      <p style="margin:26px 0 0; font-size:19px; line-height:1.55; color:#57534a; max-width:560px; animation:riseIn .7s cubic-bezier(.2,.8,.2,1) .25s both;">Eén dag, één zaal, je eigen laptop. Je bouwt met Claude Code of Codex, en 's avonds staat je app echt online, op je eigen link. Voor je zaak of gewoon voor jezelf. Nooit eerder gebouwd? Dan ben je hier net goed. Al wel? Dan ga je hier een pak verder.</p>
       <div class="rd-chips" style="animation:riseIn .7s cubic-bezier(.2,.8,.2,1) .35s both;">
         <span class="rd-chip">📅 Vrijdag 22 januari, 9u</span>
         <span class="rd-chip">📍 Sint-Martens-Latem</span>
         <span class="rd-chip">🍝 Lunchbuffet inbegrepen</span>
-        <span class="rd-chip">👥 Max 15 mensen</span>
+        <span class="rd-chip">👥 Max 15 mensen, 2 begeleiders</span>
       </div>
       <div class="cta-row" style="margin-top:30px; display:flex; gap:14px; flex-wrap:wrap; animation:riseIn .7s cubic-bezier(.2,.8,.2,1) .45s both;">
         <a href="#prijs" class="btn-primary" style="background:#d9380f; color:#fff; font-weight:600; font-size:16px; padding:16px 28px; border-radius:10px;">Ik kom bouwen · <span data-prijs-kort>€347</span> excl. btw</a>
@@ -366,7 +372,7 @@
     <div class="rd-pijn"><i>👀</i><span>Je ziet online mensen bouwen met Claude Code en denkt: dat wil ik ook. Maar waar begin je?</span></div>
     <div class="rd-pijn"><i>🧱</i><span>Je probeerde het al eens alleen, liep vast bij stap drie, en liet het liggen. Sindsdien staat het op je lijstje.</span></div>
   </div>
-  <div data-reveal class="rd-banner"><span style="font-size:42px;">🙋‍♀️</span><div><b>Daarom doe ik dit live, en niet online.</b>Alleen voor je scherm haak je af. Samen in een zaal, met iemand die meekijkt zodra het vastloopt, raak je wél tot het einde. En je gaat naar huis met iets dat werkt.</div></div>
+  <div data-reveal class="rd-banner"><span style="font-size:42px;">🙋‍♀️</span><div><b>Daarom doe ik dit live, en niet online.</b>Alleen voor je scherm haak je af. Samen in een zaal, met twee begeleiders die meekijken zodra het vastloopt, raak je wél tot het einde. En je gaat naar huis met iets dat werkt.</div></div>
 </section>
 
 <!-- IDEEEN: klikbare voorbeeld-apps -->
@@ -435,7 +441,7 @@
 <section id="programma" class="rd-wrap" style="padding-top:110px; padding-bottom:40px;">
   <div data-reveal style="display:flex; align-items:flex-end; justify-content:space-between; gap:24px; flex-wrap:wrap;">
     <div><div class="rd-kicker">VRIJDAG 22 JANUARI</div><h2 class="rd-h2">Zo ziet je dag eruit<span style="color:#ff4d24;">.</span></h2></div>
-    <p style="margin:0; font-size:16px; line-height:1.6; color:#6f695f; max-width:380px;">Van 9u tot <em class="invullen">[einduur]</em>. Elke stap bouw je zelf, op je eigen laptop. Ik loop rond en kijk mee.</p>
+    <p style="margin:0; font-size:16px; line-height:1.6; color:#6f695f; max-width:380px;">Van 9u tot 16u. Elke stap bouw je zelf, op je eigen laptop. We zijn met twee: ik en een collega lopen rond en kijken mee.</p>
   </div>
   <div data-reveal class="rd-tijd">
     <div class="rd-moment"><div class="rd-uur">8u45</div><div class="rd-bol" style="background:#ffb59e;"></div><div class="rd-kaart"><h3>Koffie en laptop open</h3><p>Je komt binnen, krijgt een koffie en zoekt je plekje aan de grote tafel. Je laptop staat al klaar dankzij de checklist die je vooraf kreeg.</p></div></div>
@@ -468,6 +474,23 @@
   </div>
 </section>
 
+<!-- AL GEVIBECODE -->
+<section class="rd-wrap" style="padding-bottom:96px;">
+  <div data-reveal class="rd-gevorderd">
+    <div>
+      <div class="rd-kicker">AL EENS GEVIBECODE?</div>
+      <h2 class="rd-h2" style="font-size:clamp(34px,3.8vw,50px);">Dan haal je hier nog meer uit<span style="color:#ff4d24;">.</span></h2>
+      <p class="rd-lead" style="color:#d8d0c2;">Je hebt al eens iets gebouwd met Claude Code, Codex, Lovable of Bolt. Leuk demootje, maar toen werd het spannend: data die moest blijven, een login, iets wat je echt aan klanten durft te geven. Daar zit het verschil, en daar gaan we op deze dag in.</p>
+    </div>
+    <ul class="rd-plus">
+      <li><b>Breng je eigen project mee</b>We bouwen verder op wat je al hebt, of je start iets groters.</li>
+      <li><b>Van prototype naar echte app</b>Database, login, koppelingen en betalingen die echt werken.</li>
+      <li><b>Veiligheid juist zetten</b>Toegangsregels, sleutels en klantgegevens. Precies wat bij zelf vibecoden vaak misloopt.</li>
+      <li><b>Sturen in plaats van gokken</b>Een werkwijze die je app niet laat ontsporen naarmate hij groeit.</li>
+    </ul>
+  </div>
+</section>
+
 <!-- LOCATIE + LUNCH -->
 <section id="locatie" class="rd-wrap" style="padding-bottom:96px;">
   <div data-reveal style="margin-bottom:36px;"><div class="rd-kicker">WAAR EN WAT</div><h2 class="rd-h2">Een lichtrijke living in het groen<span style="color:#ff4d24;">.</span></h2></div>
@@ -476,8 +499,8 @@
       <div style="font-family:'Archivo'; font-weight:900; font-size:34px; letter-spacing:-1.2px; line-height:1.05;">MOAI living</div>
       <div style="font-size:16px; color:#b3ab9e; margin-top:6px;">Golflaan 51, 9830 Sint-Martens-Latem</div>
       <div class="rd-feit"><i>🚗</i><div><b>Gratis parking voor de deur</b>Tien minuten van Gent. Zet Sint-Martens-Latem in je gps, niet Gent.</div></div>
-      <div class="rd-feit"><i>🕘</i><div><b>Vrijdag 22 januari, 9u tot <em class="invullen">[einduur]</em></b>Binnen vanaf 8u45 voor een koffie.</div></div>
-      <div class="rd-feit"><i>👥</i><div><b>Maximum 15 mensen</b>Bewust klein, zodat ik met iedereen meekijk.</div></div>
+      <div class="rd-feit"><i>🕘</i><div><b>Vrijdag 22 januari, 9u tot 16u</b>Binnen vanaf 8u45 voor een koffie.</div></div>
+      <div class="rd-feit"><i>👥</i><div><b>Maximum 15 mensen</b>Met twee begeleiders, zodat er altijd iemand meekijkt.</div></div>
       <a href="https://www.google.com/maps/search/?api=1&query=Golflaan+51+9830+Sint-Martens-Latem" target="_blank" rel="noopener" style="display:inline-block; margin-top:26px; position:relative; z-index:1; border:2px solid #f6f1e7; color:#f6f1e7; font-weight:600; font-size:15px; padding:11px 20px; border-radius:10px;">Open in Google Maps ↗</a>
     </div>
     <div class="rd-loc-r">
@@ -495,9 +518,10 @@
   <div class="rd-wrap rd-lien">
     <div data-reveal class="rd-foto"><img src="/media/foto/over-lien.jpg" width="900" height="1064" loading="lazy" alt="Lien Pletinckx met haar hond"></div>
     <div data-reveal>
-      <div class="rd-kicker">JE GIDS VOOR DE DAG</div>
+      <div class="rd-kicker">JE BEGELEIDING VOOR DE DAG</div>
       <h2 class="rd-h2">Ik ben Lien<span style="color:#ff4d24;">.</span> Ik bouw dit elke dag.</h2>
       <p class="rd-lead">Ik bouw apps en AI-systemen voor ondernemers, en ik leer mensen hoe ze dat zelf doen. Zonder vakjargon, met veel voorbeelden, en met een groot hart voor wie denkt dat dit niets voor hem of haar is.</p>
+      <p class="rd-lead" style="margin-top:12px;">Op de bouwdag sta ik er niet alleen: ik breng een collega mee. Met twee begeleiders voor maximum 15 mensen wacht je nooit lang op hulp.</p>
       <div class="rd-stats">
         <div><b>147</b>deelnemers aan mijn Claude-opleiding</div>
         <div><b>400+</b>leden in de Hub</div>
@@ -520,9 +544,9 @@
       <div style="display:flex; align-items:center; gap:8px; font-family:'Archivo'; font-weight:800; font-size:13px; letter-spacing:1px; color:#ff4d24; margin-bottom:16px;"><span style="width:8px; height:8px; border-radius:50%; background:#ff4d24;"></span>VRIJDAG 22 JANUARI · SINT-MARTENS-LATEM · MAX 15</div>
       <h2 class="bd-h2" style="margin:0 0 24px; font-family:'Archivo'; font-weight:900; font-size:44px; letter-spacing:-2px; line-height:1;">Alles inbegrepen<span style="color:#ff4d24;">.</span></h2>
       <div class="bd-grid2" style="gap:14px 32px; font-size:15.5px; line-height:1.55; color:#d8d0c2;">
-        <div>✅&nbsp; Een volle dag live bouwen, met mij in de zaal</div>
+        <div>✅&nbsp; Een volle dag live bouwen, met mij en een collega in de zaal</div>
         <div>✅&nbsp; Je eigen app, online op je eigen link</div>
-        <div>✅&nbsp; Een kleine groep, ik kijk bij iedereen mee</div>
+        <div>✅&nbsp; Twee begeleiders voor max 15 mensen</div>
         <div>✅&nbsp; Veilig opgezet, op jouw eigen accounts</div>
         <div>✅&nbsp; Een checklist vooraf, je laptop staat klaar</div>
         <div>✅&nbsp; Een stappenplan om thuis verder te bouwen</div>
@@ -555,15 +579,17 @@
       <details open><summary>Moet ik kunnen programmeren?</summary><p>Nee. Je zegt in gewone taal wat je wil, en je leert hoe je dat zo zegt dat de AI het juist bouwt. Kan je het uitleggen aan een collega, dan kan je het bouwen.</p></details>
       <details><summary>Ik weet nog niet wat ik wil bouwen.</summary><p>Geen probleem, dat is net de eerste stap van de dag. We vertrekken van wat jou vandaag het meeste tijd kost, en kiezen samen iets dat haalbaar is in één dag. Kijk ook eens bij de voorbeelden hierboven.</p></details>
       <details><summary>Is het voor mijn zaak of voor privé?</summary><p>Allebei. Een boekingstool voor je praktijk of een gezinsplanner voor thuis: het bouwen gaat op dezelfde manier. Kies wat jou het meeste vooruit helpt.</p></details>
+      <details><summary>Ik heb al gevibecode. Is dit nog iets voor mij?</summary><p>Zeker. Breng gerust je eigen project mee. Je gaat verder dan de demo: gegevens die bewaard blijven, een login, koppelingen en vooral een veilige opzet. Net daar lopen de meeste mensen vast die het alleen proberen.</p></details>
       <details><summary>Claude Code of Codex?</summary><p>Je kiest zelf. Heb je al een Claude-abonnement, dan gebruik je Claude Code. Heb je ChatGPT, dan kan Codex. Twijfel je, dan helpen we je kiezen bij de start.</p></details>
       <details><summary>Is het veilig, met gegevens van klanten?</summary><p>Daar besteden we de hele dag aandacht aan. Je leert gegevens afschermen, een login zetten, en wachtwoorden en sleutels nooit open laten staan. Je weet op het einde wat je wel en niet online zet.</p></details>
       <details><summary>Blijft mijn app daarna online?</summary><p>Ja. Hij staat op jouw eigen accounts, niet op die van mij. Je kan er thuis gewoon verder aan bouwen, en je krijgt een stappenplan mee om dat te doen.</p></details>
       <details><summary>Mijn laptop is niet de nieuwste. Lukt dat?</summary><p>Bijna zeker. Alles draait online, dus een laptop van de laatste vijf jaar is meer dan genoeg. Twijfel je? Stuur me je model, dan kijk ik het na. Een tablet of Chromebook werkt wel niet.</p></details>
-      <details><summary>Wat is het verschil met de Claude Challenge?</summary><p>De challenge doe je thuis, op je eigen tempo, en daar leer je de basis. De bouwdag is één dag diep, met mij naast je, en je gaat naar huis met een app die online staat.</p></details>
+      <details><summary>Wat is het verschil met de Claude Challenge?</summary><p>De challenge doe je thuis, op je eigen tempo, en daar leer je de basis. De bouwdag is één dag diep, met ons naast je, en je gaat naar huis met een app die online staat.</p></details>
     </div>
     <div style="display:flex; flex-direction:column; gap:12px;">
       <details><summary>Waar is het precies?</summary><p>In de living van MOAI, Golflaan 51, 9830 Sint-Martens-Latem. Een lichtrijk huis in het groen, tien minuten van Gent, met gratis parking voor de deur. Zet Sint-Martens-Latem in je gps, niet Gent.</p></details>
-      <details><summary>Hoe laat begint en eindigt het?</summary><p>We starten om 9u stipt. Kom gerust vanaf 8u45 binnen voor een koffie en om je laptop al open te klappen. We stoppen om <em class="invullen">[einduur]</em>.</p></details>
+      <details><summary>Hoe laat begint en eindigt het?</summary><p>We starten om 9u stipt. Kom gerust vanaf 8u45 binnen voor een koffie en om je laptop al open te klappen. We stoppen om 16u.</p></details>
+      <details><summary>Met hoeveel zijn we, en wie helpt?</summary><p>Maximum 15 deelnemers. Ik geef de dag samen met een collega, dus jullie hebben twee begeleiders in de zaal. Zo zit niemand lang vast terwijl de rest verder bouwt.</p></details>
       <details><summary>Is er eten?</summary><p>Zeker, en genoeg. De hele dag koffie, thee en water. 's Middags een lunchbuffet met broodjes, soep, pasta, geroosterde groentjes, salades en charcuterie. Vegetarisch of een allergie? Laat het weten na je inschrijving.</p></details>
       <details><summary>Ik deed de Claude Challenge of zit in Voorsprong. Krijg ik korting?</summary><p>Ja. Jij betaalt €297, minder dan de early bird. Je krijgt een code die je invult bij het afrekenen. Die geldt tot <em class="invullen">[einddatum ledencode]</em>, dus wacht niet te lang.</p></details>
       <details><summary>Hoe lang loopt de early bird?</summary><p>Vier dagen, tot <span data-eb-datum class="invullen">[einddatum early bird]</span>. Tot dan betaal je €347 excl. btw. Daarna is het €397 excl. btw.</p></details>
