@@ -201,7 +201,7 @@
   /* lien */
   .rd-lien{display:grid; grid-template-columns:.8fr 1.2fr; gap:56px; align-items:center;}
   .rd-foto{position:relative;}
-  .rd-foto img{display:block; width:100%; height:auto; border-radius:24px; transform:rotate(-2deg); box-shadow:0 30px 60px -30px rgba(28,26,31,.5);}
+  .rd-foto video{display:block; width:100%; height:auto; max-height:620px; object-fit:cover; background:#1c1a1f; border-radius:24px; transform:rotate(-2deg); box-shadow:0 30px 60px -30px rgba(28,26,31,.5);}
   .rd-foto:after{content:'Hoi, ik ben Lien 👋'; position:absolute; bottom:24px; right:-18px; background:#ff4d24; color:#fff; font-family:'Archivo'; font-weight:800; font-size:16px; padding:10px 16px; border-radius:12px; transform:rotate(3deg);}
   .rd-stats{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin-top:28px;}
   .rd-stats div{background:#fff; border-radius:16px; padding:18px 14px; text-align:center; font-size:13px; line-height:1.35; color:#57534a;}
@@ -517,7 +517,7 @@
 <!-- WIE IS LIEN -->
 <section style="background:#efe7d8; padding:100px 0;">
   <div class="rd-wrap rd-lien">
-    <div data-reveal class="rd-foto"><img src="/media/foto/over-lien.jpg" width="900" height="1064" loading="lazy" alt="Lien Pletinckx met haar hond"></div>
+    <div data-reveal class="rd-foto"><video autoplay muted loop playsinline preload="metadata" poster="/media/foto/lien-spreekt.jpg" width="1280" height="2276" aria-label="Lien Pletinckx geeft les aan een groep"><source src="/media/foto/hero.mp4" type="video/mp4"></video></div>
     <div data-reveal>
       <div class="rd-kicker">JE BEGELEIDING VOOR DE DAG</div>
       <h2 class="rd-h2">Ik ben Lien<span style="color:#ff4d24;">.</span> Ik bouw dit elke dag.</h2>
@@ -526,7 +526,7 @@
       <div class="rd-stats">
         <div><b>147</b>deelnemers aan mijn Claude-opleiding</div>
         <div><b>400+</b>leden in de Hub</div>
-        <div><b>105</b>betalende klanten in 2026</div>
+        <div><b>100+</b>betalende klanten in 2026</div>
         <div><b>1300+</b>ondernemers op mijn lijst</div>
       </div>
       <div class="rd-reviews">
