@@ -60,7 +60,7 @@ Taal: Nederlands, met een Engelstalige versie voor bedrijven op https://asklien.
 - [Grok Bot uitgelegd: wat het is, wat het kost en wat het risico is](https://asklien.ai/grok-bot-gids/)
 - [Record a skill: laat Claude één keer meekijken, daarna doet hij het zelf](https://asklien.ai/record-a-skill-gids/)
 - [Zo raadt ChatGPT jouw bedrijf aan: 6 dingen om deze week te doen](https://asklien.ai/aanbevolen-door-chatgpt/)
-- [Meta Muse en je Instagram-saves: zo gebruik je het, ook vanuit België](https://asklien.ai/meta-muse-gids/)
+- [Meta Muse en je bewaarde Instagram-posts: zo gebruik je het, ook vanuit België](https://asklien.ai/meta-muse-gids/)
 - [Welk Claude-model wanneer? Fable beslist, Opus voert uit](https://asklien.ai/welk-claude-model-gids/)
 - [Het Gemini-watermerk is weg. Of toch niet?](https://asklien.ai/gemini-watermerk-gids/)
 - [Connectors in Claude, ChatGPT en andere AI-tools, veilig gebruiken](https://asklien.ai/connectors-gids/)
