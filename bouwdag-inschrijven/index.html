@@ -629,7 +629,7 @@
 /* Early bird: tot en met EB_EINDE geldt €347 en de early bird Stripe-link, daarna €397 en de gewone link.
    Zonder JavaScript toont de pagina de early bird. Zet EB_EINDE op de laatste dag van de early bird. */
 (function(){
-  var EB_EINDE = window.BD_EB_EINDE = '2026-12-31T23:59:59+01:00'; // TODO: juiste einddatum invullen
+  var EB_EINDE = window.BD_EB_EINDE = '2026-12-22T23:59:59+01:00'; // early bird: za 19 t/m di 22 december 2026
   var einde = new Date(EB_EINDE), nu = new Date();
   var opts = {weekday:'long', day:'numeric', month:'long'};
   var datumTekst = einde.toLocaleDateString('nl-BE', opts);
