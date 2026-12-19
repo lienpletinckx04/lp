@@ -73,15 +73,17 @@
 .ex-tot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #ece5d6;padding-top:8px}.ex-tot small{font-size:13px;color:#8a8378}.ex-tot b{font-family:'Archivo';font-weight:900;font-size:28px;color:#ff4d24}
 .ex-credit{position:absolute;left:28px;bottom:18px;font-size:12px;letter-spacing:1px;color:rgba(255,255,255,.9);font-weight:600}
 @media (max-width:760px){.ex-hero{grid-template-columns:1fr;padding:20px 16px 48px}.ex-credit{left:16px;right:16px}}
+.stap > div{min-width:0}
+.split > div{min-width:0}
 .mk{margin-top:18px;background:#f6f1e7;border-radius:16px;padding:18px;font-family:'Schibsted Grotesk',sans-serif}
 .mk-cap{display:block;margin-top:10px;font-size:12px;letter-spacing:.8px;color:#8a8378}
 .gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}
-.gal div{background:#2a272e;border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:4px}
+.gal > div{min-width:0;background:#2a272e;border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:4px}
 .gal .gv{height:54px;border-radius:9px;background:#1c1a1f;display:flex;align-items:flex-end;gap:5px;padding:8px;margin-bottom:6px}
 .gal .gv i{flex:1;border-radius:3px;background:#ff7a3d}.gal .gv i:nth-child(1){height:45%}.gal .gv i:nth-child(2){height:90%;background:#ff4d24}.gal .gv i:nth-child(3){height:60%;opacity:.5}
 .gal b{font-family:'Archivo';font-weight:800;font-size:14px;color:#f6f1e7;letter-spacing:-.3px}
 .gal small{font-size:12px;color:#8a8378}
-.gal em{font-style:normal;align-self:flex-start;margin-top:6px;font-size:11px;font-weight:600;background:#ff4d24;color:#fff;border-radius:999px;padding:4px 10px}
+.gal em{white-space:nowrap;font-style:normal;align-self:flex-start;margin-top:6px;font-size:11px;font-weight:600;background:#ff4d24;color:#fff;border-radius:999px;padding:4px 10px}
 .split{display:grid;grid-template-columns:1fr 1.3fr;gap:12px;margin:6px 0 8px}
 .split .sc{background:#1c1a1f;border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:8px}
 .split .sc span{align-self:flex-end;background:#ff4d24;color:#fff;border-radius:12px 12px 3px 12px;padding:8px 11px;font-size:13px;line-height:1.35}
@@ -100,12 +102,12 @@
 .dash .chart i{flex:1;background:#ffd9cd;border-radius:4px 4px 0 0}.dash .chart i.n{background:#ff4d24}
 .tchk{background:#fff;border-radius:10px;padding:6px 12px}
 .tchk div{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid #ece5d6;font-size:14px}.tchk div:last-child{border:0}
-.tchk span{flex:1}.tchk b{font-size:11px;font-weight:700;border-radius:999px;padding:3px 9px}
+.tchk span{flex:1;min-width:0}.tchk b{flex:none}.tchk b{font-size:11px;font-weight:700;border-radius:999px;padding:3px 9px}
 .tchk .s-ok{background:#e3f1e7;color:#2f8a4f}.tchk .s-no{background:#ffe4da;color:#c43c1b}.tchk .s-na{background:#ece5d6;color:#8a8378}
 .al{background:#fff;border-radius:10px;padding:10px 12px}
 .al .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}.al .chips span{font-size:12px;font-weight:600;border-radius:999px;padding:4px 10px;background:#f6f1e7;color:#57534a}.al .chips span.on{background:#1c1a1f;color:#fff}
 .al .row{display:flex;justify-content:space-between;padding:7px 0;border-top:1px solid #ece5d6;font-size:14px}.al .row em{font-style:normal;font-size:12px;font-weight:700}.al .y{color:#2f8a4f}.al .n{color:#c43c1b}
-@media (max-width:760px){.gal{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}.kb{grid-template-columns:1fr 1fr}.dash .kpi b{font-size:18px}}
+@media (max-width:760px){.mk{padding:12px}.stap .mk{margin-left:-66px}.dash .kpi b{white-space:nowrap}.dash .kpi em{display:block;margin:0}.tchk span{font-size:13px}.tchk div{gap:6px}.tchk b{font-size:10px;padding:3px 7px}.gal b{font-size:13px}.gal{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}.kb{grid-template-columns:1fr 1fr}.dash .kpi b{font-size:16px}}
 .muse-cmp{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .mc{border-radius:16px;padding:22px 22px 18px}
 .mc b{display:block;font-family:'Archivo';font-weight:900;font-size:20px;letter-spacing:-.5px}
@@ -242,7 +244,7 @@
   <div data-reveal style="background:#fff; border-radius:20px; padding:36px 40px;">
     <div class="stap"><div class="nr">01</div><div><h3>Open een nieuw gesprek in Claude</h3><p>Op claude.ai of in de desktop-app. Kies de prompt hieronder die het dichtst bij jouw werk ligt en plak hem erin.</p></div></div>
     <div class="stap"><div class="nr">02</div><div><h3>Vul de haakjes in</h3><p>Wat tussen [haakjes] staat, vervang je door je eigen situatie. Hoe concreter, hoe beter de eerste versie.</p></div></div>
-    <div class="stap"><div class="nr">03</div><div><h3>Bekijk de tool naast je gesprek</h3><p>Claude bouwt hem en toont hem meteen. Klik erin, probeer hem uit, en zeg in gewone taal wat er anders moet: "maak de knoppen groter", "voeg een kolom toe voor de datum".</p><div class="mk" aria-hidden="true"><div class="split"><div class="sc"><span>Maak een checklist voor nieuwe klantdossiers.</span><span class="ai">Klaar. Je ziet hem rechts. Wil je de stukken aanpassen?</span><span>Voeg "rijksregisternummer" toe.</span></div><div class="st"><div class="bar"><i></i><i></i><i></i></div><div class="tchk"><div><span>Identiteitskaart</span><b class="s-ok">Ontvangen</b></div><div><span>Loonfiches</span><b class="s-no">Ontbreekt</b></div><div><span>Rijksregisternummer</span><b class="s-no">Ontbreekt</b></div></div></div></div><span class="mk-cap">Links je gesprek, rechts de tool. Je past hem aan door gewoon te typen.</span></div></div></div>
+    <div class="stap"><div class="nr">03</div><div><h3>Bekijk de tool naast je gesprek</h3><p>Claude bouwt hem en toont hem meteen. Klik erin, probeer hem uit, en zeg in gewone taal wat er anders moet: "maak de knoppen groter", "voeg een kolom toe voor de datum".</p><div class="mk" aria-hidden="true"><div class="split"><div class="sc"><span>Maak een checklist voor nieuwe klantdossiers.</span><span class="ai">Klaar. Je ziet hem rechts. Wil je de stukken aanpassen?</span><span>Voeg "rijksregisternummer" toe.</span></div><div class="st"><div class="bar"><i></i><i></i><i></i></div><div class="tchk"><div><span>Identiteitskaart</span><b class="s-ok">Ontvangen</b></div><div><span>Loonfiches</span><b class="s-no">Ontbreekt</b></div><div><span>Rijksregisternr.</span><b class="s-no">Ontbreekt</b></div></div></div></div><span class="mk-cap">Links je gesprek, rechts de tool. Je past hem aan door gewoon te typen.</span></div></div></div>
     <div class="stap"><div class="nr">04</div><div><h3>Begin met voorbeeldgegevens</h3><p>Pas als de tool doet wat hij moet doen, zet je je echte prijzen of regels erin. Klantgegevens hoeven er meestal helemaal niet in.</p></div></div>
     <div class="stap"><div class="nr">05</div><div><h3>Deel hem als je wil</h3><p>Via de deelknop kan je de tool publiceren en een link doorsturen. Vraag Claude ook of wat je invult bewaard blijft. Zo niet, laat dan een knop toevoegen om alles te downloaden.</p></div></div>
   </div>
