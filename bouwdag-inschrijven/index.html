@@ -556,7 +556,7 @@
       </div>
     </div>
     <div style="text-align:center; display:flex; flex-direction:column; gap:14px; min-width:290px; background:#2e2a33; border-radius:22px; padding:30px 26px;" class="rd-koop">
-      <div data-eb-label class="bd-teller" style="justify-content:center; color:#ff4d24;">EARLY BIRD · NOG <span data-eb-dagen>4</span> DAGEN</div>
+      <div data-eb-label class="bd-teller" style="justify-content:center; color:#ff4d24;">EARLY BIRD · NOG <span data-eb-dagen>5</span> DAGEN</div>
       <div><span data-eb-oud class="bd-oud">€397</span></div>
       <div data-prijs style="font-family:'Archivo'; font-weight:900; font-size:84px; letter-spacing:-4px; line-height:1;">€347</div>
       <div data-prijs-btw style="font-size:13px; line-height:1.5; color:#8a8378;">per persoon, excl. btw<br>€419,87 incl. btw voor particulieren</div>
@@ -565,7 +565,7 @@
     </div>
   </div>
   <div data-reveal class="rd-ladder">
-    <div class="rd-trede" data-trede="eb"><small>EARLY BIRD · 4 DAGEN</small><b>€347</b><span>Tot <span data-eb-datum>dinsdag 22 december</span>. Voor wie snel beslist.</span></div>
+    <div class="rd-trede" data-trede="eb"><small>EARLY BIRD · 5 DAGEN</small><b>€347</b><span>Tot <span data-eb-datum>woensdag 23 december</span>. Voor wie snel beslist.</span></div>
     <div class="rd-trede" data-trede="normaal"><small>GEWONE PRIJS</small><b>€397</b><span>Daarna, zolang er plaats is. Maximum 15 mensen.</span></div>
     
   </div>
@@ -593,7 +593,7 @@
       <details><summary>Met hoeveel zijn we, en wie helpt?</summary><p>Maximum 15 deelnemers. Ik geef de dag samen met een collega, dus jullie hebben twee begeleiders in de zaal. Zo zit niemand lang vast terwijl de rest verder bouwt.</p></details>
       <details><summary>Is er eten?</summary><p>Zeker, en genoeg. De hele dag koffie, thee en water. 's Middags een lunchbuffet met broodjes, soep, pasta, geroosterde groentjes, salades en charcuterie. Vegetarisch of een allergie? Laat het weten na je inschrijving.</p></details>
       
-      <details><summary>Hoe lang loopt de early bird?</summary><p>Vier dagen, tot <span data-eb-datum>dinsdag 22 december</span>. Tot dan betaal je €347 excl. btw. Daarna is het €397 excl. btw.</p></details>
+      <details><summary>Hoe lang loopt de early bird?</summary><p>Vijf dagen, tot <span data-eb-datum>woensdag 23 december</span>. Tot dan betaal je €347 excl. btw. Daarna is het €397 excl. btw.</p></details>
       <details><summary>Krijg ik een factuur met btw?</summary><p>Ja. Na je betaling krijg je automatisch een factuur per mail. Koop je als bedrijf, dan vul je je btw-nummer in bij het afrekenen.</p></details>
       <details><summary>Kan ik met collega's komen?</summary><p>Zeker. Wil je liever een bouwdag enkel voor jouw team? <a href="/contact/" style="color:#ff4d24; text-decoration:underline;">Stuur me een bericht</a>, dan bekijken we een datum.</p></details>
       
@@ -630,7 +630,7 @@
 /* Early bird: tot en met EB_EINDE geldt €347 en de early bird Stripe-link, daarna €397 en de gewone link.
    Zonder JavaScript toont de pagina de early bird. Zet EB_EINDE op de laatste dag van de early bird. */
 (function(){
-  var EB_EINDE = window.BD_EB_EINDE = '2026-12-22T23:59:59+01:00'; // early bird: za 19 t/m di 22 december 2026
+  var EB_EINDE = window.BD_EB_EINDE = '2026-12-23T23:59:59+01:00'; // early bird: za 19 t/m wo 23 december 2026
   var einde = new Date(EB_EINDE), nu = new Date();
   var opts = {weekday:'long', day:'numeric', month:'long'};
   var datumTekst = einde.toLocaleDateString('nl-BE', opts);
