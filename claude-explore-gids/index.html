@@ -73,6 +73,39 @@
 .ex-tot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #ece5d6;padding-top:8px}.ex-tot small{font-size:13px;color:#8a8378}.ex-tot b{font-family:'Archivo';font-weight:900;font-size:28px;color:#ff4d24}
 .ex-credit{position:absolute;left:28px;bottom:18px;font-size:12px;letter-spacing:1px;color:rgba(255,255,255,.9);font-weight:600}
 @media (max-width:760px){.ex-hero{grid-template-columns:1fr;padding:20px 16px 48px}.ex-credit{left:16px;right:16px}}
+.mk{margin-top:18px;background:#f6f1e7;border-radius:16px;padding:18px;font-family:'Schibsted Grotesk',sans-serif}
+.mk-cap{display:block;margin-top:10px;font-size:12px;letter-spacing:.8px;color:#8a8378}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}
+.gal div{background:#2a272e;border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:4px}
+.gal .gv{height:54px;border-radius:9px;background:#1c1a1f;display:flex;align-items:flex-end;gap:5px;padding:8px;margin-bottom:6px}
+.gal .gv i{flex:1;border-radius:3px;background:#ff7a3d}.gal .gv i:nth-child(1){height:45%}.gal .gv i:nth-child(2){height:90%;background:#ff4d24}.gal .gv i:nth-child(3){height:60%;opacity:.5}
+.gal b{font-family:'Archivo';font-weight:800;font-size:14px;color:#f6f1e7;letter-spacing:-.3px}
+.gal small{font-size:12px;color:#8a8378}
+.gal em{font-style:normal;align-self:flex-start;margin-top:6px;font-size:11px;font-weight:600;background:#ff4d24;color:#fff;border-radius:999px;padding:4px 10px}
+.split{display:grid;grid-template-columns:1fr 1.3fr;gap:12px;margin:6px 0 8px}
+.split .sc{background:#1c1a1f;border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:8px}
+.split .sc span{align-self:flex-end;background:#ff4d24;color:#fff;border-radius:12px 12px 3px 12px;padding:8px 11px;font-size:13px;line-height:1.35}
+.split .sc span.ai{align-self:flex-start;background:#2a272e;color:#e8e2d4;border-radius:12px 12px 12px 3px}
+.split .st{background:#fff;border:1px solid #e6ddcb;border-radius:14px;padding:12px 14px}
+.split .st .bar{display:flex;gap:5px;margin-bottom:10px}.split .st .bar i{width:9px;height:9px;border-radius:50%;background:#e6ddcb}
+.kb{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.kb .col{background:#fff;border-radius:10px;padding:8px;display:flex;flex-direction:column;gap:6px;min-height:120px}
+.kb h5{margin:0 0 2px;font-family:'Archivo';font-weight:800;font-size:10.5px;letter-spacing:1px;text-transform:uppercase;color:#8a8378}
+.kb .c{background:#f6f1e7;border-radius:7px;padding:6px 7px;font-size:12px;line-height:1.3;color:#1c1a1f}
+.kb .c small{display:block;color:#8a8378;font-size:10.5px}
+.kb .c.hot{border-left:3px solid #ff4d24}
+.dash{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.dash .kpi{background:#fff;border-radius:10px;padding:10px}.dash .kpi small{display:block;font-size:11px;color:#8a8378}.dash .kpi b{font-family:'Archivo';font-weight:900;font-size:22px;letter-spacing:-.5px}.dash .kpi em{font-style:normal;margin-left:6px;font-size:11px;color:#2f8a4f;font-weight:600}
+.dash .chart{grid-column:1/-1;background:#fff;border-radius:10px;padding:10px 12px;display:flex;align-items:flex-end;gap:8px;height:110px}
+.dash .chart i{flex:1;background:#ffd9cd;border-radius:4px 4px 0 0}.dash .chart i.n{background:#ff4d24}
+.tchk{background:#fff;border-radius:10px;padding:6px 12px}
+.tchk div{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid #ece5d6;font-size:14px}.tchk div:last-child{border:0}
+.tchk span{flex:1}.tchk b{font-size:11px;font-weight:700;border-radius:999px;padding:3px 9px}
+.tchk .s-ok{background:#e3f1e7;color:#2f8a4f}.tchk .s-no{background:#ffe4da;color:#c43c1b}.tchk .s-na{background:#ece5d6;color:#8a8378}
+.al{background:#fff;border-radius:10px;padding:10px 12px}
+.al .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}.al .chips span{font-size:12px;font-weight:600;border-radius:999px;padding:4px 10px;background:#f6f1e7;color:#57534a}.al .chips span.on{background:#1c1a1f;color:#fff}
+.al .row{display:flex;justify-content:space-between;padding:7px 0;border-top:1px solid #ece5d6;font-size:14px}.al .row em{font-style:normal;font-size:12px;font-weight:700}.al .y{color:#2f8a4f}.al .n{color:#c43c1b}
+@media (max-width:760px){.gal{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}.kb{grid-template-columns:1fr 1fr}.dash .kpi b{font-size:18px}}
 .muse-cmp{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .mc{border-radius:16px;padding:22px 22px 18px}
 .mc b{display:block;font-family:'Archivo';font-weight:900;font-size:20px;letter-spacing:-.5px}
@@ -186,6 +219,8 @@
     <h2 style="margin:0 0 16px; font-family:'Archivo'; font-weight:900; font-size:28px; letter-spacing:-1.5px; line-height:1.15; color:#f6f1e7;">Een galerij met tools die je kan kopiëren.</h2>
     <p style="margin:0 0 14px; font-size:16px; line-height:1.75; color:#b3ab9e;">Wat Claude voor je bouwt in een gesprek, een rekentool, een dashboard of een checklist, heet een <strong style="color:#f6f1e7;">artifact</strong>. Explore verzamelt zulke artifacts. Je opent er een, klikt op <strong style="color:#f6f1e7;">Make your own</strong> en vertelt Claude wat er anders moet. Je krijgt dan je eigen kopie. Geen code nodig, wel een Claude-account.</p>
     <p style="margin:0; font-size:16px; line-height:1.75; color:#b3ab9e;">Er zijn twee soorten pagina’s: een openbare pagina die Anthropic zelf samenstelt, en voor Team- en Enterprise-abonnementen een eigen bedrijfspagina met wat collega’s deelden. Explore zit in beta, op het web en in de desktop-app. Niet in de gsm-app.</p>
+    <div class="gal" aria-hidden="true"><div><div class="gv"><i></i><i></i><i></i></div><b>Offertetool</b><small>Kies, tik, prijs</small><em>Make your own</em></div><div><div class="gv"><i></i><i></i><i></i></div><b>Klantentracker</b><small>Van vraag tot klant</small><em>Make your own</em></div><div><div class="gv"><i></i><i></i><i></i></div><b>Weekdashboard</b><small>Cijfers in één blik</small><em>Make your own</em></div><div><div class="gv"><i></i><i></i><i></i></div><b>Voorraadlijst</b><small>Wat moet bij?</small><em>Make your own</em></div></div>
+    <span class="mk-cap" style="color:#8a8378;">Zo ziet zo’n galerij eruit (nagemaakt voorbeeld)</span>
   </div>
 </section>
 
@@ -196,9 +231,9 @@
     <p style="margin:0 0 20px; font-size:15px; line-height:1.7; color:#57534a;">Zie je Explore niet als je naar claude.ai/explore gaat? Dan ligt dat niet aan jou.</p>
     <div class="muse-cmp">
       <div class="mc us"><b>Buiten de EU</b><small>sinds 9 december 2026</small><ul><li>De openbare Explore-pagina, ook zonder account te bekijken</li><li>Make your own op elke tool</li><li>Een publiek profiel met je eigen tools (enkel op Ultra)</li></ul></div>
-      <div class="mc be"><b>In België</b><small>vandaag</small><ul><li class="x">De openbare pagina is niet beschikbaar in de EU en het VK</li><li class="x">Publieke profielen ook niet</li><li class="q">Team-abonnement: de bronnen spreken elkaar tegen of de bedrijfspagina hier werkt</li><li>Zelf een tool laten bouwen in een gesprek met Claude: dat werkt gewoon</li></ul></div>
+      <div class="mc be"><b>In België</b><small>vandaag</small><ul><li class="x">De openbare pagina is niet beschikbaar in de EU en het VK</li><li class="x">Publieke profielen ook niet</li><li class="q">Team- of Enterprise-abonnement: Anthropic sluit enkel de openbare pagina uit, maar sommige nieuwssites melden Explore helemaal niet in de EU. Kijk zelf in je zijbalk.</li><li>Zelf een tool laten bouwen in een gesprek met Claude: dat werkt gewoon</li></ul></div>
     </div>
-    <p style="margin:18px 0 0; font-size:14px; line-height:1.7; color:#8a8378;">Anthropic zei nog niet wanneer de openbare pagina naar de EU komt. Bronnen: <a href="https://www.testingcatalog.com/claude-launches-explore-for-sharing-and-remixing-artifacts/" style="color:#ff4d24;">TestingCatalog</a>, <a href="https://computingforgeeks.com/claude-explore-artifacts/" style="color:#ff4d24;">ComputingForGeeks</a>.</p>
+    <p style="margin:18px 0 0; font-size:14px; line-height:1.7; color:#8a8378;">Anthropic schrijft zelf: "the public page isn’t available in the EU or UK". Wanneer dat verandert, zeggen ze niet. Bronnen: <a href="https://claude.com/resources/articles/explore-artifacts" style="color:#ff4d24;">Anthropic</a>, <a href="https://claude.com/changelog/explore-is-now-in-beta" style="color:#ff4d24;">changelog</a>.</p>
   </div>
 </section>
 
@@ -207,7 +242,7 @@
   <div data-reveal style="background:#fff; border-radius:20px; padding:36px 40px;">
     <div class="stap"><div class="nr">01</div><div><h3>Open een nieuw gesprek in Claude</h3><p>Op claude.ai of in de desktop-app. Kies de prompt hieronder die het dichtst bij jouw werk ligt en plak hem erin.</p></div></div>
     <div class="stap"><div class="nr">02</div><div><h3>Vul de haakjes in</h3><p>Wat tussen [haakjes] staat, vervang je door je eigen situatie. Hoe concreter, hoe beter de eerste versie.</p></div></div>
-    <div class="stap"><div class="nr">03</div><div><h3>Bekijk de tool naast je gesprek</h3><p>Claude bouwt hem en toont hem meteen. Klik erin, probeer hem uit, en zeg in gewone taal wat er anders moet: "maak de knoppen groter", "voeg een kolom toe voor de datum".</p></div></div>
+    <div class="stap"><div class="nr">03</div><div><h3>Bekijk de tool naast je gesprek</h3><p>Claude bouwt hem en toont hem meteen. Klik erin, probeer hem uit, en zeg in gewone taal wat er anders moet: "maak de knoppen groter", "voeg een kolom toe voor de datum".</p><div class="mk" aria-hidden="true"><div class="split"><div class="sc"><span>Maak een checklist voor nieuwe klantdossiers.</span><span class="ai">Klaar. Je ziet hem rechts. Wil je de stukken aanpassen?</span><span>Voeg "rijksregisternummer" toe.</span></div><div class="st"><div class="bar"><i></i><i></i><i></i></div><div class="tchk"><div><span>Identiteitskaart</span><b class="s-ok">Ontvangen</b></div><div><span>Loonfiches</span><b class="s-no">Ontbreekt</b></div><div><span>Rijksregisternummer</span><b class="s-no">Ontbreekt</b></div></div></div></div><span class="mk-cap">Links je gesprek, rechts de tool. Je past hem aan door gewoon te typen.</span></div></div></div>
     <div class="stap"><div class="nr">04</div><div><h3>Begin met voorbeeldgegevens</h3><p>Pas als de tool doet wat hij moet doen, zet je je echte prijzen of regels erin. Klantgegevens hoeven er meestal helemaal niet in.</p></div></div>
     <div class="stap"><div class="nr">05</div><div><h3>Deel hem als je wil</h3><p>Via de deelknop kan je de tool publiceren en een link doorsturen. Vraag Claude ook of wat je invult bewaard blijft. Zo niet, laat dan een knop toevoegen om alles te downloaden.</p></div></div>
   </div>
@@ -226,6 +261,7 @@
     <p class="waarom" style="margin-top:0;"><strong>Voor:</strong> Coaches, bureaus, consultants, freelancers.</p>
     <div class="vak goed" style="margin-top:16px;"><button class="copy-btn" onclick="copyVak(this)">Kopieer</button><span class="vak-label">Prompt</span>Bouw een klantentracker voor mijn [soort zaak]. Gebruik deze fases: aanvraag, voorstel verstuurd, getekend, onboarding, actief. Per klant wil ik een naam, een verantwoordelijke, een volgende stap en een deadline zien. Een klant mag pas naar actief als iemand de onboarding heeft afgevinkt. Gebruik vijf verzonnen klanten als voorbeeld.</div>
     <p class="waarom">Dit is precies het voorbeeld dat Anthropic zelf gebruikt voor Make your own.</p>
+    <div class="mk" aria-hidden="true"><div class="kb"><div class="col"><h5>Aanvraag</h5><div class="c hot">Studio Noor<small>Bellen vr</small></div><div class="c">Bakkerij Lux<small>Mail sturen</small></div></div><div class="col"><h5>Voorstel</h5><div class="c hot">Atelier Wit<small>Deadline 23/12</small></div></div><div class="col"><h5>Getekend</h5><div class="c">Kine Gent<small>Onboarding plannen</small></div></div><div class="col"><h5>Actief</h5><div class="c">Garage Dirk<small>Sinds nov</small></div><div class="c">Café Sol<small>Sinds okt</small></div></div></div><span class="mk-cap">Voorbeeld met verzonnen klanten</span></div>
   </div>
   <div data-reveal class="regel">
     <div class="regel-kop"><span class="regel-nr">03</span><h2>Een trajectvolger.</h2></div>
@@ -234,22 +270,25 @@
     <p class="waarom">Echte namen van deelnemers zet je er pas in als je weet waar de gegevens bewaard worden.</p>
   </div>
   <div data-reveal class="regel">
-    <div class="regel-kop"><span class="regel-nr">04</span><h2>Een weekdashboard.</h2></div>
+    <div class="regel-kop"><span class="regel-nr">04</span><h2>Een week&shy;dashboard.</h2></div>
     <p class="waarom" style="margin-top:0;"><strong>Voor:</strong> Webshops, winkels, horeca.</p>
     <div class="vak goed" style="margin-top:16px;"><button class="copy-btn" onclick="copyVak(this)">Kopieer</button><span class="vak-label">Prompt</span>Ik upload een export van mijn verkopen als CSV. Bouw er een dashboard van met: omzet per week, de tien best verkopende producten, en welke producten de laatste [aantal] weken niet meer verkochten. Zet bovenaan drie cijfers die ik in één oogopslag moet zien. Leg in één zin uit wat elke grafiek toont.</div>
     <p class="waarom">Haal klantnamen en mailadressen uit de export voor je hem uploadt. Je hebt ze niet nodig.</p>
+    <div class="mk" aria-hidden="true"><div class="dash"><div class="kpi"><small>Omzet deze week</small><b>€ 4.310</b><em>+12%</em></div><div class="kpi"><small>Bestellingen</small><b>87</b><em>+5</em></div><div class="kpi"><small>Niet meer verkocht</small><b>6</b></div><div class="chart"><i style="height:40%"></i><i style="height:55%"></i><i style="height:48%"></i><i style="height:62%"></i><i style="height:58%"></i><i style="height:70%"></i><i style="height:66%"></i><i style="height:82%" class=n></i></div></div><span class="mk-cap">Voorbeeld: omzet per week, de laatste week in oranje</span></div>
   </div>
   <div data-reveal class="regel">
     <div class="regel-kop"><span class="regel-nr">05</span><h2>Wat ontbreekt er nog?</h2></div>
     <p class="waarom" style="margin-top:0;"><strong>Voor:</strong> Boekhouders, makelaars, verzekeraars, syndici.</p>
     <div class="vak goed" style="margin-top:16px;"><button class="copy-btn" onclick="copyVak(this)">Kopieer</button><span class="vak-label">Prompt</span>Bouw een checklist voor een [soort dossier]. Dit zijn de stukken die ik altijd nodig heb: [lijst]. Per stuk kan ik aanvinken: ontvangen, ontbreekt, niet van toepassing. Onderaan maakt de tool automatisch een korte, vriendelijke mail met wat er nog ontbreekt, die ik zelf kan kopiëren.</div>
     <p class="waarom">De tool maakt de mail, jij verstuurt hem. Zo houd je zelf de controle.</p>
+    <div class="mk" aria-hidden="true"><div class="tchk"><div><span>Aanslagbiljet vorig jaar</span><b class="s-ok">Ontvangen</b></div><div><span>Fiscale attesten</span><b class="s-no">Ontbreekt</b></div><div><span>Kinderopvang</span><b class="s-na">N.v.t.</b></div><div><span>Giften</span><b class="s-no">Ontbreekt</b></div></div><span class="mk-cap">Onderaan maakt de tool de mail met wat nog ontbreekt</span></div>
   </div>
   <div data-reveal class="regel">
     <div class="regel-kop"><span class="regel-nr">06</span><h2>Een allergenenlijst.</h2></div>
     <p class="waarom" style="margin-top:0;"><strong>Voor:</strong> Restaurants, traiteurs, bakkers.</p>
     <div class="vak goed" style="margin-top:16px;"><button class="copy-btn" onclick="copyVak(this)">Kopieer</button><span class="vak-label">Prompt</span>Bouw een allergenenoverzicht voor mijn kaart. Dit zijn mijn gerechten met ingrediënten: [lijst]. Duid per gerecht de 14 wettelijke allergenen aan. Een klant of medewerker kan een allergeen aanklikken en ziet dan meteen welke gerechten veilig zijn. Duidelijk, groot en printbaar.</div>
     <p class="waarom">Laat dit altijd nalezen door iemand die de recepten kent. Een fout hier is geen typfout.</p>
+    <div class="mk" aria-hidden="true"><div class="al"><div class="chips"><span>Gluten</span><span class="on">Noten</span><span>Lactose</span><span>Ei</span><span>Selder</span></div><div class="row"><span>Vol-au-vent</span><em class="y">Zonder noten</em></div><div class="row"><span>Pesto-pasta</span><em class="n">Bevat noten</em></div><div class="row"><span>Stoofvlees</span><em class="y">Zonder noten</em></div></div><span class="mk-cap">Klik een allergeen aan en je ziet meteen wat veilig is</span></div>
   </div>
   <div data-reveal class="regel">
     <div class="regel-kop"><span class="regel-nr">07</span><h2>Je uurtarief berekenen.</h2></div>
@@ -270,7 +309,7 @@
     <p class="waarom">Vraag daarna in hetzelfde gesprek om ideeën voor de lege dagen.</p>
   </div>
   <div data-reveal class="regel">
-    <div class="regel-kop"><span class="regel-nr">10</span><h2>Een onthaalchecklist.</h2></div>
+    <div class="regel-kop"><span class="regel-nr">10</span><h2>Een onthaal&shy;checklist.</h2></div>
     <p class="waarom" style="margin-top:0;"><strong>Voor:</strong> Kmo’s, winkels, praktijken.</p>
     <div class="vak goed" style="margin-top:16px;"><button class="copy-btn" onclick="copyVak(this)">Kopieer</button><span class="vak-label">Prompt</span>Bouw een onthaalchecklist voor een nieuwe medewerker bij [soort zaak]. Verdeel de taken over dag 1, week 1 en maand 1. Per taak: wie het doet en of het af is. Toon bovenaan een voortgangsbalk. Voeg een vak toe voor vragen die de nieuwe collega nog heeft.</div>
     <p class="waarom">Maak er één per functie, dan heb je ze klaar voor de volgende aanwerving.</p>
