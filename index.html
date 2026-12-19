@@ -122,7 +122,7 @@
 <!-- LIVE-STROOK: challenge + bouwdag (nieuwe editie? pas enkel de tekst aan) -->
 <div class="live-strook">
   <a href="/challenge/"><span class="stip"></span>Claude in 10 dagen: start dinsdag 12 januari&nbsp;<span class="pijl">→</span></a>
-  <a href="/bouwdag-inschrijven/" data-bouwdag><span class="stip"></span>Live bouwdag 22 januari: <span data-eb-tekst>early bird tot dinsdag 22 december</span>&nbsp;<span class="pijl">→</span></a>
+  <a href="/bouwdag-inschrijven/" data-bouwdag><span class="stip"></span>Live bouwdag 22 januari: <span data-eb-tekst>early bird tot woensdag 23 december</span>&nbsp;<span class="pijl">→</span></a>
 </div>
 
 <!-- NAV -->
@@ -252,7 +252,7 @@
       <h3>Bouwdag: je komt binnen met een idee, je gaat buiten met een app.</h3>
       <p>Eén dag in Sint-Martens-Latem. Je bouwt met Claude Code of Codex, en 's avonds staat je app echt online. Geen technische kennis nodig.</p>
       <ul><li>Max 15 mensen</li><li>2 begeleiders</li><li>Lunch inbegrepen</li></ul>
-      <div class="eb" data-eb-blok>Early bird tot dinsdag 22 december</div>
+      <div class="eb" data-eb-blok>Early bird tot woensdag 23 december</div>
       <div class="prijs"><span data-eb-blok><s>€397</s> €347</span><span data-na-eb hidden>€397</span> <small>excl. btw</small></div>
       <span class="knop">Ik kom bouwen →</span>
     </a>
@@ -261,7 +261,7 @@
 <script>
 (function(){
   var nu = new Date();
-  var ebEinde = new Date('2026-12-22T23:59:59+01:00');
+  var ebEinde = new Date('2026-12-23T23:59:59+01:00');
   var dagEinde = new Date('2027-01-22T18:00:00+01:00');
   if (nu > dagEinde) {
     document.querySelectorAll('[data-bouwdag]').forEach(function(el){ el.remove(); });
