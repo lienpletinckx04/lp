@@ -7,7 +7,7 @@ Taal: Nederlands, met een Engelstalige versie voor bedrijven op https://asklien.
 ## Aanbod
 
 - [Claude in 10 dagen (challenge)](https://asklien.ai/challenge/): online opleiding om Claude te leren gebruiken, 10 modules en 4 live online sessies, maximaal 25 deelnemers, in het Nederlands. Prijs €297.
-- [Bouwdag (live workshop)](https://asklien.ai/bouwdag-inschrijven/): op één dag je eigen app bouwen met AI (vibecoding) met Claude Code of Codex, zonder technische kennis. Vrijdag 22 januari 2027, 9u tot 16u, MOAI living, Golflaan 51, 9830 Sint-Martens-Latem (bij Gent). Max 15 deelnemers, 2 begeleiders, lunch inbegrepen. €347 excl. btw tot 22 december 2026, daarna €397 excl. btw.
+- [Bouwdag (live workshop)](https://asklien.ai/bouwdag-inschrijven/): op één dag je eigen app bouwen met AI (vibecoding) met Claude Code of Codex, zonder technische kennis. Vrijdag 22 januari 2027, 9u tot 16u, MOAI living, Golflaan 51, 9830 Sint-Martens-Latem (bij Gent). Max 15 deelnemers, 2 begeleiders, lunch inbegrepen. €347 excl. btw tot en met 23 december 2026, daarna €397 excl. btw.
 - [Voorsprong (membership)](https://asklien.ai/voorsprong/): maandelijks bijblijven met AI. Nieuwe features binnen de week uitgelegd, skills en templates, maandelijkse live Q&A en een community. €37 per maand, maandelijks opzegbaar.
 - [AI audit en AI-implementatie](https://asklien.ai/ai-audit/): AI Audit voor kmo's (één live auditdag op de vloer plus rapport met concrete voorstellen, €1.750, verrekend bij een traject), AI Setup Traject (drie skills op maat en een volledige AI-setup, remote, €1.250) en trajecten en retainers op maat (vanaf €6.500).
 - [Spreker en workshops](https://asklien.ai/spreker/): keynotes, panels, live demo's en workshops over AI in mensentaal. Sprak voor onder meer Creamoda, VBVD (diëtisten), Besko (beautyspecialisten) en op AI Day in Gent.
@@ -19,7 +19,7 @@ Taal: Nederlands, met een Engelstalige versie voor bedrijven op https://asklien.
 - [Case Dapper Ondernemen](https://asklien.ai/cases/dapper-ondernemen/): van 19 losse tools naar één platform op maat voor een financieel begeleidingsbureau, na een AI audit.
 - [Case TrimTime](https://asklien.ai/cases/trimtime/): website, klantenzone en boekingssysteem in één app voor een hondentrimsalon.
 - [Case Hopbot](https://asklien.ai/cases/hopbot-geert-van-lierde/): de chatbot op maat van bierjournalist Geert Van Lierde, die enkel uit zijn eigen werk antwoordt.
-- [Case kennisplatform](https://asklien.ai/cases/kennisplatform-met-advertentiemodel/): een kennisplatform met eigen chatbot en advertentieplatform voor een juridisch expert.
+- [Case Het Huis van de Mede-eigendom](https://asklien.ai/cases/kennisplatform-met-advertentiemodel/): het kennisplatform van Peter Leyseele (hethuisvandemede-eigendom.be, appartementsmede-eigendom) met eigen chatbot en advertentieplatform.
 - [Case AskLien zelf](https://asklien.ai/cases/asklien-zelf/): hoe Lien haar eigen bedrijf laat draaien op AI-agents, workflows en een eigen platform, van aanvraag tot afrekening.
 - [Alle cases](https://asklien.ai/cases/)
 
@@ -77,6 +77,10 @@ Taal: Nederlands, met een Engelstalige versie voor bedrijven op https://asklien.
 - [AI in jouw sector](https://asklien.ai/ai-in-jouw-sector/)
 - [Wat weet AI over jouw gemeente?](https://asklien.ai/gemeente-test/)
 - [Watermerk in Claude-afbeeldingen](https://asklien.ai/watermerk-gids/)
+- [Je bedrijf claimen in ChatGPT: stap voor stap](https://asklien.ai/bedrijf-claimen-in-chatgpt/)
+- [4 dingen die nieuw zijn in Claude, en die je echt moet kennen](https://asklien.ai/claude-nieuw-oktober-2026/)
+- [Reels maken met AI, zonder één regel code](https://asklien.ai/reels-maken-met-ai/)
+- [20 reels op één avond, met Claude Code](https://asklien.ai/reels-met-claude-code/)
 
 ## Optional
 

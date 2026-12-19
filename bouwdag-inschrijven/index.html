@@ -81,7 +81,7 @@
    },
    "availability": "https://schema.org/InStock",
    "validFrom": "2026-12-19T00:00:00+01:00",
-   "validThrough": "2026-12-22T23:59:59+01:00",
+   "validThrough": "2026-12-23T23:59:59+01:00",
    "url": "https://asklien.ai/bouwdag-inschrijven/#prijs"
   },
   {
@@ -96,7 +96,7 @@
     "valueAddedTaxIncluded": false
    },
    "availability": "https://schema.org/InStock",
-   "validFrom": "2026-12-23T00:00:00+01:00",
+   "validFrom": "2026-12-24T00:00:00+01:00",
    "validThrough": "2027-01-21T23:59:59+01:00",
    "url": "https://asklien.ai/bouwdag-inschrijven/#prijs"
   }
@@ -746,9 +746,9 @@
       <p class="rd-lead">Ik bouw apps en AI-systemen voor ondernemers, en ik leer mensen hoe ze dat zelf doen. Zonder vakjargon, met veel voorbeelden, en met een groot hart voor wie denkt dat dit niets voor hem of haar is.</p>
       <p class="rd-lead" style="margin-top:12px;">Op de bouwdag sta ik er niet alleen: ik breng een collega mee. Met twee begeleiders voor maximum 15 mensen wacht je nooit lang op hulp.</p>
       <div class="rd-stats">
-        <div><b>147</b>deelnemers aan mijn Claude-opleiding</div>
+        <div><b>149</b>deelnemers aan mijn Claude-opleiding</div>
         <div><b>400+</b>leden in de Hub</div>
-        <div><b>100+</b>betalende klanten in 2026</div>
+        <div><b>179</b>betalende klanten in 2026</div>
         <div><b>1300+</b>ondernemers op mijn lijst</div>
       </div>
       <div class="rd-reviews">
@@ -803,7 +803,7 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.targ
     </div>
   </div>
   <div data-reveal class="rd-ladder">
-    <div class="rd-trede" data-trede="eb"><small>EARLY BIRD · 4 DAGEN</small><b>€347</b><span>Tot <span data-eb-datum>dinsdag 22 december</span>. Voor wie snel beslist.</span></div>
+    <div class="rd-trede" data-trede="eb"><small>EARLY BIRD · 5 DAGEN</small><b>€347</b><span>Tot <span data-eb-datum>woensdag 23 december</span>. Voor wie snel beslist.</span></div>
     <div class="rd-trede" data-trede="normaal"><small>GEWONE PRIJS</small><b>€397</b><span>Daarna, zolang er plaats is. Maximum 15 mensen.</span></div>
     
   </div>
@@ -831,7 +831,7 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.targ
       <details><summary>Met hoeveel zijn we, en wie helpt?</summary><p>Maximum 15 deelnemers. Ik geef de dag samen met een collega, dus jullie hebben twee begeleiders in de zaal. Zo zit niemand lang vast terwijl de rest verder bouwt.</p></details>
       <details><summary>Is er eten?</summary><p>Zeker, en genoeg. De hele dag koffie, thee en water. 's Middags een lunchbuffet met broodjes, soep, pasta, geroosterde groentjes, salades en charcuterie. Vegetarisch of een allergie? Laat het weten na je inschrijving.</p></details>
       
-      <details><summary>Hoe lang loopt de early bird?</summary><p>Vier dagen, tot <span data-eb-datum>dinsdag 22 december</span>. Tot dan betaal je €347 excl. btw. Daarna is het €397 excl. btw.</p></details>
+      <details><summary>Hoe lang loopt de early bird?</summary><p>Vijf dagen, tot <span data-eb-datum>woensdag 23 december</span>. Tot dan betaal je €347 excl. btw. Daarna is het €397 excl. btw.</p></details>
       <details><summary>Krijg ik een factuur met btw?</summary><p>Ja. Na je betaling krijg je automatisch een factuur per mail. Koop je als bedrijf, dan vul je je btw-nummer in bij het afrekenen.</p></details>
       <details><summary>Kan ik met collega's komen?</summary><p>Zeker. Wil je liever een bouwdag enkel voor jouw team? <a href="/contact/" style="color:#ff4d24; text-decoration:underline;">Stuur me een bericht</a>, dan bekijken we een datum.</p></details>
       
@@ -868,7 +868,7 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.targ
 /* Early bird: tot en met EB_EINDE geldt €347 en de early bird Stripe-link, daarna €397 en de gewone link.
    Zonder JavaScript toont de pagina de early bird. Zet EB_EINDE op de laatste dag van de early bird. */
 (function(){
-  var EB_EINDE = window.BD_EB_EINDE = '2026-12-22T23:59:59+01:00'; // early bird: za 19 t/m di 22 december 2026
+  var EB_EINDE = window.BD_EB_EINDE = '2026-12-23T23:59:59+01:00'; // early bird: za 19 t/m wo 23 december 2026
   var einde = new Date(EB_EINDE), nu = new Date();
   var opts = {weekday:'long', day:'numeric', month:'long'};
   var datumTekst = einde.toLocaleDateString('nl-BE', opts);
