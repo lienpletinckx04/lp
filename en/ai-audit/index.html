@@ -336,10 +336,7 @@
   <div data-reveal class="kaart">
     <h2>Let's talk</h2>
     <p>Tell me a little about what you do and where you're stuck. I'll tell you how I'd approach it and what it would cost.</p>
-    <form class="form" action="https://formsubmit.co/hello@asklien.ai" method="POST" style="display:flex; flex-direction:column; gap:16px; margin-top:18px;">
-      <input type="hidden" name="_subject" value="New request via asklien.ai (EN): AI Audit">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_next" value="https://asklien.ai/en/thank-you/">
+    <form class="form" data-formulier="ai-audit-en" data-onderwerp="New request via asklien.ai (EN): AI Audit" data-bedankt="/en/thank-you/" action="/en/thank-you/" method="GET" style="display:flex; flex-direction:column; gap:16px; margin-top:18px;">
       <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
       <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px;">
         <div style="display:flex; flex-direction:column; gap:6px;"><label for="f-naam">Name</label><input id="f-naam" type="text" name="Name" required autocomplete="name"></div>
@@ -372,5 +369,6 @@ document.querySelectorAll('a[data-onderwerp]').forEach(function(a){
   });
 });
 </script>
+<script src="/js/formulier.js?v=1" defer></script>
 </body>
 </html>

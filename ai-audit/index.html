@@ -399,10 +399,7 @@
   <div data-reveal class="kaart">
     <h2>Plan een gesprek</h2>
     <p>Vertel kort wat je doet en waar je tegenaan loopt. Ik laat je weten welke aanpak ik zou kiezen, en wat het zou kosten.</p>
-    <form class="form" action="https://formsubmit.co/hello@asklien.ai" method="POST" style="display:flex; flex-direction:column; gap:16px; margin-top:18px;">
-      <input type="hidden" name="_subject" value="Nieuwe aanvraag via asklien.ai: AI Audit">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_next" value="https://asklien.ai/bedankt-contact/">
+    <form class="form" data-formulier="ai-audit" data-onderwerp="Nieuwe aanvraag via asklien.ai: AI Audit" data-bedankt="/bedankt-contact/" action="/bedankt-contact/" method="GET" style="display:flex; flex-direction:column; gap:16px; margin-top:18px;">
       <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
       <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px;">
         <div style="display:flex; flex-direction:column; gap:6px;"><label for="f-naam">Naam</label><input id="f-naam" type="text" name="Naam" required autocomplete="name"></div>
@@ -446,5 +443,6 @@ document.querySelectorAll('.kopieer').forEach(function(b){
 </script>
 <script src="/js/analytics.js?v=7" defer></script>
 <script src="/js/menu.js?v=4" defer></script>
+<script src="/js/formulier.js?v=1" defer></script>
 </body>
 </html>

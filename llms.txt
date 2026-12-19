@@ -7,6 +7,7 @@ Taal: Nederlands, met een Engelstalige versie voor bedrijven op https://asklien.
 ## Aanbod
 
 - [Claude in 10 dagen (challenge)](https://asklien.ai/challenge/): online opleiding om Claude te leren gebruiken, 10 modules en 4 live online sessies, maximaal 25 deelnemers, in het Nederlands. Prijs €297.
+- [Bouwdag (live, januari 2027)](https://asklien.ai/bouwdag-inschrijven/): één dag live in Sint-Martens-Latem (vrijdag 22 januari 2027) waarop je met Claude Code of Codex je eigen app bouwt en online zet, zonder technische kennis. Max 15 deelnemers, in het Nederlands.
 - [Voorsprong (membership)](https://asklien.ai/voorsprong/): maandelijks bijblijven met AI. Nieuwe features binnen de week uitgelegd, skills en templates, maandelijkse live Q&A en een community. €37 per maand, maandelijks opzegbaar.
 - [AI audit en AI-implementatie](https://asklien.ai/ai-audit/): AI Audit voor kmo's (één live auditdag op de vloer plus rapport met concrete voorstellen, €1.750, verrekend bij een traject), AI Setup Traject (drie skills op maat en een volledige AI-setup, remote, €1.250) en trajecten en retainers op maat (vanaf €6.500).
 - [Spreker en workshops](https://asklien.ai/spreker/): keynotes, panels, live demo's en workshops over AI in mensentaal. Sprak voor onder meer Creamoda, VBVD (diëtisten), Besko (beautyspecialisten) en op AI Day in Gent.
@@ -18,7 +19,7 @@ Taal: Nederlands, met een Engelstalige versie voor bedrijven op https://asklien.
 - [Case Dapper Ondernemen](https://asklien.ai/cases/dapper-ondernemen/): van 19 losse tools naar één platform op maat voor een financieel begeleidingsbureau, na een AI audit.
 - [Case TrimTime](https://asklien.ai/cases/trimtime/): website, klantenzone en boekingssysteem in één app voor een hondentrimsalon.
 - [Case Hopbot](https://asklien.ai/cases/hopbot-geert-van-lierde/): de chatbot op maat van bierjournalist Geert Van Lierde, die enkel uit zijn eigen werk antwoordt.
-- [Case kennisplatform](https://asklien.ai/cases/kennisplatform-met-advertentiemodel/): een kennisplatform met eigen chatbot en advertentieplatform voor een juridisch expert.
+- [Case Het Huis van de Mede-eigendom](https://asklien.ai/cases/kennisplatform-met-advertentiemodel/): het kennisplatform van Peter Leyseele (hethuisvandemede-eigendom.be, appartementsmede-eigendom) met eigen chatbot en advertentieplatform.
 - [Case AskLien zelf](https://asklien.ai/cases/asklien-zelf/): hoe Lien haar eigen bedrijf laat draaien op AI-agents, workflows en een eigen platform, van aanvraag tot afrekening.
 - [Alle cases](https://asklien.ai/cases/)
 
@@ -61,6 +62,8 @@ Taal: Nederlands, met een Engelstalige versie voor bedrijven op https://asklien.
 - [Fable 5.1: waarvoor gebruik je het](https://asklien.ai/fable-5-1/)
 - [Grok Bot uitgelegd: wat het is, wat het kost en wat het risico is](https://asklien.ai/grok-bot-gids/)
 - [Record a skill: laat Claude één keer meekijken, daarna doet hij het zelf](https://asklien.ai/record-a-skill-gids/)
+- [Zo raadt ChatGPT jouw bedrijf aan: 6 dingen om deze week te doen](https://asklien.ai/aanbevolen-door-chatgpt/)
+- [Meta Muse in België: wat het al kan en hoe je het gebruikt](https://asklien.ai/meta-muse-gids/)
 - [Welk Claude-model wanneer? Fable beslist, Opus voert uit](https://asklien.ai/welk-claude-model-gids/)
 - [Het Gemini-watermerk is weg. Of toch niet?](https://asklien.ai/gemini-watermerk-gids/)
 - [Connectors in Claude, ChatGPT en andere AI-tools, veilig gebruiken](https://asklien.ai/connectors-gids/)
@@ -76,6 +79,10 @@ Taal: Nederlands, met een Engelstalige versie voor bedrijven op https://asklien.
 - [AI in jouw sector](https://asklien.ai/ai-in-jouw-sector/)
 - [Wat weet AI over jouw gemeente?](https://asklien.ai/gemeente-test/)
 - [Watermerk in Claude-afbeeldingen](https://asklien.ai/watermerk-gids/)
+- [Je bedrijf claimen in ChatGPT: stap voor stap](https://asklien.ai/bedrijf-claimen-in-chatgpt/)
+- [4 dingen die nieuw zijn in Claude, en die je echt moet kennen](https://asklien.ai/claude-nieuw-oktober-2026/)
+- [Reels maken met AI, zonder één regel code](https://asklien.ai/reels-maken-met-ai/)
+- [20 reels op één avond, met Claude Code](https://asklien.ai/reels-met-claude-code/)
 
 ## Optional
 
