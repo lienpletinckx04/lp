@@ -529,7 +529,7 @@
         <span class="rd-chip">📅 Vrijdag 22 januari, 9u</span>
         <span class="rd-chip">📍 Sint-Martens-Latem</span>
         <span class="rd-chip">🍝 Lunchbuffet inbegrepen</span>
-        <span class="rd-chip">👥 Max 15 mensen, 2 begeleiders</span>
+        <span class="rd-chip">👥 <span data-bd-plaatsen>Max 15 mensen</span>, 2 begeleiders</span>
       </div>
       <div class="cta-row" style="margin-top:30px; display:flex; gap:14px; flex-wrap:wrap; animation:riseIn .7s cubic-bezier(.2,.8,.2,1) .45s both;">
         <a href="#prijs" class="btn-primary" style="background:#d9380f; color:#fff; font-weight:600; font-size:16px; padding:16px 28px; border-radius:10px;">Ik kom bouwen · <span data-prijs-kort>€347</span> excl. btw</a>
@@ -795,6 +795,7 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.targ
     </div>
     <div style="text-align:center; display:flex; flex-direction:column; gap:14px; min-width:290px; background:#2e2a33; border-radius:22px; padding:30px 26px;" class="rd-koop">
       <div data-eb-label class="bd-teller" style="justify-content:center; color:#ff4d24;">EARLY BIRD · NOG <span data-eb-dagen>4</span> DAGEN</div>
+      <div data-bd-plaatsen hidden style="font-size:14px; font-weight:600; color:#f6f1e7;"></div>
       <div><span data-eb-oud class="bd-oud">€397</span></div>
       <div data-prijs style="font-family:'Archivo'; font-weight:900; font-size:84px; letter-spacing:-4px; line-height:1;">€347</div>
       <div data-prijs-btw style="font-size:13px; line-height:1.5; color:#8a8378;">per persoon, excl. btw<br>€419,87 incl. btw voor particulieren</div>
@@ -845,7 +846,7 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.targ
     <div style="position:absolute; width:420px; height:420px; border-radius:50%; background:#ff4d24; left:-140px; top:-180px; opacity:.6;"></div>
     <div style="position:absolute; width:300px; height:300px; border-radius:50%; background:#1c1a1f; right:-120px; bottom:-150px; opacity:.25;"></div>
     <div style="position:relative;">
-      <div style="font-family:'Archivo'; font-weight:800; font-size:14px; letter-spacing:2px; color:#ffd9cd; margin-bottom:14px;">NOG <span data-tot-dag>35</span> DAGEN · MAX 15 PLAATSEN</div>
+      <div style="font-family:'Archivo'; font-weight:800; font-size:14px; letter-spacing:2px; color:#ffd9cd; margin-bottom:14px;">NOG <span data-tot-dag>35</span> DAGEN · <span data-bd-hoofd>MAX 15 PLAATSEN</span></div>
       <h2 class="bd-h2" style="margin:0; font-family:'Archivo'; font-weight:900; font-size:64px; letter-spacing:-3px; line-height:1;">Dat idee van maanden geleden<span style="color:#1c1a1f;">?</span><br>Dit is je dag.</h2>
       <p style="margin:20px auto 34px; font-size:18px; max-width:540px; line-height:1.6; color:#ffe4da;">Ik woon in Miami en ben maar twee weken in België. Dit is de enige keer dat ik zo'n dag live geef, voorlopig. Kleine groep, dus wees er snel bij.</p>
       <a href="https://book.stripe.com/bJefZh5wW7GG7nDbe677O0j" data-koopknop data-link-eb="https://book.stripe.com/bJefZh5wW7GG7nDbe677O0j" data-link-normaal="https://book.stripe.com/9B65kD7F46CC6jz81U77O0k" class="btn-dark-to-white" style="display:inline-block; background:#1c1a1f; color:#fff; font-weight:600; font-size:18px; padding:20px 34px; border-radius:12px;">Ik kom bouwen · <span data-prijs-kort>€347</span> excl. btw</a>
@@ -853,7 +854,7 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.targ
   </div>
 </section>
 
-<div class="rd-sticky" id="rd-sticky"><div style="font-size:13px; line-height:1.3;"><b style="font-family:'Archivo'; font-size:15px;">Bouwdag 22 januari</b><br><span style="color:#b3ab9e;"><span data-prijs-kort>€347</span> excl. btw · max 15</span></div><a href="#prijs">Ik kom bouwen</a></div>
+<div class="rd-sticky" id="rd-sticky"><div style="font-size:13px; line-height:1.3;"><b style="font-family:'Archivo'; font-size:15px;">Bouwdag 22 januari</b><br><span style="color:#b3ab9e;"><span data-prijs-kort>€347</span> excl. btw · <span data-bd-kort>max 15</span></span></div><a href="#prijs">Ik kom bouwen</a></div>
 
 <!-- FOOTER -->
 <footer style="border-top:1px solid #e6ddcb;">
@@ -1482,5 +1483,6 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.targ
 <script src="/js/site.js?v=4"></script>
 <script src="/js/analytics.js?v=7" defer></script>
 <script src="/js/menu.js?v=4" defer></script>
+<script src="/js/bouwdag-inschrijvingen.js?v=1" defer></script>
 </body>
 </html>
