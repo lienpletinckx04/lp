@@ -1,7 +1,7 @@
 /* AskLien.ai — bouwdag: plaatsenteller ("nog X van de 15 plaatsen vrij") en een
    melding linksonder wanneer iemand zich recent inschreef.
    Bron: RPC bouwdag_status() in Supabase, gevuld door echte Stripe-betalingen.
-   Enkel het aantal, de woonplaats en het tijdstip: geen namen.
+   Enkel het aantal, de voornaam en het tijdstip: geen achternaam of woonplaats.
    Geeft de bron niets, dan blijft alles zoals het in de HTML staat (max 15). */
 (function () {
   var BRON = 'https://vgrlwcocnveysurkahuz.supabase.co/rest/v1/rpc/bouwdag_status';
@@ -76,7 +76,8 @@
       if (hindert()) { setTimeout(volgende, 3000); return; }
       if (!el) el = maak();
       var r = recent[i++];
-      var wie = r.stad ? 'Iemand uit <strong>' + schoon(r.stad) + '</strong>' : '<strong>Iemand</strong>';
+      var naam = schoon(r.voornaam).split(/\s+/)[0];
+      var wie = '<strong>' + (naam || 'Iemand') + '</strong>';
       el.querySelector('[data-tekst]').innerHTML = wie + ' schreef zich in voor de bouwdag' +
         '<br><span style="color:#6b6459;font-size:13px;">' + geleden(r.at) +
         (kort ? ' · <strong style="color:#ff4d24;">' + kort + '</strong>' : '') + '</span>';
