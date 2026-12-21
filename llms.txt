@@ -62,6 +62,7 @@ Taal: Nederlands, met een Engelstalige versie voor bedrijven op https://asklien.
 - [Record a skill: laat Claude één keer meekijken, daarna doet hij het zelf](https://asklien.ai/record-a-skill-gids/)
 - [Zo raadt ChatGPT jouw bedrijf aan: 6 dingen om deze week te doen](https://asklien.ai/aanbevolen-door-chatgpt/)
 - [Meta Muse in België: wat het al kan en hoe je het gebruikt](https://asklien.ai/meta-muse-gids/)
+- [Claude Explore in België: bouw je tools gewoon zelf](https://asklien.ai/claude-explore-gids/)
 - [Welk Claude-model wanneer? Fable beslist, Opus voert uit](https://asklien.ai/welk-claude-model-gids/)
 - [Het Gemini-watermerk is weg. Of toch niet?](https://asklien.ai/gemini-watermerk-gids/)
 - [Connectors in Claude, ChatGPT en andere AI-tools, veilig gebruiken](https://asklien.ai/connectors-gids/)

@@ -487,6 +487,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://asklien.ai/claude-explore-gids/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://asklien.ai/bouwdag-inschrijven/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
