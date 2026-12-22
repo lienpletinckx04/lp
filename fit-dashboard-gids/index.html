@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#ff4d24">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Je eigen fit-dashboard bouwen met Claude: 8 tools met prompts — AskLien.ai</title>
+<meta name="description" content="Geen dure fitnessapp, maar je eigen tools met Claude: een weekmenu uit je Instagram-saves, een schema dat meebeweegt met je cyclus, je horloge-data in gewone taal en alles samen in één dashboard. Met een prompt voor elke tool.">
+<link rel="canonical" href="https://asklien.ai/fit-dashboard-gids/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Zo bouw ik mijn eigen fit-dashboard met Claude.">
+<meta property="og:description" content="Acht tools om fitter te worden in 2027, met een prompt om te kopiëren voor elke tool.">
+<meta property="og:url" content="https://asklien.ai/fit-dashboard-gids/">
+<meta property="og:image" content="https://asklien.ai/media/foto/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800;900&family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css?v=15">
+<style>
+.regel { background:#fff; border-radius:20px; padding:36px 40px; margin-bottom:20px; }
+.regel-kop { display:flex; align-items:baseline; gap:16px; margin-bottom:10px; }
+.regel-nr { font-family:'Archivo'; font-weight:900; font-size:38px; color:#ff4d24; line-height:1; }
+.regel h2 { margin:0; font-family:'Archivo'; font-weight:800; font-size:25px; letter-spacing:-1px; line-height:1.15; }
+.vak { border-radius:14px; padding:20px 22px; font-size:14.5px; line-height:1.65; position:relative; }
+.vak .vak-label { font-family:'Archivo'; font-weight:800; font-size:11px; letter-spacing:1.5px; text-transform:uppercase; margin-bottom:10px; display:block; }
+.goed { background:#1c1a1f; color:#e8e2d4; }
+.goed .vak-label { color:#ff4d24; }
+.copy-btn { position:absolute; top:14px; right:14px; background:#ff4d24; color:#fff; border:none; font-family:'Schibsted Grotesk'; font-weight:600; font-size:11.5px; padding:6px 12px; border-radius:7px; cursor:pointer; }
+.copy-btn:hover { background:#fff; color:#1c1a1f; }
+.waarom { margin-top:18px; font-size:15px; line-height:1.7; color:#57534a; }
+.waarom strong { color:#1c1a1f; }
+.mening { background:#fff8ef; border-left:4px solid #ff4d24; border-radius:12px; padding:20px 24px; margin-top:20px; }
+.mening .m-label { font-family:'Archivo'; font-weight:800; font-size:11px; letter-spacing:1.5px; text-transform:uppercase; color:#ff4d24; display:block; margin-bottom:8px; }
+.mening p { margin:0; font-size:15px; line-height:1.7; color:#57534a; font-style:italic; }
+.okl{margin:0;padding:0;list-style:none}
+.okl li{position:relative;padding:12px 0 12px 34px;border-top:1px solid #e6ddcb;font-size:15px;line-height:1.6;color:#57534a}
+.okl li::before{content:'✓';position:absolute;left:0;top:11px;width:22px;height:22px;border-radius:6px;background:#ff4d24;color:#fff;font-weight:900;font-size:13px;display:flex;align-items:center;justify-content:center}
+.okl li.x::before{content:'✕';background:#1c1a1f}
+.okl li strong{color:#1c1a1f}
+.bron{margin:18px 0 0;font-size:14px;line-height:1.7;color:#8a8378}
+.bron a{color:#ff4d24}
+.stap { display:flex; gap:18px; padding:18px 0; border-top:1px solid #e6ddcb; }
+.stap .nr { font-family:'Archivo'; font-weight:900; font-size:30px; color:#ff4d24; line-height:1; width:48px; flex-shrink:0; }
+.stap > div{min-width:0}
+.stap h3 { margin:0 0 6px; font-family:'Archivo'; font-weight:800; font-size:19px; letter-spacing:-.6px; }
+.stap p { margin:0; font-size:15px; line-height:1.7; color:#57534a; }
+.mk{margin-top:16px;background:#f6f1e7;border-radius:16px;padding:16px}
+.mk-cap{display:block;margin-top:10px;font-size:12px;letter-spacing:.8px;color:#8a8378}
+/* dashboard-mockup */
+.dh{background:linear-gradient(160deg,#ff4d24,#ff7a3d);border-radius:24px;padding:22px;margin:4px 0 28px}
+.dg{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.dg > div{min-width:0;border-radius:16px;padding:14px 16px}
+.dg small{display:block;font-size:12px;color:#8a8378}
+.dg b{display:block;font-family:'Archivo';font-weight:900;font-size:28px;letter-spacing:-1px;line-height:1.1}
+.dg .w{background:#fff}.dg .k{background:#1c1a1f;color:#f6f1e7}.dg .k small{color:#b3ab9e}.dg .c{background:#fff3ec}
+.dg .o{color:#ff4d24}
+.dg .bars{display:flex;gap:4px;align-items:flex-end;height:34px;margin-top:8px}.dg .bars i{flex:1;background:#ff7a3d;border-radius:3px}
+.dg .row{display:flex;justify-content:space-between;font-size:13px;padding:5px 0;border-top:1px solid #efe8da;color:#57534a}
+.dg .wide{grid-column:span 2}
+.dh .cap{display:block;margin-top:12px;font-size:12px;letter-spacing:.8px;color:#fff;opacity:.9}
+#ctaPopup { position:fixed; bottom:24px; right:24px; max-width:340px; background:#1c1a1f; color:#f6f1e7; border-radius:18px; padding:24px 26px; box-shadow:0 20px 50px rgba(0,0,0,.35); z-index:200; transform:translateY(140%); transition:transform .5s cubic-bezier(.2,.8,.2,1); }
+#ctaPopup.show { transform:translateY(0); }
+#ctaPopup .close { position:absolute; top:10px; right:14px; color:#8a8378; cursor:pointer; font-size:18px; background:none; border:none; }
+@media (max-width:760px){
+ .regel { padding:28px 24px; }
+ #ctaPopup{ left:16px; right:16px; bottom:16px; max-width:none; }
+ .dg{grid-template-columns:1fr 1fr}.dg .wide{grid-column:1/-1}.dg b{font-size:22px}
+ .stap .mk{margin-left:-66px}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Zo bouw ik mijn eigen fit-dashboard met Claude.",
+  "description": "Acht tools om fitter te worden in 2027, gebouwd met Claude, met een prompt om te kopiëren voor elke tool.",
+  "inLanguage": "nl-BE",
+  "mainEntityOfPage": {"@type": "WebPage","@id": "https://asklien.ai/fit-dashboard-gids/"},
+  "url": "https://asklien.ai/fit-dashboard-gids/",
+  "image": "https://asklien.ai/media/foto/hero.jpg",
+  "author": {"@type": "Person","name": "Lien Pletinckx","url": "https://asklien.ai/","jobTitle": "AI-coach en consultant","sameAs": ["https://www.instagram.com/asklien.ai/"]},
+  "publisher": {"@type": "Organization","name": "AskLien.ai","url": "https://asklien.ai/","logo": {"@type": "ImageObject","url": "https://asklien.ai/media/foto/hero.jpg"}},
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "isAccessibleForFree": true
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem","position": 1,"name": "Home","item": "https://asklien.ai/"},
+    {"@type": "ListItem","position": 2,"name": "Gratis gidsen","item": "https://asklien.ai/gidsen/"},
+    {"@type": "ListItem","position": 3,"name": "Je eigen fit-dashboard met Claude","item": "https://asklien.ai/fit-dashboard-gids/"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question","name": "Kan Claude mijn Apple Gezondheid-data lezen in België?","acceptedAnswer": {"@type": "Answer","text": "Niet rechtstreeks. De koppeling met Apple Gezondheid bestaat voorlopig enkel in de Verenigde Staten. In België en Nederland deel je een export of screenshots van je data in het gesprek."}},
+    {"@type": "Question","name": "Moet ik kunnen programmeren om een fit-dashboard te bouwen met Claude?","acceptedAnswer": {"@type": "Answer","text": "Nee. Claude bouwt het dashboard als artifact in het gesprek. Je beschrijft wat je wil zien en past het aan door te zeggen wat er anders moet."}},
+    {"@type": "Question","name": "Vervangt Claude een diëtist, coach of kinesist?","acceptedAnswer": {"@type": "Answer","text": "Nee. Claude helpt je plannen, bijhouden en uitleggen. Bij pijn, blessures of medische vragen ga je naar een professional."}}
+  ]
+}
+</script>
+</head>
+<body id="top">
+<nav style="position:sticky; top:0; z-index:50; background:rgba(246,241,231,.92); backdrop-filter:blur(10px); border-bottom:1px solid #e6ddcb;">
+  <div style="max-width:1240px; margin:0 auto; padding:18px 32px; display:flex; align-items:center; justify-content:space-between;">
+    <a href="/" class="logo" style="font-family:'Archivo'; font-weight:900; font-size:24px; letter-spacing:-1px;">Ask<span style="color:#ff4d24;">Lien</span><span style="font-weight:400; color:#8a8378;">.ai</span></a>
+    <div class="nav-links" style="display:flex; align-items:center; gap:28px; font-size:15px; font-weight:500;">
+      <a href="/gidsen/">Alle gidsen</a>
+      <a href="https://hub.asklien.ai">Gratis Hub</a>
+      <a href="/bouwdag/" class="btn-primary" style="background:#ff4d24; color:#fff; padding:10px 22px; border-radius:8px; font-weight:600;">De bouwdag</a>
+    </div>
+  </div>
+</nav>
+
+<header style="max-width:900px; margin:0 auto; padding:72px 32px 8px;">
+  <div style="font-family:'Archivo'; font-weight:800; font-size:13px; letter-spacing:2px; color:#ff4d24; margin-bottom:14px; animation:riseIn .7s cubic-bezier(.2,.8,.2,1) both;">DE FIT-GIDS</div>
+  <h1 style="margin:0 0 20px; font-family:'Archivo'; font-weight:900; font-size:clamp(34px,5.5vw,56px); letter-spacing:-2.5px; line-height:1.02; animation:riseIn .7s cubic-bezier(.2,.8,.2,1) .1s both;">Je eigen fit-dashboard, gebouwd met Claude<span style="color:#ff4d24;">.</span></h1>
+  <div style="animation:riseIn .7s cubic-bezier(.2,.8,.2,1) .15s both;">
+    <div class="dh" aria-hidden="true">
+      <div class="dg">
+        <div class="w"><small>Vrijdag 1 januari</small><b>Je week werkte<span class="o">.</span></b><small style="color:#ff4d24;font-style:italic;font-size:14px">Energie op 81%</small></div>
+        <div class="k"><small>Deze week</small><b>3 lessen</b><div class="bars"><i style="height:40%"></i><i style="height:75%"></i><i style="height:30%"></i><i style="height:95%"></i><i style="height:60%"></i><i style="height:20%"></i><i style="height:80%"></i></div></div>
+        <div class="c"><small>Cyclus</small><b>Week 2</b><small>Energie stijgt: zwaardere les oké</small></div>
+        <div class="w wide"><small>Weekmenu · uit 9 bewaarde posts</small><div class="row"><span>ma</span><span>Bowl met zalm en edamame</span></div><div class="row"><span>di</span><span>Linzencurry met basmati</span></div><div class="row"><span>wo</span><span>Overnight oats met skyr</span></div></div>
+        <div class="k"><small>Eiwit vandaag</small><b class="o">78 g</b><small>nog 32 g te gaan</small></div>
+      </div>
+      <span class="cap">Nagemaakt voorbeeld van een dashboard in Claude</span>
+    </div>
+  </div>
+  <p style="margin:0; font-size:19px; line-height:1.6; color:#57534a; animation:riseIn .7s cubic-bezier(.2,.8,.2,1) .2s both;">Elke fitnessapp wil 10 à 15 euro per maand, en geen enkele past echt bij jou. Dus bouw ik mijn eigen tools met Claude. Een weekmenu uit mijn Instagram-saves, een schema dat meebeweegt met mijn cyclus, mijn horloge-data in gewone taal. En op het einde alles samen op één scherm. Zonder één lijn code. Hieronder staan alle acht, met de prompt om te kopiëren.</p>
+  <div style="margin-top:26px; padding-top:20px; border-top:1px solid #e6ddcb; font-size:14px; color:#8a8378;">Geschreven door <strong style="color:#1c1a1f;">Lien Pletinckx</strong> · AI-coach bij AskLien.ai<br>Gepubliceerd op 22 december 2026 · feiten gecontroleerd op 22 december 2026</div>
+</header>
+
+<section style="max-width:900px; margin:0 auto; padding:36px 32px 0;"><div data-reveal style="background:#fff; border-radius:20px; padding:36px 40px;"><div style="font-family:'Archivo'; font-weight:800; font-size:12px; letter-spacing:2px; color:#ff4d24; margin-bottom:12px;">EERST DIT</div><h2 style="margin:0 0 16px; font-family:'Archivo'; font-weight:900; font-size:28px; letter-spacing:-1.5px; line-height:1.15;">Wat heb je nodig<span style="color:#ff4d24;">?</span></h2><ul class="okl">
+<li><strong>Claude:</strong> het gratis plan volstaat om te starten. Bouw je veel, dan loop je sneller tegen je limiet en is Pro handiger.</li>
+<li><strong>Een project in Claude:</strong> daar zet je één keer wie je bent en wat je doelen zijn. Elke tool hieronder werkt in dat project, zodat je jezelf niet telkens opnieuw moet uitleggen.</li>
+<li><strong>Je eigen data:</strong> screenshots of een export uit je horloge-app, je agenda, je bewaarde recepten. Hoe meer echte info, hoe beter het werkt.</li>
+<li class="x"><strong>Geen rechtstreekse koppeling met Apple Gezondheid.</strong> Die bestaat voorlopig enkel in de Verenigde Staten. In België en Nederland deel je een export of screenshots, en dat werkt prima.</li>
+</ul><p class="bron">Bronnen: <a href="https://support.claude.com/de/articles/11869619-use-claude-with-ios-apps">Claude Help Center, Claude met iOS-apps</a>, <a href="https://www.macrumors.com/2026/01/22/claude-ai-adds-apple-health-connectivity/">MacRumors</a>.</p></div></section>
+
+<section style="max-width:900px; margin:0 auto; padding:36px 32px 0;"><h2 style="margin:0 0 4px; font-family:'Archivo'; font-weight:900; font-size:32px; letter-spacing:-1.5px;">Stap 0: je project<span style="color:#ff4d24;">.</span></h2><p style="margin:8px 0 0; font-size:16px; line-height:1.7; color:#57534a;">Doe dit één keer. Maak in Claude een nieuw project, bijvoorbeeld <strong>Mijn 2027</strong>, en plak deze tekst bij de instructies.</p><div style="height:20px"></div></section>
+<section style="max-width:900px; margin:0 auto; padding:0 32px;"><div data-reveal class="regel"><div class="regel-kop"><span class="regel-nr">00</span><h2>Wie je bent en wat je wil.</h2></div><div class="vak goed" style="margin-top:16px;"><button class="copy-btn" onclick="copyVak(this)">Kopieer</button><span class="vak-label">Instructies voor je project</span>Je bent mijn persoonlijke coach voor 2027. Over mij: [leeftijd], ik sport [wat en hoe vaak, bv. 2× reformer pilates en 1× lopen per week]. Mijn doel: [bv. sterker worden en 3× per week bewegen]. Wat lastig is: [bv. drukke weken, avonden koken]. Ik eet [voorkeuren of wat je niet eet]. Ik wil eerlijk advies, kort en concreet, in gewone taal. Geen streng dieet en geen schuldgevoel. Bij pijn of medische vragen zeg je dat ik naar een arts of kinesist moet.</div></div></section>
+
+<section data-mid-cta style="max-width:900px; margin:0 auto; padding:16px 32px 0;"><div data-reveal style="background:#1c1a1f; color:#f6f1e7; border-radius:20px; padding:26px 32px; display:flex; gap:18px; align-items:center; justify-content:space-between; flex-wrap:wrap;"><div style="flex:1; min-width:220px;"><div style="font-family:'Archivo'; font-weight:800; font-size:12px; letter-spacing:2px; color:#ff4d24; margin-bottom:8px;">BOUWDAG · 22 JANUARI · SINT-MARTENS-LATEM</div><p style="margin:0; font-size:16px; line-height:1.6; color:#e6ddcb;">Liever samen bouwen dan alleen? Op de bouwdag maak je je eigen tool, met mij ernaast. Maximum 15 mensen.</p></div><a href="/bouwdag/" class="btn-primary" style="background:#ff4d24; color:#fff; font-weight:600; font-size:15px; padding:14px 26px; border-radius:10px; white-space:nowrap;">Bekijk de bouwdag →</a></div></section>
+
+<section style="max-width:900px; margin:0 auto; padding:36px 32px 0;"><h2 style="margin:0 0 4px; font-family:'Archivo'; font-weight:900; font-size:32px; letter-spacing:-1.5px;">De acht tools<span style="color:#ff4d24;">.</span></h2><p style="margin:8px 0 0; font-size:16px; line-height:1.7; color:#57534a;">Werk in je project, plak je eigen info mee en vul in wat tussen [haakjes] staat. Vraag na elke tool: "maak hier een artifact van dat ik elke week kan gebruiken".</p><div style="height:20px"></div></section>
+<section style="max-width:900px; margin:0 auto; padding:0 32px;">
+
+<div data-reveal class="regel"><div class="regel-kop"><span class="regel-nr">01</span><h2>Mijn loopband naast een echt loopschema.</h2></div><p class="waarom" style="margin-top:0;"><strong>Wat het doet:</strong> je vergelijkt wat je liep met een schema voor 5 km, en krijgt één ding om volgende keer anders te doen.</p><div class="vak goed" style="margin-top:16px;"><button class="copy-btn" onclick="copyVak(this)">Kopieer</button><span class="vak-label">Prompt</span>Hier zijn mijn laatste [3] loopsessies: [plak tempo, hartslag, afstand en duur, of voeg screenshots toe]. Mijn doel is [bv. 5 km lopen zonder te stoppen tegen maart]. Vergelijk met een eenvoudig schema voor dat doel. Zeg wat goed gaat, wat te snel of te traag is, en geef me één concreet ding voor mijn volgende sessie. Maak er daarna een overzicht van met drie meters: tempo, hartslag en afstand deze week.</div></div>
+
+<div data-reveal class="regel"><div class="regel-kop"><span class="regel-nr">02</span><h2>Mijn Instagram-saves worden een weekmenu.</h2></div><p class="waarom" style="margin-top:0;"><strong>Wat het doet:</strong> van al die bewaarde recepten maakt Claude een menu dat bij je doel past, plus één boodschappenlijst.</p><div class="vak goed" style="margin-top:16px;"><button class="copy-btn" onclick="copyVak(this)">Kopieer</button><span class="vak-label">Prompt</span>Hier zijn screenshots van recepten die ik bewaard heb op Instagram en TikTok: [voeg toe]. Maak een weekmenu voor [aantal] avonden en [aantal] lunches. Mijn doel: ongeveer [bv. 100] g eiwit per dag. Kies recepten die dezelfde ingrediënten delen, zodat ik maar 5 à 7 dingen extra moet kopen. Geef per maaltijd een ruwe schatting van eiwit en calorieën, en zet alles op één boodschappenlijst, gesorteerd per afdeling van de supermarkt.</div></div>
+
+<div data-reveal class="regel"><div class="regel-kop"><span class="regel-nr">03</span><h2>Een sportschema dat meebeweegt met je cyclus.</h2></div><p class="waarom" style="margin-top:0;"><strong>Wat het doet:</strong> zware lessen als je energie hoog zit, rustiger als ze zakt. Geen vast schema dat je schuldig laat voelen.</p><div class="vak goed" style="margin-top:16px;"><button class="copy-btn" onclick="copyVak(this)">Kopieer</button><span class="vak-label">Prompt</span>Mijn cyclus duurt ongeveer [28] dagen en mijn laatste menstruatie begon op [datum]. Ik sport [wat en hoe vaak]. Maak een schema voor de komende vier weken dat rekening houdt met de fases van mijn cyclus: wanneer ik zwaarder kan trainen en wanneer ik beter rustiger ga. Hou het flexibel. Vraag me elke week hoe ik me voel en hoe de lessen gingen, en pas het schema daarop aan.</div><div class="mening" style="margin-top:16px;"><span class="m-label">Eerlijk</span><p>Hoe je je voelt wint altijd van het schema. Elke cyclus is anders, dus zie dit als een startpunt en niet als een regel.</p></div></div>
+
+<div data-reveal class="regel"><div class="regel-kop"><span class="regel-nr">04</span><h2>Mijn lessen plannen zichzelf in.</h2></div><p class="waarom" style="margin-top:0;"><strong>Wat het doet:</strong> Claude kijkt in je agenda en zoekt de beste momenten om te sporten. Volle week? Dan wordt het een wandeling.</p><div class="vak goed" style="margin-top:16px;"><button class="copy-btn" onclick="copyVak(this)">Kopieer</button><span class="vak-label">Prompt</span>Kijk in mijn agenda van volgende week [koppel Google Agenda of plak je week]. Zoek [3] momenten van minstens [60] minuten om te sporten. Ik sport het liefst [bv. 's ochtends voor 9u of over de middag]. Is de week te vol, stel dan kortere alternatieven voor zoals een wandeling van 30 minuten. Zet ze in een overzicht per dag.</div></div>
+
+<div data-reveal class="regel"><div class="regel-kop"><span class="regel-nr">05</span><h2>Mijn horloge-data in gewone taal.</h2></div><p class="waarom" style="margin-top:0;"><strong>Wat het doet:</strong> geen grafieken meer ontcijferen. Claude legt slaap, hartslag en stappen naast elkaar en zegt hoe ze samenhangen.</p><div class="vak goed" style="margin-top:16px;"><button class="copy-btn" onclick="copyVak(this)">Kopieer</button><span class="vak-label">Prompt</span>Hier zijn screenshots van mijn [Apple Gezondheid / Garmin Connect / andere app] van de voorbije [twee] weken: [voeg toe]. Leg me in gewone taal uit wat je ziet, alsof ik er niets van ken. Leg mijn slaap naast mijn sport, wat ik at, mijn stress en mijn cyclus, en zeg welke verbanden je ziet. Geef me daarna twee dingen die ik deze week kan uitproberen. Zeg het eerlijk als je iets niet kan afleiden uit de data.</div></div>
+
+<div data-reveal class="regel"><div class="regel-kop"><span class="regel-nr">06</span><h2>Een extra paar ogen in de les.</h2></div><p class="waarom" style="margin-top:0;"><strong>Wat het doet:</strong> je neemt een foto of een paar stilstaande beelden van een oefening, en Claude kijkt naar je houding.</p><div class="vak goed" style="margin-top:16px;"><button class="copy-btn" onclick="copyVak(this)">Kopieer</button><span class="vak-label">Prompt</span>Hier zijn [2 à 3] foto's van mij tijdens [oefening, bv. footwork op de reformer of een squat], van opzij genomen: [voeg toe]. Kijk naar mijn houding: bekken, knieën, rug en schouders. Zeg wat goed is, wat beter kan en geef één tip die ik in de volgende les kan toepassen. Zeg het als je iets niet goed kan zien op de foto.</div><div class="mening" style="margin-top:16px;"><span class="m-label">Eerlijk</span><p>Dit is een tweede paar ogen, geen instructeur. Voelt iets pijnlijk, vraag het dan aan je lesgever of een kinesist.</p></div></div>
+
+<div data-reveal class="regel"><div class="regel-kop"><span class="regel-nr">07</span><h2>Een AI-team met één hoofdcoach.</h2></div><p class="waarom" style="margin-top:0;"><strong>Wat het doet:</strong> drie rollen (coach, voeding en herstel) kijken naar dezelfde info, en jij praat met één aanspreekpunt.</p><div class="vak goed" style="margin-top:16px;"><button class="copy-btn" onclick="copyVak(this)">Kopieer</button><span class="vak-label">Prompt</span>Werk vanaf nu als een team van drie specialisten: een sportcoach, een voedingscoach en een hersteldeskundige. Ze bekijken alles wat ik in dit project deel. Elke keer dat ik een update geef, overleggen ze kort en geeft de hoofdcoach mij één antwoord met maximaal drie acties voor de komende dagen. Spreken ze elkaar tegen, zeg dan welke keuze je maakt en waarom. Mijn update van vandaag: [hoe ik sliep, wat ik deed, hoe ik me voel].</div></div>
+
+<div data-reveal class="regel"><div class="regel-kop"><span class="regel-nr">08</span><h2>Alles samen in één dashboard.</h2></div><p class="waarom" style="margin-top:0;"><strong>Wat het doet:</strong> de zeven tools op één scherm, dat je op je laptop en je gsm opent.</p><div class="vak goed" style="margin-top:16px;"><button class="copy-btn" onclick="copyVak(this)">Kopieer</button><span class="vak-label">Prompt</span>Bouw een persoonlijk fit-dashboard als artifact, in deze kleuren: [bv. crème, zwart en oranje]. Bovenaan een korte zin over hoe mijn week gaat. Daaronder blokken voor: sportmomenten deze week, mijn schema volgens mijn cyclus, het weekmenu, eiwit vandaag, slaap en energie, en een vak om mijn AI-team een vraag te stellen. Ik vul de cijfers zelf in met knoppen en velden, en het dashboard onthoudt ze tot mijn volgende bezoek. Het moet goed werken op mijn gsm.</div></div>
+</section>
+
+<section style="max-width:900px; margin:0 auto; padding:20px 32px 0;"><div data-reveal style="background:#fff; border-radius:20px; padding:36px 40px;"><div style="font-family:'Archivo'; font-weight:800; font-size:12px; letter-spacing:2px; color:#ff4d24; margin-bottom:12px;">NOG DIT</div><h2 style="margin:0 0 16px; font-family:'Archivo'; font-weight:900; font-size:28px; letter-spacing:-1.5px; line-height:1.15;">Wat AI níet voor je doet<span style="color:#ff4d24;">.</span></h2><ul class="okl">
+<li class="x"><strong>Je van de zetel halen.</strong> Het schema is er, de les boeken blijft jouw werk.</li>
+<li class="x"><strong>Een arts, diëtist of kinesist vervangen.</strong> Calorieën en eiwit zijn schattingen. Bij pijn, een blessure of een medische vraag ga je naar een professional.</li>
+<li><strong>Denk na over wat je deelt.</strong> Gezondheidsdata zijn gevoelig. Deel enkel wat nodig is, en kijk in je instellingen of je gesprekken gebruikt mogen worden om modellen te trainen.</li>
+</ul><div class="mening"><span class="m-label">Wat ik erover denk</span><p>Ik had geen nieuwe app nodig, ik had iets nodig dat past bij mijn week. Mijn tools zijn niet perfect, maar ze zijn van mij. En omdat ik ze zelf bouwde, gebruik ik ze ook echt.</p></div></div></section>
+
+<section style="max-width:900px; margin:0 auto; padding:24px 32px 96px;">
+  <div data-reveal style="background:linear-gradient(135deg,#ff4d24,#ff7a3d); color:#fff; border-radius:20px; padding:36px 40px;">
+    <div style="font-family:'Archivo'; font-weight:800; font-size:12px; letter-spacing:2px; color:#ffe4da; margin-bottom:12px;">EN NU</div>
+    <h2 style="margin:0 0 12px; font-family:'Archivo'; font-weight:900; font-size:28px; letter-spacing:-1.5px; line-height:1.15;">Zo'n tool bouw je zelf. In één dag<span style="color:#1c1a1f;">.</span></h2>
+    <p style="margin:0 0 22px; font-size:16px; line-height:1.7; color:#fff; max-width:640px;">Op de bouwdag van 22 januari in Sint-Martens-Latem bouw je je eigen tool, of dat nu een fit-dashboard is of iets voor je werk. Maximum 15 mensen, en je gaat naar huis met iets dat werkt.</p>
+    <div class="cta-row" style="display:flex; gap:14px; flex-wrap:wrap;">
+      <a href="/bouwdag/" class="btn-dark" style="background:#1c1a1f; color:#fff; font-weight:600; font-size:16px; padding:16px 32px; border-radius:10px;">Bekijk de bouwdag →</a>
+      <a href="https://hub.asklien.ai" class="btn-outline" style="border:2px solid #fff; color:#fff; font-weight:600; font-size:16px; padding:14px 32px; border-radius:10px;">Eerst gratis rondkijken in de Hub</a>
+    </div>
+  </div>
+</section>
+
+<section data-kruislinks style="max-width:1000px; margin:0 auto; padding:0 32px 72px;"><h2 style="font-family:'Archivo'; font-weight:800; font-size:22px; letter-spacing:-1px; margin:0 0 18px;">Meer Claude-hacks die al werken in België en Nederland</h2><div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px;"><a href="/claude-widgets-gids/" style="display:block; background:#fff; border-radius:14px; padding:20px 22px;"><div style="font-family:'Archivo'; font-weight:800; font-size:17px; letter-spacing:-.5px; margin-bottom:6px; color:#1c1a1f;">Je eigen widget met Claude</div><div style="font-size:14px; line-height:1.6; color:#57534a;">Claude bouwt widgets voor je startscherm. Acht ideeën.</div></a><a href="/ai-en-welzijn-gids/" style="display:block; background:#fff; border-radius:14px; padding:20px 22px;"><div style="font-family:'Archivo'; font-weight:800; font-size:17px; letter-spacing:-.5px; margin-bottom:6px; color:#1c1a1f;">AI en welzijn</div><div style="font-size:14px; line-height:1.6; color:#57534a;">Hoe je AI gebruikt zonder dat het je opslorpt.</div></a><a href="/claude-jaaroverzicht-gids/" style="display:block; background:#fff; border-radius:14px; padding:20px 22px;"><div style="font-family:'Archivo'; font-weight:800; font-size:17px; letter-spacing:-.5px; margin-bottom:6px; color:#1c1a1f;">Je Claude-jaaroverzicht vinden</div><div style="font-size:14px; line-height:1.6; color:#57534a;">Waar het staat, en 6 vragen om je 2027 te plannen.</div></a></div><p style="margin:18px 0 0; font-size:15px;"><a href="/gidsen/" style="font-weight:600; color:#ff4d24;">Bekijk alle gidsen →</a></p></section>
+
+<footer style="border-top:1px solid #e6ddcb;">
+  <div style="max-width:1240px; margin:0 auto; padding:28px 32px; display:flex; justify-content:space-between; align-items:center; font-size:14px; color:#8a8378; flex-wrap:wrap; gap:12px;">
+    <a href="/" class="logo" style="font-family:'Archivo'; font-weight:900; font-size:18px; letter-spacing:-.5px; color:#1c1a1f;">Ask<span style="color:#ff4d24;">Lien</span><span style="font-weight:400; color:#8a8378;">.ai</span></a>
+    <div style="display:flex; gap:24px;"><a href="/gidsen/">Alle gidsen</a><a href="https://hub.asklien.ai">Hub</a><a href="https://www.instagram.com/asklien.ai/" target="_blank" rel="noopener">Instagram</a><a href="/">Terug naar de site</a></div>
+    <div>© 2026 asklien.ai · Lien Pletinckx · <a href="/privacy/">Privacy en cookies</a> · <a href="#cookievoorkeuren">Cookievoorkeuren</a></div>
+  </div>
+</footer>
+<div id="ctaPopup">
+  <button class="close" onclick="document.getElementById('ctaPopup').classList.remove('show')">×</button>
+  <div style="font-family:'Archivo'; font-weight:800; font-size:12px; letter-spacing:1.5px; color:#ff4d24; margin-bottom:10px;">BOUWDAG · 22 JANUARI</div>
+  <div style="font-family:'Archivo'; font-weight:800; font-size:18px; letter-spacing:-.5px; line-height:1.2; margin-bottom:10px;">Bouw je eigen tool, met mij ernaast.</div>
+  <p style="margin:0 0 16px; font-size:13.5px; line-height:1.5; color:#b3ab9e;">Eén dag in Sint-Martens-Latem. Maximum 15 mensen. Je gaat naar huis met iets dat werkt.</p>
+  <a href="/bouwdag/" class="btn-primary" style="display:block; background:#ff4d24; color:#fff; font-weight:600; font-size:14px; padding:13px; border-radius:9px; text-align:center;">Bekijk de bouwdag →</a>
+  <a href="https://hub.asklien.ai" style="display:block; margin-top:10px; font-size:13px; color:#b3ab9e; text-align:center; text-decoration:underline;">Of kijk eerst gratis rond in de Hub</a>
+</div>
+<script src="/js/site.js?v=4"></script>
+<script>
+function copyVak(btn) { var vak = btn.parentElement.cloneNode(true); var b = vak.querySelector('.copy-btn'); if (b) b.remove(); var l = vak.querySelector('.vak-label'); if (l) l.remove(); navigator.clipboard.writeText(vak.innerText.trim()).then(function () { var old = btn.textContent; btn.textContent = 'Gekopieerd!'; setTimeout(function () { btn.textContent = old; }, 1800); }); }
+setTimeout(function () { document.getElementById('ctaPopup').classList.add('show'); }, 15000);
+window.addEventListener('scroll', function onScroll() { if (window.scrollY > document.body.scrollHeight * 0.45) { document.getElementById('ctaPopup').classList.add('show'); window.removeEventListener('scroll', onScroll); } });
+</script>
+<script src="/js/analytics.js?v=7" defer></script>
+<script src="/js/menu.js?v=4" defer></script>
+<script src="/js/challenge-popup.js?v=3" defer></script>
+</body>
+</html>
