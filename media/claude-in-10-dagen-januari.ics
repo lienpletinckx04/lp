@@ -35,10 +35,10 @@ DESCRIPTION:Live sessie Claude in 10 dagen start over 30 minuten
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:claude10-januari-20270114@asklien.ai
+UID:claude10-januari-20270119@asklien.ai
 DTSTAMP:20261203T000000Z
-DTSTART;TZID=Europe/Brussels:20270114T140000
-DTEND;TZID=Europe/Brussels:20270114T153000
+DTSTART;TZID=Europe/Brussels:20270119T140000
+DTEND;TZID=Europe/Brussels:20270119T153000
 SUMMARY:Claude in 10 dagen · Live sessie 2
 DESCRIPTION:Live sessie van Claude in 10 dagen via Google Meet. De link krijg je per mail van Lien.\nVragen? hello@asklien.ai
 LOCATION:Online via Google Meet
@@ -49,10 +49,10 @@ DESCRIPTION:Live sessie Claude in 10 dagen start over 30 minuten
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:claude10-januari-20270119@asklien.ai
+UID:claude10-januari-20270125@asklien.ai
 DTSTAMP:20261203T000000Z
-DTSTART;TZID=Europe/Brussels:20270119T140000
-DTEND;TZID=Europe/Brussels:20270119T153000
+DTSTART;TZID=Europe/Brussels:20270125T140000
+DTEND;TZID=Europe/Brussels:20270125T153000
 SUMMARY:Claude in 10 dagen · Live sessie 3
 DESCRIPTION:Live sessie van Claude in 10 dagen via Google Meet. De link krijg je per mail van Lien.\nVragen? hello@asklien.ai
 LOCATION:Online via Google Meet
