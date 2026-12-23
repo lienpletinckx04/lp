@@ -69,6 +69,7 @@ Taal: Nederlands, met een Engelstalige versie voor bedrijven op https://asklien.
 - [Live vertalen met Claude: je gsm tussen jullie in](https://asklien.ai/claude-live-vertalen-gids/)
 - [Presentaties maken in Claude: van notities tot PowerPoint](https://asklien.ai/claude-slides-gids/)
 - [Laat AI je brein niet lui maken: de denkpartner-prompt en 5 gewoontes](https://asklien.ai/denken-met-ai-gids/)
+- [16 Claude-tips die niemand je vertelt: stappen en prompts](https://asklien.ai/claude-tips-gids/)
 - [Je eigen fit-dashboard bouwen met Claude: 8 tools met prompts](https://asklien.ai/fit-dashboard-gids/)
 - [Welk Claude-model wanneer? Fable beslist, Opus voert uit](https://asklien.ai/welk-claude-model-gids/)
 - [Het Gemini-watermerk is weg. Of toch niet?](https://asklien.ai/gemini-watermerk-gids/)
